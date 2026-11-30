@@ -17,6 +17,19 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-ICE-01",
+    title: "90 Days to Leave, 1,000 Days to Be Heard: Weber County's ICE Agreement",
+    category: "Public Finance",
+    summary: "Weber County's 2027 budget lists $235,000 in \"Federal Immigration\" revenue tied to the Sheriff's 287(g) agreement with ICE. Who deputies stop (404 encounters, 93 taken into ICE custody, Feb.-Aug. 2026), three recent Weber County cases, how long the immigration court line is (Utah average 856 days; asylum hearings 4.8 years to schedule), where people wait, what detention costs, and what changed after 2025. Final budget vote expected Dec. 15.",
+    officials: ["Ryan Arbon", "Sharon Bolos", "Gage Froerer", "Jim Harvey"],
+    status: "documented",
+    published: "Nov 30, 2026",
+    updated: "Nov 30, 2026",
+    plain: true,
+    link: "weber-county-ice-agreement.html",
+    pairWith: "CASE 2026-BUD-01"
+  },
+  {
     caseNumber: "CASE 2026-POM-01",
     title: "Sponsor and Co-Chair: The Point of the Mountain Board",
     category: "Conflict of Interest",

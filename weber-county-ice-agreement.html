@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>90 Days to Leave, 1,000 Days to Be Heard: Weber County's ICE Agreement</title>
+<meta name="description" content="Weber County's 287(g) ICE agreement: $235,000 in the 2027 budget, who deputies stop, immigration court wait times, and where people wait.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  :root{
+    --navy:#1b2a4a; --blue:#1f5fbf; --light:#eef3fb; --line:#cfd9ea;
+    --ink:#1b2a4a; --muted:#4a5a78; --ok:#1e7a46; --okbg:#e7f5ec; --open:#8a5a00; --openbg:#fff4dc;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6}
+  header.top{background:var(--navy);color:#fff;padding:18px 16px}
+  header.top .brand{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  header.top h1{margin:6px 0 4px;font-size:34px;line-height:1.2}
+  header.top .sub{font-size:19px;opacity:.95}
+  .dates{font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:10px;opacity:.85}
+  main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+  h2{font-size:28px;margin:44px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+  h3{font-size:22px;margin:26px 0 8px}
+  a{color:var(--blue)}
+  .plain{background:var(--light);border-left:6px solid var(--blue);padding:14px 16px;margin:14px 0;border-radius:4px}
+  .plain b.lbl{display:block;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
+  .key{border:2px solid var(--navy);padding:14px 16px;border-radius:6px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  tr:nth-child(even) td{background:#f7f9fd}
+  .tablewrap{overflow-x:auto}
+  .tag{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .tag.doc{background:var(--okbg);color:var(--ok)}
+  .tag.open{background:var(--openbg);color:var(--open)}
+  .pending{background:var(--openbg);border:1px dashed var(--open);padding:12px 14px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  .counter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .counter div{flex:1 1 150px;background:var(--light);border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center;font-family:Arial,Helvetica,sans-serif}
+  .counter b{display:block;font-size:30px;color:var(--navy)}
+  .counter span{font-size:14px;color:var(--muted)}
+  #map{height:420px;border:2px solid var(--navy);border-radius:6px;margin:12px 0}
+  .mermaid{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:14px 0;text-align:center}
+  .checker{border:2px solid var(--blue);border-radius:8px;padding:16px;margin:16px 0;background:#fbfdff}
+  .checker label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;margin:12px 0 4px}
+  .checker select{width:100%;font-size:18px;padding:8px;border:1px solid var(--line);border-radius:4px}
+  .checker button{margin-top:14px;font-size:19px;padding:10px 18px;background:var(--blue);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  #result{margin-top:14px;font-size:19px}
+  details{border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:8px 14px}
+  summary{cursor:pointer;font-weight:bold;font-size:20px}
+  .gloss dt{font-weight:bold;margin-top:12px}
+  .gloss dd{margin:2px 0 0 0}
+  .small{font-size:16px;color:var(--muted)}
+  footer{background:var(--navy);color:#fff;padding:18px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-align:center}
+  footer a{color:#cfe0ff}
+  ol.steps li{margin-bottom:10px}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.hs-toc a{font:600 15px Arial,sans-serif;background:#eef3fb;border:1px solid #cfd9ea;border-radius:6px;padding:6px 10px;text-decoration:none;color:#1b2a4a}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+
+.bars{margin:14px 0}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.bar .bl{flex:0 0 42%}
+.bar .bv{display:block;background:var(--blue);color:#fff;font-weight:bold;padding:6px 10px;border-radius:4px;min-width:48px}
+#waitout{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.wbar{height:30px;background:var(--blue);border-radius:4px;margin:4px 0 10px}
+.wbar.v{background:#7a8aa6}
+@media(max-width:600px){.bar .bl{flex-basis:50%}}
+table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · Case File · Weber County</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="top">
+  <div class="brand">Transparency · Case File · Weber County</div>
+  <h1>90 Days to Leave, 1,000 Days to Be Heard</h1>
+  <div class="sub">Weber County's ICE agreement: the money in the county budget, who deputies stop, how long the immigration court line is, and where people wait while they're in it.</div>
+  <div class="dates">CASE 2026-ICE-01 · Call number TR 100.21 · Posted Nov. 30, 2026 · Updated Nov. 30, 2026 · Data current as of Nov. 29, 2026</div>
+</header>
+
+<main>
+<nav class="hs-toc" aria-label="On this page"><a href="#s1">The basics</a><a href="#s2">The money</a><a href="#s3">Who is stopped</a><a href="#s4">Three cases + map</a><a href="#s5">The wait</a><a href="#s5b">Check a country</a><a href="#s6">Where people wait</a><a href="#s7">Appointments</a><a href="#s8">Detention costs</a><a href="#s9">Then vs. now</a><a href="#s10">Why some leave</a><a href="#s11">The polls</a><a href="#s12">The process</a><a href="#s13">Auditor's check</a><a href="#s14">Questions to ask</a><a href="#s15">People</a><a href="#s16">Words</a><a href="#sources">Sources</a></nav>
+
+<div class="counter" aria-label="Behind this piece">
+  <div><b>45+</b><span>records read</span></div>
+  <div><b>60+</b><span>line items and figures checked</span></div>
+  <div><b>15+</b><span>records checked but not used</span></div>
+  <div><b>40+</b><span>searches run</span></div>
+</div>
+<p class="small" style="text-align:center">Behind this piece — counts are an estimate.</p>
+
+<div class="key">
+  <b>The short version.</b> Weber County's 2027 budget lists <b>$235,000</b> in "Federal Immigration" revenue tied to the Sheriff's agreement with ICE. Two deputies can arrest people for immigration status during regular duties, mostly traffic stops. From February to August 2026 they encountered 404 people without legal status and took 93 into ICE custody. A visitor on a visa waiver gets <b>90 days</b>; the average immigration court case in Utah has already waited <b>856 days</b>, and asylum applicants wait <b>1,764 days</b> just to get a hearing scheduled. The commission said it would address the agreement within weeks of its Nov. 24 hearing. <b>Final budget vote expected Dec. 15.</b>
+</div>
+<div class="hs-plain">New to this? <a class="hs-btn" href="weber-county-ice-agreement-plain.html">Read it in plain words</a> One short page, large print.</div>
+
+<h2 id="s1">1. Start here: the basics</h2>
+<div class="plain"><b class="lbl">In plain words</b>A <b>287(g) agreement</b> is a contract between a local law enforcement agency and U.S. Immigration and Customs Enforcement (ICE). It lets trained local officers do some immigration work. Weber County's Sheriff's Office signed one in July 2025 using the <b>Task Force Model</b>, which lets trained deputies question and arrest people for immigration status during regular patrol work, not just in the jail.</div>
+<ul>
+<li><b>Who:</b> Weber County Sheriff's Office. Two deputies are trained under the agreement.</li>
+<li><b>Approved by:</b> the Weber County Commission (Commissioners Sharon Bolos, Gage Froerer and Jim Harvey) in 2025.</li>
+<li><b>Ogden City</b> does not have a 287(g) agreement. In November 2026, Ogden police adopted an order that officers may not detain people based on administrative immigration warrants, detainers or deportation orders.</li>
+</ul>
+
+<h2 id="s2">2. The money: $235,000 in the 2027 budget</h2>
+<p>The county's own 2027 Tentative Budget has two revenue lines named <b>"435575 Federal Immigration."</b> Numbers were checked on the printed budget pages.</p>
+<div class="tablewrap"><table>
+<tr><th>Department</th><th>2025 actual</th><th>2026 budget</th><th>2026 estimated</th><th>2027 tentative</th></tr>
+<tr><td>Sheriff (page 39)</td><td>$115,015</td><td>$0</td><td>$21,000</td><td>$21,000</td></tr>
+<tr><td>Jail (page 41)</td><td>$45,240</td><td>$0</td><td>$200,000</td><td>$214,000</td></tr>
+<tr><td><b>Total</b></td><td><b>$160,255</b></td><td><b>$0</b></td><td><b>$221,000</b></td><td><b>$235,000</b></td></tr>
+</table></div>
+<ul>
+<li>The Sheriff's 2025 amount matches a one-time ICE payment of about $115,000 in October 2025, which KUER reported included $100,000 for a vehicle and $7,500 in equipment for each of the two deputies.</li>
+<li>The 2026 budget adopted last December listed $0 on both lines. Both are now estimated to bring in money.</li>
+<li>The budget book doesn't say what the Jail's Federal Immigration line pays for.</li>
+<li>The Jail also budgets $3,000,000 for "Jail Federal Inmates" and $110,000 for "Federal Transport Reimb" in 2027 (page 41). The budget book doesn't say whether any of that money comes from ICE, so it isn't counted in the $235,000.</li>
+<li>We searched the whole 2027 budget book for ICE, immigration and detention. A Health Department line named "Immigration" ($32,135, page 184) sits with immunization and TB fees and doesn't appear to be connected to the agreement.</li>
+<li>On Aug. 18, 2026, the commission approved a separate agreement that lets the county bill ICE for deputy hours, as one of several consent agenda items. KUER reported the county planned to bill $3,387 for 2025 and $14,789 for 2026 so far.</li>
+</ul>
+<p class="small">See also our case file <a href="weber-county-2027-budget.html">What to Watch in Weber County's 2027 Budget (TR 100.17)</a>.</p>
+
+<h2 id="s3">3. Who is stopped</h2>
+<p><b>The Sheriff's own numbers, February–August 2026</b> (given to KUER):</p>
+<div class="bars" aria-label="Sheriff encounter outcomes">
+<div class="bar"><span class="bl">Encounters, mostly traffic stops</span><span class="bv" style="width:100%">404</span></div>
+<div class="bar"><span class="bl">Released with a citation or warning</span><span class="bv" style="width:51.5%">208</span></div>
+<div class="bar"><span class="bl">Taken into ICE custody</span><span class="bv" style="width:23%">93</span></div>
+<div class="bar"><span class="bl">No action taken</span><span class="bv" style="width:18.3%">74</span></div>
+<div class="bar"><span class="bl">Arrested on state or local charges only</span><span class="bv" style="width:7.2%">29</span></div>
+</div>
+<p><b>ICE's arrest data</b> (obtained by the Deportation Data Project, a UC Berkeley research group, and analyzed by KUER), Oct. 1, 2025 – Aug. 5, 2026:</p>
+<ul>
+<li>In Ogden, <b>39 of 91</b> people arrested through 287(g) had a criminal conviction, <b>35</b> had no criminal history, and <b>17</b> had pending charges.</li>
+<li>Countywide, <b>39%</b> of people arrested under 287(g) had no criminal charges or convictions.</li>
+<li>The data doesn't list what crimes the convictions were for.</li>
+<li>Statewide, KSL reported that in July 2026, 2.6% of Utah immigrant detainees had violent-crime convictions.</li>
+<li><span class="tag open">Disputed by ICE</span> ICE told KUER the Deportation Data Project "is not accurate."</li>
+</ul>
+<p>Commissioner Bolos told KUER that when the agreement was approved, the Sheriff assured commissioners it would target "the worst of the worst." The Sheriff told KUER that phrase is open to interpretation and that the agreement is not limited to that group.</p>
+
+<h2 id="s4">4. Three ICE cases in Weber County since late August</h2>
+<ol class="steps">
+<li><b>Aug. 25, Ogden.</b> A man in an unmarked SUV identified himself as an ICE agent to an Ogden officer working an unrelated call near 22nd Street and Porter Avenue. <a href="https://webercountyhive.substack.com/p/the-officer-who-wasnt-elected-the">The Hive covered this Sept. 24.</a></li>
+<li><b>Oct. 22, Riverdale.</b> A Weber County deputy trained under the agreement stopped a Chilean couple, Pablo Oyarce, 25, and Javiera Galvez, 26, over a canceled or suspended registration. Neither had a valid driver's license. Both were booked into the Weber County Jail for ICE. Their daughter was two months old. <b>This is the only one of the three made by a Weber County deputy under the agreement.</b>
+  <ul>
+  <li>They came in 2024 on the Visa Waiver Program and later applied for asylum, on the advice of a person they believed was an attorney, who charged them $5,000. Their current attorney told KUER they were not eligible for asylum.</li>
+  <li>When their asylum cases were sent to immigration court, neither received notice of a hearing (Latin Times). Galvez told KUER she had updated their address with U.S. Citizenship and Immigration Services but didn't know she also had to update it separately with the immigration court.</li>
+  <li>They were under a removal order she said they didn't know about. They flew to Chile on Nov. 5.</li>
+  </ul></li>
+<li><b>Week of Nov. 9, Ogden.</b> ICE arrested Honduran musician Emmanuel Lobo after a traffic stop; KUTV reported he may have an expired visa. Ogden police and the Weber County Sheriff's Office both said they had no role.</li>
+</ol>
+<div class="key"><b>What asylum requires (U.S. Justice Department)</b>
+<ul>
+<li>Past persecution, or a well-founded fear of it, because of race, religion, nationality, political opinion, or membership in a particular social group.</li>
+<li>No safe place to move within the home country.</li>
+<li>Applying within one year of entering the U.S., unless extraordinary circumstances prevented it. Not knowing about asylum doesn't count.</li>
+</ul>
+Reasons like work, school or a better life aren't on the list. The couple's attorney didn't say publicly why they weren't eligible.</div>
+<div id="map" role="img" aria-label="Map of places in this record"></div>
+<p class="small">Map markers are approximate (city or intersection level). No home addresses are shown.</p>
+
+<h2 id="s5">5. 90 days to leave, 1,000 days to be heard</h2>
+<p>People who visit on the Visa Waiver Program get <b>90 days</b>. The stay generally can't be extended, and they can't change status without leaving. Every visitor signs a form giving up the right to contest removal, except by applying for asylum. Applying for asylum puts them in the immigration court line.</p>
+<div class="mermaid">
+flowchart TD
+  A["Visa Waiver visit<br/>90 days"] --> B{"Stays past<br/>90 days?"}
+  B -- "Leaves" --> C["Trip ends"]
+  B -- "Applies for asylum" --> D["Immigration court line<br/>Utah average already waited: 856 days"]
+  B -- "Doesn't apply" --> E["Can be removed<br/>without a hearing"]
+  D --> F["Waits at home<br/>(most people)"]
+  D --> G["Waits in detention<br/>(faster court calendar)"]
+</div>
+<div class="tablewrap"><table>
+<tr><th>The wait</th><th>Days</th><th>Years</th></tr>
+<tr><td>Visa Waiver stay allowed</td><td>90</td><td>0.25</td></tr>
+<tr><td>Utah court, average days already waited (Sept. 2026)</td><td>856</td><td>2.3</td></tr>
+<tr><td>Nationwide, average days already waited (Sept. 2026)</td><td>970</td><td>2.7</td></tr>
+<tr><td>People with asylum applications: wait just to get a hearing scheduled</td><td>1,764</td><td>4.8</td></tr>
+</table></div>
+<p><b>1,000 days is 2.74 years.</b> Utah's court had 49,192 pending cases in March with four judges, one fewer than in spring 2025. In September a Utah immigration judge said in court that the court is severely understaffed, with two clerks for more than 46,000 cases.</p>
+
+<h3 id="s5b">Check a country: how long has the average case waited?</h3>
+<div class="checker">
+<label for="ctry">Choose a country (top 10 in the national backlog, plus Chile)</label>
+<select id="ctry" onchange="showWait()">
+<option value="">Choose one</option>
+</select>
+<div id="waitout" aria-live="polite"></div>
+</div>
+<p class="small">Source: TRAC Immigration Court Backlog tool, Syracuse University, court records through September 2026, read in the browser. "Days waited" counts time already spent waiting; cases aren't finished, so the full wait will be longer.</p>
+
+<h2 id="s6">6. Where people wait</h2>
+<p>Immigration court runs two separate lines.</p>
+<div class="mermaid">
+flowchart TD
+  A["Immigration court case"] --> B["At home<br/>non-detained docket<br/>years of waiting"]
+  A --> C["In custody<br/>detained docket<br/>about 6–9 weeks, often longer now"]
+</div>
+<p><b>1. At home (the "non-detained" docket).</b> Most of the 3 million people in the backlog live in their communities while they wait. They must keep their address current with the court and come to every hearing. If they miss one, a judge can order them removed on the spot. Asylum applicants can't get a work permit until 180 days after filing.</p>
+<p><b>2. In custody (the "detained" docket).</b> The median detained case took 42 to 62 days to finish each year from FY2019 to FY2024 (Justice Department court data). The court system's new goal is to finish 95% of detained cases within 60 days and 95% of non-detained cases within one year. Some still wait much longer: in mid-January 2026, 7,252 people had been held at least six months.</p>
+<p><b>What changed:</b> before 2025, a person arrested inside the country could usually ask a judge for bond and wait at home. Under a policy upheld in September 2025 (<i>Matter of Yajure Hurtado</i>), most can't. The Supreme Court has agreed to hear a challenge to the mandatory detention policy.</p>
+
+<h2 id="s7">7. Showing up to the appointment</h2>
+<ul>
+<li><b>Green card interviews, Salt Lake City.</b> ICE arrested Jair Celis at his final green card interview. He came to the U.S. young on a visa and had been married to his U.S. citizen wife for five years. His attorney said he was 30 minutes from an approval interview. KUER reported a second case: a youth soccer coach arrested at his interview with his U.S. citizen wife. Overstaying a tourist visa is not, by itself, a bar to a marriage-based green card.</li>
+<li><b>After a case is dismissed.</b> Since a May 20, 2025 ICE memo, government attorneys have asked judges to dismiss some immigration cases, and agents arrest the person after dismissal and place them in fast-track removal. Salt Lake City is on the American Immigration Lawyers Association's list of cities where this was reported. A federal judge in California later blocked the courthouse-arrest policy nationwide.</li>
+<li><b>Utah state courthouse.</b> In February 2026, several ICE arrests happened inside Salt Lake City's Matheson Courthouse in one week.</li>
+<li><b>Missing a hearing.</b> In one day of hearings KUER observed in Utah, 52 people who didn't come were ordered deported.</li>
+</ul>
+
+<h2 id="s8">8. What detention costs per person, per day</h2>
+<div class="tablewrap"><table>
+<tr><th>Where</th><th>Per day</th><th>Source</th></tr>
+<tr><td>County jails, typical</td><td>$70–$110</td><td>Brennan Center</td></tr>
+<tr><td>Salt Lake County jail</td><td>$73.10</td><td>KUER</td></tr>
+<tr><td>Washington County jail</td><td>$82</td><td>KUER</td></tr>
+<tr><td>Tooele County jail</td><td>$85</td><td>KUER</td></tr>
+<tr><td>ICE's middle (median) rate, all contracts</td><td>$92</td><td>GAO, via Axios</td></tr>
+<tr><td>Florida's state-run "Alligator Alcatraz"</td><td>$249</td><td>GAO, via Axios</td></tr>
+</table></div>
+<ul>
+<li>Utah has no ICE detention center. KUER's 2025 list of Utah jails holding ICE detainees did not include Weber County. The Weber County budget's Federal Immigration jail line doesn't list days or people, so a daily rate can't be figured from it.</li>
+<li>GEO Group and CoreCivic, the two largest private prison companies, reported $1.4 billion in revenue in one quarter this spring.</li>
+<li>DHS says one self-deportation costs $5,100. At ICE's $92 median rate, 30 days of detention is about $2,760 (our math).</li>
+</ul>
+
+<h2 id="s9">9. Was it done this way before 2025?</h2>
+<div class="tablewrap"><table>
+<tr><th></th><th>Before 2025</th><th>Now</th></tr>
+<tr><td>People held on an average day</td><td>Record about 50,200 (FY2019); about 31,000 in July 2023</td><td>Average 66,000 (July 2026); topped 70,000</td></tr>
+<tr><td>How long current detainees have been held</td><td>About a week less when the administration began</td><td>73.6 days</td></tr>
+<tr><td>Bond while waiting</td><td>Generally available for people arrested inside the country</td><td>Generally not available</td></tr>
+<tr><td>Waiting outside detention</td><td>At least 316,700 people monitored (ankle monitors, phone check-ins) under the Biden administration</td><td>More people held in detention instead</td></tr>
+<tr><td>Arrests at appointments</td><td>Rare; written limits on courthouse arrests (April 2021) and "protected areas" (October 2021); 17 people detained at marriage interviews in 2018, mostly with prior removal orders</td><td>Limits rescinded Jan. 20, 2025; arrests at green card interviews and after case dismissals</td></tr>
+<tr><td>Cases ending in voluntary departure</td><td>5% (last six months of the Biden administration)</td><td>31% (Sept. 2025–Feb. 2026), Vera Institute</td></tr>
+<tr><td>Deaths in ICE custody</td><td>24 over the four years before FY2025</td><td>23 in FY2025; 37 in FY2026, the most in ICE's history</td></tr>
+<tr><td>Private detention share</td><td>73% (2017); 81% (Jan. 2020); over 90% (July 2023)</td><td>Private companies still hold most detainees</td></tr>
+<tr><td>Task Force model</td><td>Used under Bush; ended by the Obama administration in 2012 after a Justice Department investigation found racial profiling in Maricopa County, Ariz.</td><td>Revived in early 2025; 1,412 active agreements of all kinds by Feb. 2026, up from 45 signed in 2019</td></tr>
+</table></div>
+<p class="small">"How long current detainees have been held" counts people still in custody. It isn't the same measure as the average length of finished stays, which was about 44 days as of September 2025.</p>
+
+<h2 id="s10">10. Why some people leave on their own</h2>
+<ul>
+<li><b>Detention.</b> A Florida legal aid director described conditions so poor that people give up. A Texas legal aid director said detention appears to pressure people to stop fighting their cases.</li>
+<li><b>Payment.</b> DHS pays $2,600 plus a flight home to people who leave through its CBP Home app. DHS says a self-departure costs $5,100, compared with more than $18,000 to arrest, detain and deport.</li>
+<li><b>Being left alone until departure.</b> People who sign up and pass vetting are temporarily deprioritized for arrest. DHS says leaving this way may preserve a chance to return legally.</li>
+<li><b>Some can't leave.</b> AP reported one detained man asked at least five times to be sent home, and another was held more than a year without seeing a judge after saying he was ready to go.</li>
+<li>DHS says 1.9 million people have self-deported since January 2025. The Brookings Institution said DHS's numbers should not be considered a serious source.</li>
+</ul>
+
+<h2 id="s11">11. What the polls actually asked</h2>
+<p>A comment circulating locally says 87% of Americans agree with the Sheriff's Office. We did not find a poll that says that.</p>
+<ul>
+<li>Harvard CAPS/Harris polls found 77–80% of registered voters support "deporting immigrants who are here illegally and have committed crimes." That question doesn't name a crime and doesn't ask about 287(g).</li>
+<li>Pew Research Center asked about specific situations. Among people who favor some deportations, 97% of both parties support deporting people who committed violent crimes. Far fewer support deporting people who have a job (15%), have U.S.-born children (14%), came as children (9%), or are married to a U.S. citizen (5%).</li>
+<li>A Deseret News/Hinckley Institute poll found a majority of Utah voters oppose ICE deportation methods.</li>
+</ul>
+
+<h2 id="s12">12. The process: what was done by the rules</h2>
+<div class="tablewrap"><table>
+<tr><th>Step</th><th>What the record shows</th></tr>
+<tr><td>Agreement approved</td><td><span class="tag doc">Public meeting</span> The commission approved the 287(g) agreement in a public meeting in 2025.</td></tr>
+<tr><td>Reimbursement agreement</td><td><span class="tag doc">Public meeting</span> Approved Aug. 18, 2026 on the consent agenda, with other items in one vote.</td></tr>
+<tr><td>2027 budget</td><td><span class="tag doc">Noticed hearing</span> Public hearing Nov. 24, 2026; more than 20 people spoke. Final vote expected Dec. 15.</td></tr>
+<tr><td>Public records</td><td><span class="tag open">Limited</span> The contract requires the Sheriff's Office to coordinate with ICE before releasing information to the media, and information developed under the agreement falls under ICE's control. KUER's request for records on one stop and booking was denied.</td></tr>
+<tr><td>Follow-up</td><td><span class="tag open">Pending</span> Commissioners said they would meet with the Sheriff, county attorneys and ICE. Commissioner Bolos said she would share what she learns.</td></tr>
+</table></div>
+
+<h2 id="s13">13. What an auditor would check</h2>
+<ul>
+<li>What the Jail's $214,000 "Federal Immigration" line pays for, and how many people and days it covers.</li>
+<li>Whether any of the "Jail Federal Inmates" ($3,000,000) or "Federal Transport Reimb" ($110,000) money comes from ICE.</li>
+<li>How the $115,000 one-time payment was spent (vehicle and equipment).</li>
+<li>How many of the 93 people taken into ICE custody had criminal convictions, and for what.</li>
+<li>How deputy hours billed to ICE are tracked against hours paid by the county.</li>
+</ul>
+
+<h2 id="s14">14. Questions to ask, and to whom</h2>
+<div class="tablewrap"><table>
+<tr><th>Ask</th><th>Question</th></tr>
+<tr><td>Weber County Commission</td><td>What does the Jail's $214,000 "Federal Immigration" line pay for? Will the Dec. 15 final budget keep both lines?</td></tr>
+<tr><td>Weber County Sheriff's Office</td><td>How many of the 93 people taken into ICE custody had criminal convictions, and for what?</td></tr>
+<tr><td>Commissioners Bolos, Froerer and Harvey</td><td>What came out of the meeting with the Sheriff, county attorneys and ICE, and will the answers be shared publicly?</td></tr>
+<tr><td>Weber County Clerk/Auditor</td><td>How are deputy hours billed to ICE tracked against county payroll?</td></tr>
+<tr><td>Your Utah legislators</td><td>Should Utah law set rules for what local 287(g) agreements may cover or report?</td></tr>
+</table></div>
+
+
+<h3>How to reach them</h3>
+<div class="tablewrap"><table class="reach">
+<tr><th>Who</th><th>Phone</th><th>Email or address</th></tr>
+<tr><td>Commissioner Gage Froerer</td><td>801-399-8590</td><td>gfroerer@webercountyutah.gov</td></tr>
+<tr><td>Commissioner Sharon Bolos</td><td>801-399-8589</td><td>sbolos@webercountyutah.gov</td></tr>
+<tr><td>Commissioner Jim Harvey</td><td>801-399-8588</td><td>jharvey@webercountyutah.gov</td></tr>
+<tr><td>Weber County Commission office</td><td>801-399-8406</td><td>2380 Washington Blvd., Suite 360, Ogden, UT 84401</td></tr>
+<tr><td>Commissioner-elect Jon Beesley (takes office January 2027)</td><td>—</td><td><a href="mailto:Jonforweber@gmail.com">Jonforweber@gmail.com</a> (campaign email from his state candidate filing)</td></tr>
+<tr><td>Commissioner-elect Duane Kearsley (takes office January 2027)</td><td>—</td><td><a href="mailto:dkears1@outlook.com">dkears1@outlook.com</a> · <a href="https://votekearsley.com">votekearsley.com</a> (campaign contact from his state candidate filing)</td></tr>
+<tr><td>Weber County Sheriff's Office (Sheriff Ryan Arbon)</td><td>Records: 801-778-6661 · GRAMA: 801-778-6653</td><td>1400 Depot Drive, Ogden, UT 84404 · records requests: <a href="https://webercountyut.nextrequest.com">webercountyut.nextrequest.com</a></td></tr>
+</table></div>
+<p class="small">Jon Beesley and Duane Kearsley take office in January 2027; their contacts are campaign contacts from their state candidate filings (vote.utah.gov), since they have no county addresses yet. Public comment is taken at Weber County Commission meetings at the Weber Center, 2380 Washington Blvd. Contact details are from the county's commissioner and Sheriff's Office web pages, checked Nov. 29, 2026. The Sheriff's Office does not list a general email address.</p>
+
+<h2 id="s15">15. People in this record, and why</h2>
+<div class="tablewrap"><table>
+<tr><th>Person</th><th>Role in this record</th><th>Elsewhere in the Hive</th></tr>
+<tr><td>Ryan Arbon</td><td>Weber County Sheriff; signed and runs the 287(g) agreement</td><td>—</td></tr>
+<tr><td>Sharon Bolos</td><td>Weber County Commissioner; voted for the agreement in 2025; told KUER she has questions after the October arrest</td><td>—</td></tr>
+<tr><td>Gage Froerer</td><td>Weber County Commissioner; said the issue would be addressed within two to three weeks of Nov. 24</td><td><a href="weber-housing-authority.html">Weber Housing Authority (TR 200.14)</a></td></tr>
+<tr><td>Jim Harvey</td><td>Weber County Commissioner; questioned whether the couple fit "the worst of the worst"</td><td>—</td></tr>
+</table></div>
+
+<h2 id="s16">16. Words you will see</h2>
+<dl class="gloss">
+<dt>287(g) agreement</dt><dd>A contract that lets trained local officers do some immigration enforcement work for ICE.</dd>
+<dt>Task Force Model</dt><dd>The kind of 287(g) agreement that lets trained officers question and arrest people for immigration status during regular patrol work.</dd>
+<dt>Visa Waiver Program</dt><dd>Lets visitors from certain countries come for up to 90 days without a visa. Visitors give up the right to contest removal except by applying for asylum.</dd>
+<dt>Detainer</dt><dd>An ICE request asking a jail to hold someone so ICE can pick them up.</dd>
+<dt>Removal order</dt><dd>A judge's order that a person must leave the U.S. It can be issued when a person misses a hearing.</dd>
+<dt>Detained docket / non-detained docket</dt><dd>The two immigration court lines: people held in custody, and people waiting at home.</dd>
+<dt>Voluntary departure / self-deportation</dt><dd>Leaving the U.S. on your own instead of being formally deported.</dd>
+<dt>Consent agenda</dt><dd>A group of routine items a governing body approves together in one vote.</dd>
+</dl>
+
+<h2 id="sources">Sources</h2>
+<details>
+<summary>Show all sources and how each was read</summary>
+<ul>
+<li><a href="https://webercountyutah.gov/Transparency/budget/2027-tentative-budget.pdf">Weber County 2027 Tentative Budget</a> — PDF text extracted for the whole book; pages 39 and 41 checked on rendered pages; page 184 read from extracted text only</li>
+<li><a href="https://www.ksl.com/article/51648193/weber-county-accord-with-ice-to-crack-down-on-illegal-immigration-draws-fire-sheriff-defends-it">KSL, Nov. 25, 2026: Nov. 24 hearing, Sheriff's response, statewide detainee data</a> — HTML summary read</li>
+<li><a href="https://app.govly.com/public/meetings/133570">Govly meeting summary, Nov. 24, 2026</a> — HTML summary read</li>
+<li><a href="https://citizenportal.ai/articles/11670610/utah/weber-county/weber-county-commission-and-boards/weber-county-commission/commissioners-approve-tentative-2027-budget-package-with-no-property-tax-increase">CitizenPortal: tentative budget, Nov. 24 hearing and Dec. 15 adoption</a> — search summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-08-26/weber-county-287g-ice-agreement-reembursement">KUER, Aug. 26, 2026: billing ICE, one-time payment, Ogden arrest data</a> — search summary read</li>
+<li><a href="https://www.ksl.com/article/51615606/weber-county-inks-accord-with-feds-to-get-reimbursed-for-immigration-enforcement-action">KSL: reimbursement agreement on the consent agenda</a> — search summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-11-06/chilean-couple-utah-ice-arrest-deportation-weber-county-commissioners">KUER, Nov. 6, 2026: commissioners, Sheriff's encounter numbers, 39% figure</a> — HTML summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-03-27/what-to-know-about-how-weber-countys-partnership-with-ice-works">KUER, March 27, 2026: how the agreement works, records limits</a> — HTML summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-09-04/utah-ice-arrest-data-city-breakdown">KUER, Sept. 4, 2026: arrests by city, ICE statement</a> — HTML summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-11-03/immigration-deportations-notorio-lawyer-scams-utah">KUER, Nov. 3, 2026: the couple's address, the $5,000 and their attorney</a> — HTML summary read</li>
+<li><a href="https://www.latintimes.com/chilean-couple-ice-arrest-utah-immigration-case-600916">Latin Times: no hearing notice received</a> — search summary read</li>
+<li><a href="https://www.sltrib.com/news/2026/10/24/ogden-protest-planned-utah-couple/">Salt Lake Tribune, Oct. 24, 2026</a> — search summary read</li>
+<li><a href="https://www.abc4.com/news/wasatch-front/mother-reunited-with-baby-ice-detention-attorney/">ABC4, Oct. 26, 2026</a> — search summary read</li>
+<li><a href="https://kutv.com/news/local/video-of-ice-arrest-in-ogden-goes-viral">KUTV, Nov. 11, 2026: Emmanuel Lobo</a> — HTML summary read</li>
+<li><a href="https://www.ksl.com/article/51645107/new-ogden-policy-pinpoints-when-police-may-offer-aid-during-immigration-enforcement-actions">KSL: new Ogden police policy</a> — search summary read</li>
+<li><a href="https://webercountyhive.substack.com/p/the-officer-who-wasnt-elected-the">Weber County Hive, Sept. 24, 2026</a> — our own reporting</li>
+<li><a href="https://tracreports.org/phptools/immigration/backlog/">TRAC Immigration Court Backlog tool</a> — tables read in the browser</li>
+<li><a href="https://tracreports.org/whatsnew/email.260506.html">TRAC, May 6, 2026: asylum hearing wait</a> — search summary read</li>
+<li><a href="https://tracreports.org/reports/780/">TRAC report 780: removal order wait times</a> — search summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-05-18/will-a-new-judge-help-utahs-immigration-court-cut-a-49-000-case-backlog">KUER, May 18, 2026: Utah court backlog</a> — search summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-09-29/utah-immigration-court-staffing-faster-case-process">KUER, Sept. 29, 2026: Utah court staffing</a> — search summary read</li>
+<li><a href="https://www.kuer.org/politics-government/2026-07-08/utahs-immigration-court-is-speeding-up-hearings-and-deportations">KUER, July 8, 2026: 52 ordered deported</a> — search summary read</li>
+<li><a href="https://justia.com/immigration/visa-waiver-program">Justia: Visa Waiver Program</a> and <a href="https://www.law.cornell.edu/uscode/8/1187.html">8 U.S.C. § 1187</a> — search summary read</li>
+<li><a href="https://www.justice.gov/eoir/asylum-withholding-removal-convention-against-torture">U.S. Justice Department (EOIR): asylum requirements</a> — search summary read</li>
+<li><a href="https://www.justice.gov/eoir/media/1344866/dl">U.S. Justice Department (EOIR): median completion times for detained cases</a> — search summary read</li>
+<li><a href="https://flatwaterfreepress.org/amid-ice-crackdown-detained-docket-dominates-omaha-courts-attention-worsening-backlog/">Flatwater Free Press: new court performance goals</a> — search summary read</li>
+<li><a href="https://www.cbsnews.com/news/immigration-migrants-us-asylum-process-legal-limbo">CBS News: asylum waits and work permits</a> — search summary read</li>
+<li><a href="https://www.fox13now.com/news/local-news/northern-utah/dozens-protest-ice-arrest-in-salt-lake-city-of-man-attending-final-green-card-interview">FOX 13: Jair Celis</a>, <a href="https://www.ksl.com/article/51416180">KSL: Celis attorney</a>, <a href="https://www.kuer.org/politics-government/2025-12-05/ice-arrests-a-man-at-his-salt-lake-city-green-card-interview">KUER, Dec. 5, 2025</a> — search summaries read</li>
+<li><a href="https://immpolicytracking.org/policies/ice-arrests-and-detains-noncitizens-attending-immigration-court-hearings/">Immigration Policy Tracking Project: courthouse arrests</a> and <a href="https://assets.aila.org/files/4cb4f98e-45d1-43f2-a44d-f930d6fca76b/25053003.pdf">AILA report</a> — search summaries read</li>
+<li><a href="https://kutv.com/news/nation-world/california-judge-casey-pitts-san-francisco-blocks-trump-administrations-immigration-court-arrests-nationwide-ice-agents-courthouses-deportations-expedited-removal-homeland-security">KUTV: nationwide ruling</a> — search summary read; ruling date not yet confirmed</li>
+<li><a href="https://www.kuer.org/politics-government/2026-02-12/ice-arrests-in-utah-courtrooms-will-change-how-courts-work-attorney-says">KUER, Feb. 12, 2026: Matheson Courthouse</a> — search summary read</li>
+<li><a href="https://news.bgov.com/social-justice/in-overloaded-immigration-courts-detainees-fight-long-odds-1">Bloomberg Government: bond history</a>, <a href="https://www.yahoo.com/news/articles/migrants-languish-us-detention-centers-050631882.html">AP: detention lengths</a>, <a href="https://www.tpr.org/news/2026-03-26/the-human-and-financial-costs-rack-up-as-immigration-detention-expands">Texas Public Radio</a>, <a href="https://www.migrationpolicy.org/journal/policy-beat/ice-mandatory-detention-deaths">Migration Policy Institute</a>, <a href="https://www.migrationpolicy.org/article/trump-immigrant-detention">Migration Policy Institute (record population)</a>, <a href="https://www.findlaw.com/?p=215899">FindLaw</a> — search summaries read</li>
+<li><a href="https://www.webercountyutah.gov/County_Commission/">Weber County Commission pages (commissioner phone and email)</a> and <a href="https://www.webercountyutah.gov/sheriff/index.php">Weber County Sheriff's Office page</a> — HTML summary read, Nov. 29, 2026</li>
+<li><a href="https://www.kuer.org/politics-government/2025-09-16/theres-no-ice-detention-center-in-utah-but-some-county-jails-hold-detainees">KUER: Utah jails holding ICE detainees</a> — HTML summary read</li>
+<li><a href="https://www.brennancenter.org/our-work/research-reports/how-ices-budget-boom-changing-immigration-detention">Brennan Center</a>, <a href="https://www.axios.com/2026/09/25/ice-detention-expansion-waste-gao-report">Axios (GAO bed rates)</a>, <a href="https://www.npr.org/2026/08/08/nx-s1-5923881/geo-group-corecivic-immigration-detention">NPR (private prison revenue)</a> — summaries read</li>
+<li><a href="https://www.aclu.org/news/civil-liberties/more-of-the-same-private-prison-corporations-and-immigration-detention-under-the-biden-administration">ACLU</a>, <a href="https://news.yahoo.com/biden-vowed-reform-immigration-detention-101212811.html">Reuters</a>, <a href="https://statista.com/chart/24058/private-prisons">Statista</a> — private detention shares, search summaries read</li>
+<li><a href="https://www.thenation.com/article/society/migrants-ice-alternatives-detention">The Nation: monitoring numbers</a> — search summary read</li>
+<li><a href="https://www.aclum.org/en/node/1644">ACLU of Massachusetts: 2018 marriage interview arrests</a>, <a href="https://nafsa.org/regulatory-information/dhs-rescinds-biden-protected-areas-enforcement-policy">NAFSA: protected areas rescinded</a>, <a href="https://niwaplibrary.wcl.american.edu/wp-content/uploads/ICE-Courthouse-Enforcement-Guidance.pdf">ICE courthouse guidance</a> — search summaries read</li>
+<li><a href="https://www.npr.org/2026/02/17/nx-s1-5707449/local-police-immigration-cooperation-287g">NPR: 287(g) counts</a>, <a href="https://www.wgbh.org/news/2026-02-17/little-used-ice-agreements-with-local-police-have-exploded-under-trump">GBH: Bush and Obama history</a>, <a href="https://stateline.org/2025/02/21/ice-lets-local-officials-stop-immigrants-on-the-streets-as-task-force-program-is-back/">Stateline: task force revival</a> — search summaries read</li>
+<li><a href="https://www.cbsnews.com/minnesota/news/what-is-self-deportartion">CBS News: stipend</a>, <a href="https://www.cbsnews.com/news/dhs-undocumented-migrants-self-deportation-offer-increased">CBS News: DHS totals</a>, <a href="https://www.goodmorningamerica.com/news/story/dhs-increasing-deportation-stipend-1000-2600-129420562">ABC News: Brookings</a>, <a href="https://www.everycrsreport.com/files/2025-06-12_IF13030_e24e1bcc4480ea6bc01efc569f2bfac4ff7a3479.html">Congressional Research Service</a> — search summaries read</li>
+<li><a href="https://cis.org/Arthur/Latest-HarvardHarris-Poll-Shows-Increasing-Support-Mass-Deportations">Center for Immigration Studies (Harvard/Harris)</a>, <a href="https://www.pewresearch.org/race-and-ethnicity/2025/03/26/americans-views-of-deportations/">Pew Research Center</a>, <a href="https://www.deseret.com/politics/2026/01/28/utah-leaders-work-with-ice-to-avoid-chaos-in-minneapolis">Deseret News (Utah poll)</a> — search summaries read</li>
+</ul>
+<p class="small">"Summary" means the document was read through a tool that returns a summary of its text, not by viewing rendered pages.</p>
+</details>
+</main>
+
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=2"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});
+var WAIT={"Venezuela":[480101,823],"Mexico":[400915,1033],"Guatemala":[221002,1231],"Colombia":[217895,874],"Honduras":[206521,1157],"Haiti":[190112,823],"Cuba":[169477,953],"Ecuador":[147682,966],"Nicaragua":[110312,1024],"India":[99917,946],"Chile":[null,781]};
+(function(){var s=document.getElementById('ctry');Object.keys(WAIT).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;s.appendChild(o);});})();
+function showWait(){
+  var k=document.getElementById('ctry').value, out=document.getElementById('waitout');
+  if(!k){out.innerHTML='';return;}
+  var d=WAIT[k][1], n=WAIT[k][0], y=(d/365.25).toFixed(1), max=1300;
+  out.innerHTML='<b>'+k+':</b> the average pending case has already waited <b>'+d.toLocaleString()+' days</b> (about '+y+' years)'+(n?' &middot; '+n.toLocaleString()+' cases waiting':'')+'.'+
+   '<div class="small" style="margin-top:8px">Visa Waiver stay: 90 days</div><div class="wbar v" style="width:'+(90/max*100)+'%"></div>'+
+   '<div class="small">'+k+', days already waited: '+d.toLocaleString()+'</div><div class="wbar" style="width:'+(d/max*100)+'%"></div>';
+}
+var map=L.map('map',{scrollWheelZoom:false}).setView([41.21,-111.98],11);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+[[41.2216,-111.9706,'Weber Center, 2380 Washington Blvd.: County Commission meetings, including the Nov. 24 budget hearing'],
+ [41.2232,-111.9622,'Near 22nd Street and Porter Avenue, Ogden: Aug. 25 encounter (intersection level)'],
+ [41.1769,-111.9885,'Riverdale: Oct. 22 traffic stop of the Chilean couple (city level)'],
+ [41.2400,-111.9700,'Ogden: week of Nov. 9 arrest of Emmanuel Lobo (city level, location not reported)']
+].forEach(function(m){L.marker([m[0],m[1]]).addTo(map).bindPopup(m[2]);});
+</script>
+</body>
+</html>

@@ -113,6 +113,16 @@ var HBX = {
       "name": "The Clean Energy Charge, in Plain Words"
     },
     {
+      "callNumber": "TR 100.21",
+      "slug": "weber-county-ice-agreement",
+      "name": "90 Days to Leave, 1,000 Days to Be Heard: Weber County's ICE Agreement"
+    },
+    {
+      "callNumber": "TR 100.22",
+      "slug": "weber-county-ice-agreement-plain",
+      "name": "Weber County's ICE Agreement, in Plain Words"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"
