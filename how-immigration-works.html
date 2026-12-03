@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Gets Due Process? How Immigration Works, the Laws, the Constitution and the Bottlenecks</title>
+<meta name="description" content="What people say vs. what the record shows about immigration: the Constitution, the laws, wait times, removals, costs and harm, with Utah and Weber County numbers.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  :root{
+    --navy:#1b2a4a; --blue:#1f5fbf; --light:#eef3fb; --line:#cfd9ea;
+    --ink:#1b2a4a; --muted:#4a5a78; --ok:#1e7a46; --okbg:#e7f5ec; --open:#8a5a00; --openbg:#fff4dc;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6}
+  header.top{background:var(--navy);color:#fff;padding:18px 16px}
+  header.top .brand{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  header.top h1{margin:6px 0 4px;font-size:34px;line-height:1.2}
+  header.top .sub{font-size:19px;opacity:.95}
+  .dates{font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:10px;opacity:.85}
+  main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+  h2{font-size:28px;margin:44px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+  h3{font-size:22px;margin:26px 0 8px}
+  a{color:var(--blue)}
+  .plain{background:var(--light);border-left:6px solid var(--blue);padding:14px 16px;margin:14px 0;border-radius:4px}
+  .plain b.lbl{display:block;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
+  .key{border:2px solid var(--navy);padding:14px 16px;border-radius:6px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  tr:nth-child(even) td{background:#f7f9fd}
+  .tablewrap{overflow-x:auto}
+  .tag{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .tag.doc{background:var(--okbg);color:var(--ok)}
+  .tag.open{background:var(--openbg);color:var(--open)}
+  .pending{background:var(--openbg);border:1px dashed var(--open);padding:12px 14px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  .counter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .counter div{flex:1 1 150px;background:var(--light);border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center;font-family:Arial,Helvetica,sans-serif}
+  .counter b{display:block;font-size:30px;color:var(--navy)}
+  .counter span{font-size:14px;color:var(--muted)}
+  #map{height:420px;border:2px solid var(--navy);border-radius:6px;margin:12px 0}
+  .mermaid{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:14px 0;text-align:center}
+  .checker{border:2px solid var(--blue);border-radius:8px;padding:16px;margin:16px 0;background:#fbfdff}
+  .checker label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;margin:12px 0 4px}
+  .checker select{width:100%;font-size:18px;padding:8px;border:1px solid var(--line);border-radius:4px}
+  .checker button{margin-top:14px;font-size:19px;padding:10px 18px;background:var(--blue);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  #result{margin-top:14px;font-size:19px}
+  details{border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:8px 14px}
+  summary{cursor:pointer;font-weight:bold;font-size:20px}
+  .gloss dt{font-weight:bold;margin-top:12px}
+  .gloss dd{margin:2px 0 0 0}
+  .small{font-size:16px;color:var(--muted)}
+  footer{background:var(--navy);color:#fff;padding:18px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-align:center}
+  footer a{color:#cfe0ff}
+  ol.steps li{margin-bottom:10px}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.hs-toc a{font:600 15px Arial,sans-serif;background:#eef3fb;border:1px solid #cfd9ea;border-radius:6px;padding:6px 10px;text-decoration:none;color:#1b2a4a}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+
+.bars{margin:14px 0}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.bar .bl{flex:0 0 42%}
+.bar .bv{display:block;background:var(--blue);color:#fff;font-weight:bold;padding:6px 10px;border-radius:4px;min-width:48px}
+#waitout{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.wbar{height:30px;background:var(--blue);border-radius:4px;margin:4px 0 10px}
+.wbar.v{background:#7a8aa6}
+@media(max-width:600px){.bar .bl{flex-basis:50%}}
+table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+
+/* companion explainer components */
+.quote{background:var(--light);border-left:6px solid var(--blue);padding:12px 18px;margin:14px 0;font-size:20px}
+.quote .src{display:block;font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--muted);margin-top:6px}
+.note{background:var(--light);border-left:6px solid var(--blue);padding:12px 16px;margin:16px 0;font-size:18px}
+.v-true{color:var(--ok);font-weight:bold}.v-part{color:var(--open);font-weight:bold}.v-no{color:#9b1c1c;font-weight:bold}
+td.red{background:#fde8e8!important}td.yel{background:#fff3cd!important}td.grn{background:#e6f4ea!important}
+td.band{background:var(--navy)!important;color:#fff;font-weight:bold;font-family:Arial,Helvetica,sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{border:2px solid var(--line);border-radius:8px;padding:12px 16px}.box h3{margin-top:0}
+.harder h3{color:#9b1c1c}.easier h3{color:var(--ok)}
+.hbars{margin:14px 0 20px}
+.hbar{display:grid;grid-template-columns:200px 1fr 90px;align-items:center;gap:10px;margin:7px 0;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+.hbar .track{background:#eef2f7;border-radius:6px;height:26px}
+.hbar .fill{background:var(--blue);height:26px;border-radius:6px}.hbar .fill.alt{background:#7aa7ea}
+.hbar .num{font-weight:bold}
+.mermaid{font-size:20px}
+.people td:first-child{font-weight:bold}
+@media(max-width:700px){.two{grid-template-columns:1fr}.hbar{grid-template-columns:110px 1fr 70px}}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · Explainer · Immigration</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="top">
+  <div class="brand">Transparency · Explainer · Companion to the Weber County ICE case file</div>
+  <h1>Who Gets Due Process? How Immigration Works: the Laws, the Constitution, and Where the Line Backs Up</h1>
+  <div class="sub">What people say vs. what the record shows: the Constitution, the laws, the waits, who's removed and for what, what it costs, and the harm on record, with Utah and Weber County numbers.</div>
+  <div class="dates">CASE 2026-ICE-02 · Call number TR 100.23 · Posted Dec. 2, 2026 · Updated Dec. 2, 2026 · Data current as of Dec. 2, 2026</div>
+</header>
+<main>
+<nav class="hs-toc" aria-label="On this page"><a href="#say">What people say vs. the record</a><a href="#howmany">How many people?</a><a href="#how">How the system works</a><a href="#map-sec">Where it happens in Utah (map)</a><a href="#constitution">What the Constitution says</a><a href="#court">What the Supreme Court said</a><a href="#laws">The federal laws</a><a href="#utah">Utah's own laws</a><a href="#waits">On paper vs. in real life</a><a href="#lose">Why people win or lose in court</a><a href="#removed">Who has been removed, and for what</a><a href="#cost">What it costs</a><a href="#harm">Harm on the record</a><a href="#rules">Rules that make it easier or harder</a><a href="#ask">Questions to ask, and to whom</a><a href="#people">People named on this page</a><a href="#sources">Sources</a></nav>
+<div class="counter">
+  <div><b>70+</b><span>records read</span></div>
+  <div><b>180+</b><span>line items and figures checked</span></div>
+  <div><b>25+</b><span>records checked but not used</span></div>
+  <div><b>60+</b><span>searches run</span></div>
+</div>
+<p class="small" style="text-align:center">Behind this piece — counts are an estimate.</p>
+<p class="key">The Constitution gives Congress the power to decide who may come and stay. It also protects every <b>person</b> on U.S. soil, not only citizens. Most immigration fights in court are about where those two meet. This page puts what people say next to what the laws, the courts and the records show.</p>
+<div class="hs-plain">New to this? <a class="hs-btn" href="how-immigration-works-plain.html">Read it in plain words</a> One short page, large print. · Local case: <a href="weber-county-ice-agreement.html">Weber County ICE case file (TR 100.21)</a></div>
+<!-- 1 -->
+<h2 id="say">1. What people say vs. what the record shows</h2>
+<p class="key">These are things people have written in comments on our posts. Each one is answered with a law, a court ruling or a public record, named right next to it. Opinions are welcome here; opinions and laws aren't the same thing.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:28%">What people say</th><th>What the record shows</th></tr>
+<tr><td>“Being here illegally is a crime.”</td><td><span class="v-part">Part true.</span> Entering away from a port of entry is a federal crime, up to 6 months for a first offense (8 U.S.C. §1325). Staying after a visa runs out is not, by itself, a crime: “As a general rule, it is not a crime for a removable alien to remain in the United States” (Arizona v. United States, 2012). Removal is a civil case in immigration court. About 46% of people here without status came in legally and stayed; about 54% crossed without inspection (2017, the latest estimate; Center for Migration Studies).</td></tr>
+<tr><td>“They have no rights. The Constitution is for citizens.”</td><td><span class="v-no">Not what the Constitution says.</span> The Fifth Amendment protects any “person.” The Supreme Court: “it is well established that the Fifth Amendment entitles aliens to due process of law in deportation proceedings” (Reno v. Flores, 1993). Congress still decides who may come and stay, and a person stopped at the border has only the process Congress gives (DHS v. Thuraissigiam, 2020).</td></tr>
+<tr><td>“Just get in line like everyone else.”</td><td><span class="v-part">For many there is no line to get in.</span> Green cards come through family, a job, the diversity lottery, or humanitarian protection. Spouses, parents and unmarried children under 21 of adult citizens have no yearly cap (§1151(b)). The other family and job categories are capped, and in those no country can get more than 7%, with some exceptions (8 U.S.C. §1152). Someone with no citizen relative or employer sponsor usually has no category to file in. For those who do, see the waits in Section 9 (up to about 25 years).</td></tr>
+<tr><td>“Asylum seekers broke the law, so they don't qualify.”</td><td><span class="v-no">The law says otherwise.</span> Any person physically present in the U.S. or arriving here may apply, “whether or not at a designated port of arrival” (8 U.S.C. §1158(a)(1)). They must file within one year of arrival, unless changed or extraordinary circumstances apply (§1158(a)(2)(B), (D)). Since July 4, 2025, there is a $100 filing fee plus a yearly fee while the case is pending, with no waivers (Public Law 119-21). The yearly fee is now $105 (USCIS and the immigration courts, Oct. 2026). On Aug. 5, 2026, a federal judge in Massachusetts barred penalties for missing a yearly payment while that lawsuit continues (Law360).</td></tr>
+<tr><td>“Most asylum seekers get to stay.”</td><td><span class="v-no">Not now.</span> In June 2026, immigration judges granted asylum in 5.5% of decisions and denied 94.1% (TRAC). The grant rate was over 50% early in the Biden years and about 32% by the end of his term.</td></tr>
+<tr><td>“They get a free lawyer.”</td><td><span class="v-no">No.</span> A person in immigration court may have a lawyer “at no expense to the Government” (8 U.S.C. §1229a(b)(4)(A); §1362). There is no public defender in immigration court.</td></tr>
+<tr><td>“They get free healthcare and benefits.”</td><td><span class="v-no">Mostly no.</span> People without legal status can't enroll in Medicaid, CHIP, Medicare or ACA Marketplace plans (KFF). Hospitals must treat emergencies, and Emergency Medicaid reimburses that care for people who otherwise qualify: $3.8 billion in FY2023, 0.4% of Medicaid spending (KFF, from CBO data). Children can attend public school (Plyler v. Doe, 1982).</td></tr>
+<tr><td>“They don't pay taxes.”</td><td><span class="v-no">They do.</span> Estimated $96.7 billion in federal, state and local taxes in 2022, including $25.7 billion in Social Security taxes for benefits they can't collect. In Utah: an estimated $235.1 million in state and local taxes (Institute on Taxation and Economic Policy, a tax research group).</td></tr>
+<tr><td>“They bring crime.”</td><td><span class="v-no">The studies we found say the opposite.</span> In Texas, the one state that records immigration status at arrest, 2013–2022: people here illegally were 26% less likely than native-born Americans to be convicted of homicide; legal immigrants were 61% less likely (Cato Institute). National 2024 incarceration rates per 100,000: native-born 1,195; illegal immigrants 674; legal immigrants 303 (Cato). The Center for Immigration Studies has argued Texas data show higher rates; Cato says later data requests corrected that.</td></tr>
+<tr><td>“They're voting in our elections.”</td><td><span class="v-part">Rare, by the state's own review.</span> Utah's Lt. Governor checked 2,069,640 voter records and found 27 confirmed noncitizens, all of them removed from the rolls. 13 of them had voted. 14 had checked “No” on the citizenship box of their registration form. By county: Utah 11, Salt Lake 10, Weber 3, Tooele 2, Washington 1. Another 25 were listed as probable noncitizens and given 30 days to prove citizenship. 5,007 couldn't be confirmed either way (Lt. Governor's report, May 27, 2026). As of Aug. 31, 2026, about 3,400 of those were still unverified and are limited to federal races. Being unverified doesn't make someone a noncitizen (Legislative Auditor General, Report 2026-28). One of Weber County's 3 voted in 2018 (KSL). Noncitizen voting in a federal election is a federal crime, up to 1 year (18 U.S.C. §611).</td></tr>
+<tr><td>“Deputies are rounding up criminals.”</td><td><span class="v-part">The Sheriff's own numbers:</span> 404 encounters Feb.–Aug. 2026: 208 released with a citation or warning, 74 no action, 93 to ICE custody, 29 arrested on state or local charges not related to immigration (KUER, Nov. 6, 2026). The Sheriff hasn't made public how many of the 93 had convictions. Separately, KUER analyzed ICE records from the Deportation Data Project for Oct. 1, 2025–Aug. 5, 2026, a different period. It found that 39% of people arrested under Weber County's 287(g) program had no criminal charges or convictions. Nationally, 20% of the 980,000 people deported Jan. 2025–July 2026 had a criminal conviction (Migration Policy Institute).</td></tr>
+<tr><td>“Deportations are at a record.”</td><td><span class="v-part">Depends whose count.</span> ICE reports 483,200 removals in FY2026, its highest ever (DHS, Nov. 2026). TRAC, counting removals in immigration court records, found 316,601 from Aug. 2025–July 2026, about 29% fewer than Biden's last full year (TRAC, 2026). They measure different things; both are listed in Section 11.</td></tr>
+<tr><td>“They had their chance. They could have taken the free flight home.”</td><td><span class="v-true">The program is real.</span> DHS's CBP Home app offers a flight and a stipend, now $2,600, paid after DHS confirms the person left (ICE case file). Leaving can still trigger the 3- or 10-year bar on coming back (8 U.S.C. §1182(a)(9)(B)).</td></tr>
+<tr><td>“Babies born here to illegals aren't citizens.”</td><td><span class="v-no">The Supreme Court said they are.</span> On June 30, 2026 it struck down the executive order limiting birthright citizenship, relying on the 14th Amendment and Wong Kim Ark (1898) (Trump v. Barbara).</td></tr>
+<tr><td>“87% agree with the Sheriff.”</td><td><span class="v-no">No such poll found.</span> Polls show most people back deporting people convicted of violent crimes (Pew; Harvard CAPS/Harris), and a majority of Utah voters oppose ICE's methods (Deseret News/Hinckley). See the ICE case file.</td></tr>
+<tr><td>“Utah was part of Mexico for 24 years.”</td><td><span class="v-part">27 years.</span> Spain until 1821, Mexico 1821–1848, then the U.S. under the Treaty of Guadalupe Hidalgo (Utah Division of State History).</td></tr>
+</table></div>
+
+<!-- 2 -->
+<h2 id="howmany">2. How many people are we talking about?</h2>
+<p class="key">Nobody counts people without legal status directly. Numbers marked <b>est.</b> come from researchers who take the Census count of immigrants and subtract the people known to be here legally. Each number is a snapshot as of its date.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:42%">Group</th><th style="width:20%">How many</th><th>As of / record</th></tr>
+<tr><td colspan="3" class="band">United States</td></tr>
+<tr><td>People living here without legal status</td><td><b>14 million</b> (est.)</td><td>2023, a record; 4.1% of the population (Pew Research Center). Pew says mid-2025 was almost surely still above 2023. Pew's count includes some people who have temporary protection (such as TPS or a pending asylum case) but no permanent status.</td></tr>
+<tr><td>Green card holders</td><td><b>12.8 million</b></td><td>The group affected by Blanche v. Lau, June 2026 (Just Security)</td></tr>
+<tr><td>DACA recipients (brought here as children)</td><td><b>436,350</b></td><td>June 30, 2026; down almost 100,000 since Jan. 2025; no new applications processed (USCIS data via Presidential Forum)</td></tr>
+<tr><td>Cases waiting in immigration court</td><td><b>3,037,800</b></td><td>End of Sept. 2026, down from 3,318,099 in Feb. 2026 (TRAC). FY2026: 560,433 new cases, 1,005,703 closed.</td></tr>
+<tr><td>… of those, people who have filed for asylum</td><td><b>2,259,317</b> (74%)</td><td>End of Sept. 2026 (TRAC). The Justice Department's July figure was about 2.4 million (via NPR).</td></tr>
+<tr><td>New court cases that allege a crime beyond illegal entry</td><td><b>1.83%</b></td><td>FY2026 through Sept. (TRAC)</td></tr>
+<tr><td>Asylum cases waiting at USCIS (not in court)</td><td><b>About 1.4 million</b></td><td>End of FY2025 (DHS figures via Center for Immigration Studies)</td></tr>
+<tr><td>People monitored instead of detained (Alternatives to Detention)</td><td><b>179,991</b></td><td>Feb. 7, 2026 (TRAC, from ICE data)</td></tr>
+<tr><td>People in ICE detention</td><td><b>65,765</b></td><td>July 2026 (ICE data release)</td></tr>
+<tr><td>People who lost temporary protections (TPS, parole, DACA, etc.)</td><td><b>2.2 million</b> (est.)</td><td>Projected by end of 2026 (FWD.us, a pro-immigration advocacy group)</td></tr>
+<tr><td colspan="3" class="band">Utah</td></tr>
+<tr><td>Everyone born outside the U.S.</td><td><b>342,000</b></td><td>2024; about 1 in 10 Utahns (USAFacts, Census data)</td></tr>
+<tr><td>People living here without legal status</td><td><b>140,000</b> (est.)</td><td>2023, up from 95,000 in 2021; 4.1% of Utahns (Pew, via KSL). The Migration Policy Institute's estimate, which also counts DACA, TPS and pending asylum, is 138,000.</td></tr>
+<tr><td>… Salt Lake County / Utah County</td><td><b>78,000 / 24,000</b> (est.)</td><td>2023 (Migration Policy Institute). MPI does not publish a Weber County estimate. For scale, Weber County's population is 278,174 (Census, July 2025).</td></tr>
+<tr><td>Children without status in Utah schools</td><td><b>About 8,000</b> (est.)</td><td>Migration Policy Institute, via KUER. Schools don't track status.</td></tr>
+<tr><td>People with temporary status or protections</td><td><b>71,000</b> (est.)</td><td>Early 2025 (FWD.us)</td></tr>
+<tr><td>New arrivals from abroad, per year</td><td><b>7,501</b>, down from 26,691</td><td>Year ending July 1, 2025 vs. the year before (Census estimates, via KSL)</td></tr>
+<tr><td>Cases waiting in Salt Lake City immigration court</td><td><b>49,192</b></td><td>March 2026 (KUER)</td></tr>
+<tr><td>Weber County deputies' 287(g) encounters → ICE custody</td><td><b>404 → 93</b></td><td>Feb.–Aug. 2026 (Sheriff's numbers via KUER; ICE case file)</td></tr>
+</table></div>
+
+<!-- 3 -->
+<h2 id="how">3. How the system works: the ways in, and who decides</h2>
+<p class="key">Read top to bottom. Blue boxes are the agencies that decide. Only an immigration judge can order someone removed after a hearing; ICE carries out the order.</p>
+<pre class="mermaid">
+flowchart TD
+  A["Someone wants to come or stay"] --> B["Visitor or student visa<br/>State Dept. abroad · CBP at entry"]
+  A --> C["Green card through family<br/>USCIS · capped, 7% per country"]
+  A --> D["Green card through a job<br/>Labor Dept. + USCIS · capped"]
+  A --> E["Refugee, from abroad<br/>President sets yearly ceiling"]
+  A --> F["Asylum, from inside the U.S.<br/>USCIS or immigration court"]
+  A --> G["Temporary protections<br/>TPS · DACA · parole"]
+  B --> H{"Stays past<br/>permission?"}
+  G --> H
+  F --> I["Decision: 180 days by law"]
+  H -->|"yes"| J["ICE arrest<br/>or 287(g) deputy"]
+  J --> K["Immigration judge<br/>Justice Dept., not a regular court"]
+  I --> K
+  K -->|"relief granted"| L["Stays"]
+  K -->|"removal order"| M["ICE removes<br/>90-day removal period"]
+  K -->|"appeal"| N["Board of Immigration Appeals<br/>then federal court"]
+  classDef agency fill:#2a6fdb,color:#fff,stroke:#102440;
+  class J,K,M,N agency;
+</pre>
+
+<!-- 4 -->
+<h2 id="map-sec">4. Where it happens in Utah</h2>
+<p class="key">Map markers are approximate (city level). No home addresses are shown.</p>
+<div id="map"></div>
+
+<!-- 5 -->
+<h2 id="constitution">5. What the Constitution actually says</h2>
+<div class="quote">“To establish an uniform Rule of Naturalization …”<span class="src">Article I, Section 8, Clause 4 — the power goes to <b>Congress</b>.</span></div>
+<div class="quote">“No person shall … be deprived of life, liberty, or property, without due process of law …”<span class="src">Fifth Amendment — it says <b>person</b>, not citizen. This clause binds the federal government, including ICE and the immigration courts.</span></div>
+<div class="quote">“All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States … nor shall any State … deny to any person within its jurisdiction the equal protection of the laws.”<span class="src">Fourteenth Amendment, Section 1 — birthright citizenship, and equal protection that binds <b>states and counties</b>, including Weber County.</span></div>
+<div class="quote">“The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it.”<span class="src">Article I, Section 9, Clause 2 — how a detained person asks a federal judge, “Is it legal to hold me?”</span></div>
+
+<!-- 6 -->
+<h2 id="court">6. What the Supreme Court has said those words mean</h2>
+<p class="key">The line the Court has drawn: Congress decides who may enter and stay, and can treat citizens and noncitizens differently; once someone is here, the Constitution still requires fair process, with less owed to people stopped at or just past the border.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:14%">Year</th><th style="width:24%">Case</th><th>What the Court held</th></tr>
+<tr><td>1886</td><td>Yick Wo v. Hopkins</td><td>The 14th Amendment's protections “extend to all persons within the territorial jurisdiction of the United States, without regard to differences of race, of color, or of nationality.” A San Francisco laundry law enforced only against Chinese owners was struck down.</td></tr>
+<tr><td>1896</td><td>Wong Wing v. United States</td><td>The government can deport, but it cannot sentence a noncitizen to hard labor without a jury trial. The 5th and 6th Amendments apply.</td></tr>
+<tr><td>1898</td><td>U.S. v. Wong Kim Ark</td><td>A man born in San Francisco to Chinese parents was a citizen by birth.</td></tr>
+<tr><td>1903</td><td>Yamataya v. Fisher</td><td>Someone who has entered the country can't be deported without a chance to be heard, even under strict immigration rules.</td></tr>
+<tr><td>1976</td><td>Mathews v. Diaz</td><td>Congress may limit a federal program (Medicare Part B) to citizens and green card holders with five years' residence. Immigration lines are Congress's to draw.</td></tr>
+<tr><td>1982</td><td>Plyler v. Doe (5–4)</td><td>Texas could not deny free public school to children because they were here without status. Equal protection covers them.</td></tr>
+<tr><td>1982</td><td>Landon v. Plasencia</td><td>A green card holder returning from a short trip abroad is owed due process when the government tries to keep them out.</td></tr>
+<tr><td>1993</td><td>Reno v. Flores</td><td>“It is well established that the Fifth Amendment entitles aliens to due process of law in deportation proceedings.”</td></tr>
+<tr><td>2001</td><td>Zadvydas v. Davis</td><td>After a removal order, six months of detention is presumed reasonable; after that, if removal isn't likely in the foreseeable future, the person generally must be released.</td></tr>
+<tr><td>2003</td><td>Demore v. Kim</td><td>Congress may require detention without bond during removal cases for people with certain criminal convictions.</td></tr>
+<tr><td>2012</td><td>Arizona v. United States</td><td>States can't create their own immigration crimes; removal is civil, and staying without status is generally not a crime.</td></tr>
+<tr><td>2018</td><td>Jennings v. Rodriguez (5–3)</td><td>The immigration statute doesn't require periodic bond hearings. The constitutional question went back to the lower courts.</td></tr>
+<tr><td>2020</td><td>DHS v. Thuraissigiam (7–2)</td><td>A man stopped 25 yards past the border had only the process Congress gave in expedited removal, and couldn't use habeas for a new asylum screening.</td></tr>
+<tr><td>2024</td><td>Campos-Chaves v. Garland (5–4)</td><td>A removal order issued while the person was absent stands if they got a proper notice of the hearing's time and place, even if their first notice left that out.</td></tr>
+<tr><td>2025</td><td>Trump v. J.G.G.; A.A.R.P. v. Trump</td><td>People held for removal under the Alien Enemies Act must get notice and a real chance to go to court; about 24 hours' notice was not enough.</td></tr>
+<tr><td>June 23, 2026</td><td>Blanche v. Lau (6–3)</td><td>Border officers may put a returning green card holder on parole based on a pending criminal charge, without clear and convincing evidence of a crime. Justice Jackson's dissent warned of a “massive blank check.”</td></tr>
+<tr><td>June 30, 2026</td><td>Trump v. Barbara</td><td>The executive order limiting birthright citizenship was struck down on constitutional grounds. Roberts wrote for five; Kavanaugh agreed on the result based on a federal law; Thomas, Alito and Gorsuch dissented.</td></tr>
+<tr><td>Sept. 29, 2026</td><td>DHS v. D.V.D. (third-country removals)</td><td>The Court paused a lower-court ruling, so removals to countries not named in a person's removal order may restart for now. It also agreed to hear the case, with arguments set for the December 2026 session. Justices Sotomayor, Kagan and Jackson would have denied the pause.</td></tr>
+<tr><td>Pending</td><td>Barbosa da Cunha (cert. granted Oct. 1, 2026)</td><td>Whether people who entered without inspection and were arrested years later, far from the border, can be held with no bond hearing. Decision likely by end of June 2027. Most appeals courts have said the law requires a bond hearing; the 5th and 8th Circuits have said it doesn't.</td></tr>
+</table></div>
+
+<!-- 7 -->
+<h2 id="laws">7. The federal laws that run the system (8 U.S. Code)</h2>
+<div class="tablewrap"><table>
+<tr><th style="width:22%">Law</th><th>What it says</th></tr>
+<tr><td>§1229a(a)(1)</td><td>“An immigration judge shall conduct proceedings for deciding the inadmissibility or deportability of an alien.” These judges work for the Justice Department.</td></tr>
+<tr><td>§1229a(b)(4); §1362</td><td>A lawyer of the person's choice, “at no expense to the Government”; a reasonable chance to see the evidence, present evidence and question government witnesses.</td></tr>
+<tr><td>§1229a(b)(5)</td><td>Miss a hearing after written notice to the last address given, and a judge can order removal without you there (in absentia).</td></tr>
+<tr><td>§1225(b)(1)</td><td>Expedited removal: an officer can remove some arriving people without a hearing unless they say they want asylum or fear persecution; then they get an asylum officer interview.</td></tr>
+<tr><td>§1226(a), (c)</td><td>ICE may hold a person during their case or release them on bond of at least $1,500. Certain crimes require detention with no bond; since 2025 (Public Law 119-1, the Laken Riley Act) that includes being charged with or arrested for theft, burglary, shoplifting, assaulting an officer, or a crime causing death or serious injury.</td></tr>
+<tr><td>§1231(a)</td><td>After a final removal order, ICE has 90 days to remove the person and must detain them during that time.</td></tr>
+<tr><td>§1158</td><td>Asylum: anyone present may apply. One-year filing deadline, unless changed or extraordinary circumstances apply. Interview within 45 days and decision within 180 days “absent exceptional circumstances.” The law says these timelines don't give an applicant a right they can sue to enforce (§1158(d)(7)). Work permit: apply at 150 days, none issued before 180 days, and delays the applicant causes stop the clock. Fees since 2025 (P.L. 119-21).</td></tr>
+<tr><td>§1182(a)(9)(B)</td><td>More than 180 days of unlawful presence (under a year), then leaving before removal proceedings begin: barred 3 years. A year or more, then leaving: barred 10 years. Time before age 18 doesn't count, and there are other exceptions and a hardship waiver for some spouses and children of citizens and green card holders.</td></tr>
+<tr><td>§1151; §1152(a)(2)</td><td>Family preference green cards: 226,000 a year; employment: at least 140,000. Spouses, parents and unmarried children under 21 of adult citizens are not capped. In the capped categories, no country gets more than 7%, with exceptions (State Dept. Visa Bulletin).</td></tr>
+<tr><td>§1229b(b), (e)</td><td>Cancellation of removal for non-green-card holders: 10 years here, good moral character, no disqualifying conviction, and “exceptional and extremely unusual hardship” to a citizen or green card spouse, parent or child. No more than 4,000 a year.</td></tr>
+<tr><td>§1229c</td><td>Voluntary departure: up to 120 days if granted before the case ends, up to 60 days at the end.</td></tr>
+<tr><td>§1325; §1326</td><td>Entering away from a port of entry: up to 6 months, first offense. Coming back after removal is a felony.</td></tr>
+<tr><td>§1187</td><td>Visa Waiver: 90 days, no extension; the visitor gives up the right to contest removal except through asylum.</td></tr>
+<tr><td>§1357(g)</td><td>Counties may sign 287(g) agreements with ICE; none is required to.</td></tr>
+<tr><td>§1447(b)</td><td>If USCIS doesn't decide a citizenship application within 120 days after the interview, the applicant may ask federal court to decide it.</td></tr>
+<tr><td>18 U.S.C. §611</td><td>Noncitizen voting in a federal election: up to 1 year in prison.</td></tr>
+</table></div>
+
+<!-- 8 -->
+<h2 id="utah">8. Utah's own laws</h2>
+<p class="key">States can't write immigration law (Arizona v. United States), but they decide how their police, courts and benefits work with it.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:18%">Year</th><th style="width:26%">Law or bill</th><th>What happened</th></tr>
+<tr><td>2011</td><td>H.B. 497, “Illegal Immigration Enforcement Act”</td><td>Signed March 15, 2011; blocked within a day. In June 2014 a federal judge blocked several parts (including warrantless-arrest and harboring sections) and limited the status-check part so police can't prolong a stop to check status (Utah Coalition of La Raza v. Herbert). Part of the “Utah Solution” package that also created the Guest Worker Program, which has never taken effect.</td></tr>
+<tr><td>2019</td><td>H.B. 244</td><td>Passed unanimously: lowered the maximum class A misdemeanor sentence from 365 to 364 days, below the federal one-year line that can trigger deportation.</td></tr>
+<tr><td>2025</td><td>H.B. 226 (Rep. Candice Pierucci, primary sponsor)</td><td>Signed by Gov. Cox. Restored 365 days for certain class A misdemeanors against persons, and requires coordination with ICE before releasing noncitizens charged with a class A misdemeanor or felony. One of six immigration bills Cox signed in 2025.</td></tr>
+<tr><td>2025</td><td>State–ICE agreement; county 287(g)s</td><td>Gov. Cox announced state cooperation with ICE. Washington County signed first; Utah County joined (July 2025); Weber County's Sheriff signed in July 2025 (ICE case file).</td></tr>
+<tr><td>2026</td><td>H.B. 571 (Rep. Trevor Lee)</td><td>Would have required sheriffs to give ICE a list of all jail inmates and their status on request. Did not pass.</td></tr>
+<tr><td>2026</td><td>S.B. 136 (Sen. Nate Blouin)</td><td>Would have limited state and local help with federal immigration enforcement and agent face coverings. Stalled in committee.</td></tr>
+<tr><td>2026</td><td>H.B. 386 (Rep. Lisa Shepherd)</td><td>Would have repealed the Guest Worker Program. Never left the Rules Committee.</td></tr>
+<tr><td>2026</td><td>H.B. 136 (Rep. Matt MacPherson)</td><td>Unlicensed Driver Amendments. Passed (Voices for Utah Children tracker).</td></tr>
+<tr><td>2026</td><td>Session overall</td><td>Over 15 bills affecting immigrants were filed; 7 passed, 10 failed (Voices for Utah Children). The Deseret News reported the Legislature “upheld the state's 15-year-old compact on immigration.”</td></tr>
+</table></div>
+<div class="note"><b>Still being checked before this page posts:</b> whether the 2026 House vote to end in-state tuition for students without status became law, and the current rules for Utah's driving privilege card. We'll add both with dates.</div>
+
+<!-- 9 -->
+<h2 id="waits">9. On paper vs. in real life: can anyone follow the timelines?</h2>
+<p class="key">Left column: the timeline the law or agency sets. Right: what people are waiting now. Green = close to the rule. Red = years past it.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:22%">Path</th><th style="width:30%">What the law or agency says</th><th>What people are actually waiting</th></tr>
+<tr><td>Visitor on the Visa Waiver</td><td>90 days, no extension (§1187)</td><td class="red">If they ask for asylum, <b>1,764 days</b> just to get a hearing scheduled (TRAC, ICE case file).</td></tr>
+<tr><td>Asylum filed with USCIS</td><td>Interview within <b>45 days</b>, decision within <b>180 days</b> (§1158(d)(5)(A))</td><td class="red">About <b>1.4 million</b> pending, averaging <b>7.3 years</b> (DHS figures via CIS). USCIS doesn't publish asylum processing times (TRAC). DHS's Inspector General found in 2024 that USCIS wasn't meeting these timelines.</td></tr>
+<tr><td>Asylum in immigration court</td><td>Same 180-day rule</td><td class="red"><b>2,259,317</b> people with asylum applications waiting in court, end of Sept. 2026 (TRAC).</td></tr>
+<tr><td>Court case, not detained</td><td>Court goal: 95% within 1 year</td><td class="red">Cases ending in removal orders: <b>901 days</b> on average in July 2026, up from 597 in July 2024 (TRAC). Utah's average case has already waited 856 days.</td></tr>
+<tr><td>Court case, detained</td><td>Court goal: 95% within 60 days</td><td class="grn">Median <b>42–62 days</b>, FY2019–2024 (ICE case file).</td></tr>
+<tr><td>Work permit, asylum pending</td><td>Apply at 150 days; none before 180 (§1158(d)(2))</td><td class="yel">About <b>4 more months</b> to process (I-765 median), so about 10 months, and $550 now.</td></tr>
+<tr><td>Spouse, child or parent of a citizen</td><td>No yearly cap</td><td class="yel">Petition: USCIS says 8 in 10 are done within <b>3 years</b> (Sept. 2026).</td></tr>
+<tr><td>Spouse or child of a green card holder (F2A)</td><td>Capped; most skip the 7% limit</td><td class="red">Visa line nearly current, but the petition takes about <b>45.5 months</b>.</td></tr>
+<tr><td>Adult single son/daughter of a citizen (F1)</td><td>Yearly cap + 7% per country</td><td class="red">People reaching the front in Nov. 2026 filed in <b>Jan. 2021</b> (~6 years); Mexico <b>Sept. 2008</b> (~18).</td></tr>
+<tr><td>Married son/daughter of a citizen (F3)</td><td>Same</td><td class="red"><b>Oct. 2015</b> (~11 years); Mexico <b>July 2001</b> (~25); Philippines <b>July 2006</b> (~20).</td></tr>
+<tr><td>Brother or sister of a citizen (F4)</td><td>Same; 65,000 a year</td><td class="red"><b>Oct. 2012</b> (~14 years); India <b>Dec. 2006</b> (~20); Mexico <b>Apr. 2001</b> (~25½); Philippines <b>May 2008</b> (~18½).</td></tr>
+<tr><td>Work green card, advanced degree (EB-2)</td><td>Yearly cap + 7% per country</td><td class="red">Most countries <b>Apr. 2025</b> (~1½ years); China <b>Oct. 2021</b> (~5); India <b>Nov. 2013</b> (~13).</td></tr>
+<tr><td>Becoming a citizen</td><td>No set deadline; court option 120 days after interview (§1447(b))</td><td class="grn">Median about <b>7 months</b>; USCIS says 8 in 10 within 15½ months at a typical office. Nationals of 39 travel-ban countries are on hold.</td></tr>
+<tr><td>DACA renewal</td><td>Renew every 2 years</td><td class="yel">Median <b>half a month</b> (FY2025) → <b>3.7 months</b> (FY2026); 120,000 renewals pending, a record (Niskanen Center).</td></tr>
+<tr><td>Family of someone granted asylum</td><td>Petition for spouse/children</td><td class="red">Median <b>10.9 → 24.1 months</b> (Niskanen Center).</td></tr>
+</table></div>
+<h3>Years waiting for a green card, brother or sister of a citizen (F4)</h3>
+<div class="hbars">
+<div class="hbar"><span>Most countries</span><div class="track"><div class="fill" style="width:55%"></div></div><span class="num">~14 yrs</span></div>
+<div class="hbar"><span>Philippines</span><div class="track"><div class="fill" style="width:72%"></div></div><span class="num">~18½ yrs</span></div>
+<div class="hbar"><span>India</span><div class="track"><div class="fill" style="width:78%"></div></div><span class="num">~20 yrs</span></div>
+<div class="hbar"><span>Mexico</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="num">~25½ yrs</span></div>
+</div>
+<p class="key"><b>What the record shows:</b> the detained court docket and, mostly, citizenship applications are near their timelines. For asylum, the law says 180 days and the wait is years. For family and work green cards from large countries, the line is set by caps Congress wrote, and it runs 6 to 25 years. Only Congress can change the caps.</p>
+
+<!-- 10 -->
+<h2 id="lose">10. Why people win or lose in court</h2>
+<div class="tablewrap"><table>
+<tr><th style="width:42%">What</th><th>The record</th></tr>
+<tr><td>Asylum granted by immigration judges</td><td><b>5.5%</b> in June 2026; 94.1% denied (TRAC). FY2026 so far: 9.7%, vs. 23.8% in FY2025 and a 38% yearly average since 2001 (TRAC, via Gigafact).</td></tr>
+<tr><td>Judges replaced</td><td>279 immigration judges fired or resigned in FY2025–26, 38% of the bench; 192 new and 53 temporary judges added (TRAC). Military lawyers now serve as temporary judges.</td></tr>
+<tr><td>Having a lawyer</td><td>Of people with asylum claims actually heard, 25% with a lawyer won asylum or other relief vs. 7% without one. Of people ordered removed without being present, 93% had no lawyer (Sen. Adam Schiff's office research summary, Aug. 2026, from court data).</td></tr>
+<tr><td>Ordered removed while absent</td><td>68% of people ordered removed March–June 2026 weren't at the hearing (TRAC). An absence order shows the person wasn't there. It doesn't show why: no notice, a wrong address, fear of arrest, or choosing not to come. In Harlingen, Texas, a legal help desk told AP some people were ordered removed “despite the fact that they were not absent.”</td></tr>
+<tr><td>Bond</td><td>15,540 bond hearings, Oct.–Dec. 2025; bond granted in 4,062 (TRAC). Since Sept. 2025, most people arrested inside the country are held without bond (Matter of Yajure Hurtado; ICE case file).</td></tr>
+</table></div>
+
+<!-- 11 -->
+<h2 id="removed">11. Who has been removed, and for what?</h2>
+<p class="key">No one publishes a count starting Jan. 1, 2026. ICE counts by fiscal year (Oct. 1–Sept. 30), and for a stretch in early 2026 it published nothing.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:40%">What</th><th style="width:18%">Number</th><th>Period / record</th></tr>
+<tr><td>ICE removals, FY2026</td><td><b>483,200</b></td><td>ICE's own count, its highest on record (DHS, Nov. 2026)</td></tr>
+<tr><td>Removals in immigration court records</td><td><b>316,601</b></td><td>Aug. 2025–July 2026, about 29% below Biden's last full year (TRAC). Different measure from ICE's.</td></tr>
+<tr><td>All deportations, ICE + Border Patrol</td><td><b>About 980,000</b></td><td>Jan. 20, 2025–July 31, 2026 (Migration Policy Institute, from DHS records)</td></tr>
+<tr><td>… with a criminal conviction</td><td><b>About 190,000 (20%)</b></td><td>Formal removals only: 31%, vs. 44% average FY2009–2021 (MPI)</td></tr>
+<tr><td>… most common convictions</td><td><b>Illegal entry/re-entry 23%; traffic incl. DUI 21%</b></td><td>Share of criminal removals (MPI)</td></tr>
+<tr><td>Held by ICE with a violent felony conviction</td><td><b>13,018 of 438,537 (3%)</b></td><td>Jan. 20, 2025–March 11, 2026 (ICE data via Deportation Data Project, ABC News). DHS says the project cherry-picks.</td></tr>
+<tr><td>Homicide convictions among those removed</td><td><b>729 (0.58%)</b></td><td>ICE data via CBS News</td></tr>
+<tr><td>ICE detainees with no conviction and no pending charge</td><td><b>About 44%</b></td><td>Late Jan. 2026; 6% a year earlier (ICE data via Washington Times)</td></tr>
+<tr><td>Deportations from arrests inside the U.S.</td><td><b>28% → 34% → 39%</b></td><td>2025 → first half of 2026 → July 2026 (MPI)</td></tr>
+<tr><td>Weber County: 287(g) encounters → ICE custody</td><td><b>404 → 93</b></td><td>Feb.–Aug. 2026. Convictions among the 93 not made public (ICE case file; KUER)</td></tr>
+<tr><td>Weber County 287(g) arrests with no criminal charge or conviction</td><td><b>39%</b></td><td>Oct. 1, 2025–Aug. 5, 2026. KUER's analysis of Deportation Data Project ICE records, which covers a different period from the Sheriff's 404</td></tr>
+</table></div>
+<h3>ICE removals by fiscal year</h3>
+<div class="hbars">
+<div class="hbar"><span>FY2008 (Bush)</span><div class="track"><div class="fill alt" style="width:76%"></div></div><span class="num">369,221</span></div>
+<div class="hbar"><span>FY2012 (Obama)</span><div class="track"><div class="fill alt" style="width:85%"></div></div><span class="num">409,849</span></div>
+<div class="hbar"><span>FY2013 (Obama)</span><div class="track"><div class="fill alt" style="width:91%"></div></div><span class="num">438,421</span></div>
+<div class="hbar"><span>FY2019 (Trump 1st)</span><div class="track"><div class="fill alt" style="width:55%"></div></div><span class="num">267,258</span></div>
+<div class="hbar"><span>FY2021 (Biden)</span><div class="track"><div class="fill alt" style="width:12%"></div></div><span class="num">~59,000</span></div>
+<div class="hbar"><span>FY2023 (Biden)</span><div class="track"><div class="fill alt" style="width:30%"></div></div><span class="num">142,580</span></div>
+<div class="hbar"><span>FY2024 (Biden)</span><div class="track"><div class="fill alt" style="width:56%"></div></div><span class="num">271,484</span></div>
+<div class="hbar"><span>FY2026 (Trump 2nd)</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="num">483,200</span></div>
+</div>
+<p class="small">ICE annual reports and releases; FY2021 from CBS News. DHS-wide totals (ICE + Border Patrol) are higher, e.g. 432,228 in 2013 and 359,885 in 2019 (DHS Yearbook, Table 39).</p>
+
+<!-- 12 -->
+<h2 id="cost">12. What it costs: Trump's first term vs. now</h2>
+<p class="key">ICE money also pays for criminal investigations and other work, so the “per removal” math is rough and labeled as ours. The administration's stated goal is 1 million deportations a year.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:30%">What</th><th style="width:23%">First term (FY2019)</th><th style="width:23%">Now (FY2025–26)</th><th>Record</th></tr>
+<tr><td>ICE yearly budget</td><td><b>~$7.6 billion</b> (yearly funding)</td><td><b>~$28.7 billion</b> (our yearly estimate)</td><td>FY2019: ICE testimony (FY2020 request $8.8B = $1.2B above FY2019). Now: ~$10B regular yearly budget plus $75B spread over 4 years (Brennan Center; NPR). The $28.7B is an average. Actual spending each year will differ.</td></tr>
+<tr><td>New enforcement money, 2025 law</td><td>—</td><td><b>$170+ billion</b> over 4 years</td><td>P.L. 119-21 (Brennan Center)</td></tr>
+<tr><td>Detention money</td><td>—</td><td><b>$45 billion</b> over 4 years + ~$3.8B/yr</td><td>GAO; NPR</td></tr>
+<tr><td>ICE officers and agents</td><td>—</td><td><b>10,000 → 22,000</b></td><td>ICE, via NPR</td></tr>
+<tr><td>Removals</td><td><b>267,258</b></td><td><b>483,200</b></td><td>ICE</td></tr>
+<tr><td>Cost per deportation, government's number</td><td><b>$10,854</b> (FY2016)</td><td><b>$17,121–$18,225</b></td><td>ICE 2016; DHS / Sec. Mullin, April 2026</td></tr>
+<tr><td>Budget ÷ removals <i>(our rough math)</i></td><td>~<b>$28,400</b></td><td>~<b>$59,400</b></td><td>Overstates per-removal cost; ICE pays for other work too</td></tr>
+<tr><td>Detention, per person per day</td><td colspan="2">ICE median <b>$92</b>; “Alligator Alcatraz” <b>$249</b>; county jails <b>$70–$110</b></td><td>GAO; Brennan Center</td></tr>
+<tr><td>Monitoring instead of detention</td><td colspan="2">Usually <b>under $10 a day</b> vs. <b>$125+</b> for a detention bed; 179,991 people monitored</td><td>NPR (March 2026); TRAC</td></tr>
+<tr><td>Self-deportation (CBP Home)</td><td>—</td><td><b>~$5,100</b> each, DHS estimate</td><td>DHS says 1.9 million self-deported since Jan. 2025; Brookings disputes the figure (ICE case file)</td></tr>
+<tr><td>Warehouses, per GAO</td><td>—</td><td>11 warehouses bought for about <b>$1.07 billion</b>. ICE plans to sell 7 of them, which cost <b>$707 million</b>, and has <b>$7.7 million</b> it can't get back.</td><td>GAO-26-108663 (Sept. 24, 2026)</td></tr>
+<tr><td>Guantánamo, per GAO</td><td>—</td><td>About <b>$111 million</b> obligated: Defense Dept. ~$68M (Oct. 2024–May 2026) and ICE ~$43M (Oct. 2024–June 2026). Averaged <b>16 people a day</b> in FY2026.</td><td>GAO-26-108663 (Sept. 24, 2026)</td></tr>
+<tr><td>Cost-effectiveness</td><td>—</td><td>ICE “hasn't assessed the cost effectiveness” of its new detention investments</td><td>GAO-27-108665 (Nov. 19, 2026)</td></tr>
+</table></div>
+<h3>ICE's yearly budget</h3>
+<div class="hbars">
+<div class="hbar"><span>FY2015 (Obama)</span><div class="track"><div class="fill alt" style="width:21%"></div></div><span class="num">$5.96B</span></div>
+<div class="hbar"><span>FY2019 (Trump 1st)</span><div class="track"><div class="fill alt" style="width:26%"></div></div><span class="num">~$7.6B</span></div>
+<div class="hbar"><span>FY2026 (Trump 2nd)</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="num">~$28.7B</span></div>
+</div>
+<p class="key"><b>In short:</b> about 3¾ times the money for about 1.8 times the removals, and a smaller share of those removed have criminal convictions. Whether that trade is worth it is for readers to judge.</p>
+
+<!-- 13 -->
+<h2 id="harm">13. Harm on the record: to people detained, to the public, and to officers</h2>
+<p class="key">Several of these counts come from news outlets and researchers because the government doesn't track them. DHS's own numbers on officers are included. Shootings are listed as reported; most investigations are still open.</p>
+<div class="tablewrap"><table>
+<tr><th style="width:40%">What</th><th style="width:20%">Number</th><th>Period / record</th></tr>
+<tr><td colspan="3" class="band">People in ICE custody</td></tr>
+<tr><td>Deaths in ICE detention</td><td><b>37</b></td><td>FY2026, the most since ICE began in 2003; 33 in FY2025; 11 in FY2024 (Bloomberg Law). DHS: death rate is 0.009% of people detained, with more people held than ever.</td></tr>
+<tr><td>Federal court rulings that ICE was holding someone illegally</td><td><b>4,421+</b> (400+ judges)</td><td>Since Oct. 2025 (American Immigration Lawyers Association, an immigration lawyers' group)</td></tr>
+<tr><td colspan="3" class="band">The public, including U.S. citizens</td></tr>
+<tr><td>U.S. citizens held by immigration agents</td><td><b>500+</b>, 70+ children and teens</td><td>Jan. 2025–Sept. 2026, about a dozen deported (ProPublica's count; the government doesn't track it). DHS: “significant protections in place.”</td></tr>
+<tr><td>People shot by federal immigration agents</td><td><b>21+</b>; <b>8</b> died, 3 of them U.S. citizens</td><td>Jan. 2025–Sept. 2026 (ABC News). In 2026: 11 shootings, 4 fatal (KSAT), including Renée Good (Jan. 7) and Alex Pretti (Jan. 24) in Minneapolis, both U.S. citizens.</td></tr>
+<tr><td>Children whose parents were taken into ICE custody</td><td><b>~14,450</b> U.S.-born children</td><td>First 8 months of 2025 (ICE data via ABC News)</td></tr>
+<tr><td>Spouses of U.S. citizens taken into ICE custody</td><td><b>4,843</b>; 2,000+ deported, 165 with a violent felony conviction</td><td>2025 (ICE data via ABC News)</td></tr>
+<tr><td colspan="3" class="band">ICE officers</td></tr>
+<tr><td>Assaults on ICE officers, DHS count</td><td><b>275</b> (vs. 19 the year before)</td><td>DHS: up 1,347% in the first year, 1,600%+ by Sept. 2026. The Los Angeles Times reviewed court records in five cities and found assault cases on federal officers up about 26%, mostly without injury; NPR and Colorado Public Radio found about 25%.</td></tr>
+<tr><td>Vehicle attacks on ICE officers, DHS count</td><td><b>66</b> (vs. 2)</td><td>Jan. 21, 2025–Jan. 2026 (DHS)</td></tr>
+<tr><td>Death threats against ICE officers</td><td><b>Up 8,000%</b></td><td>DHS, Jan. 2026; raw counts not published</td></tr>
+<tr><td>Officer shot at a detention center</td><td><b>1</b> wounded</td><td>July 2025, Prairieland Detention Center, Alvarado, Texas (DHS)</td></tr>
+</table></div>
+
+<!-- 14 -->
+<h2 id="rules">14. Rules that make it easier — and rules that make it harder</h2>
+<p class="key">Each rule is listed with what Congress, the President or the agency said it was for. Whether it works is for readers to judge.</p>
+<div class="two">
+<div class="box harder"><h3>Makes it harder</h3>
+<ul>
+<li><b>One-year asylum deadline</b> (§1158) — meant to stop late or made-up claims.</li>
+<li><b>3- and 10-year bars</b> (§1182(a)(9)(B)) — meant to discourage overstays; can block spouses of citizens who leave to finish their case abroad.</li>
+<li><b>7% per-country cap</b> (§1152) — meant to spread green cards across countries; decades-long waits for large countries.</li>
+<li><b>Asylum and work-permit fees, no waivers</b> (P.L. 119-21, 2025) — meant to fund the system; the first-ever charge to ask for asylum.</li>
+<li><b>No paid lawyer</b> (§1362).</li>
+<li><b>Refugee ceiling 7,500</b> for FY2026, the lowest on record, mostly for Afrikaners; raised to 17,500 in May 2026 (Presidential Determinations; CRS). It was 125,000 for FY2022–25.</li>
+<li><b>Paused cases for 39 countries</b> — USCIS holds final decisions on green cards, citizenship and other benefits for nationals of travel-ban countries (USCIS memos, Dec. 2025–Jan. 2026), meant for added security vetting.</li>
+<li><b>$100,000 H-1B fee</b> for new workers hired from abroad (Proclamation 10973, Sept. 2025) — meant to protect U.S. workers; courts have blocked it since June 2026 and the case is on appeal.</li>
+<li><b>DACA</b> — no new applications processed; renewals slowed (USCIS data).</li>
+<li><b>No bond for most people arrested inside the country</b> (Matter of Yajure Hurtado, 2025) — now before the Supreme Court.</li>
+<li><b>Laken Riley Act</b> (P.L. 119-1, 2025) — detention without bond for people charged with certain crimes, before conviction.</li>
+</ul></div>
+<div class="box easier"><h3>Makes it easier</h3>
+<ul>
+<li><b>Work permit after 180 days</b> for asylum applicants (§1158(d)(2)).</li>
+<li><b>Spouses and children of green card holders</b>: most of their visas skip the per-country cap (Visa Bulletin, F2A).</li>
+<li><b>Voluntary departure</b> (§1229c) — leave without a removal order on your record.</li>
+<li><b>Cancellation of removal</b> (§1229b) — long-time residents with citizen family, up to 4,000 a year.</li>
+<li><b>CBP Home</b> — paid flight and stipend to leave on your own ($2,600 plus a flight).</li>
+<li><b>Birthright citizenship</b> — upheld June 30, 2026.</li>
+<li><b>Citizenship applications</b> — among the fastest in years for most countries (about 7 months median).</li>
+<li><b>Utah</b> — the Legislature kept the 2011 “Utah Compact” approach in 2026, and its 2025–26 voter roll review published every number (Lt. Governor's report).</li>
+</ul></div>
+</div>
+
+<!-- 15 -->
+<h2 id="ask">15. Questions to ask, and who can answer them</h2>
+<p class="key">Local contacts are on the <a href="weber-county-ice-agreement.html">Weber County ICE case file</a>. For Congress: senate.gov and house.gov → “Find your representative.”</p>
+<div class="note"><b>What the signed Weber County agreement says</b> (ICE's posted copy, 14 pages, “287(g) Task Force Model,” form revised 03/07/2025):
+<ul>
+<li><b>Who signed:</b> two people. Sheriff Ryan Arbon signed for the Weber County Sheriff's Office, with a handwritten date of 6-5-2025. Madison Sheahan, Deputy Director, signed for ICE on 07/02/2025 (p. 9). There is no signature line for the County Commission. The Commission approved the agreement as a consent item on June 24, 2025, 19 days after the Sheriff's handwritten date.</li>
+<li><b>Timeline:</b> Sheriff signs, handwritten date June 5, 2025 → Commission votes 3–0 on June 24, 2025 → ICE signs July 2, 2025. Under Sec. XVIII the agreement “becomes effective upon signature of both parties,” so it took effect July 2, after the Commission's vote. The Sheriff signed his side 19 days before the vote.</li>
+<li><b>Money since then:</b> KUER reported the county got a one-time 287(g) payment of $115,000 in October 2025: $100,000 for a vehicle and $7,500 in equipment for each of the 2 trained deputies. The Commission approved a separate ICE reimbursement agreement on Aug. 18, 2026 (KUER, Aug. 26, 2026).</li>
+<li><b>Ending it (Sec. XVIII):</b> it stays in effect “until either party terminates or suspends” it. If the Sheriff's Office ends it, it must do so in writing to the local ICE field office. If ICE moves to end it, ICE gives 90 days' notice and posts the decision on its website.</li>
+<li><b>Changes (Sec. XVII):</b> must be in writing and approved by the people who signed it.</li>
+<li><b>Costs (Sec. X):</b> deputies do this work “at the LEA's expense,” meaning the Sheriff's Office pays salaries, benefits and local transportation. ICE pays for training travel and its computer systems.</li>
+<li><b>Records (Sec. XII):</b> the Sheriff's Office must track “accurate data and statistical information” for its 287(g) program.</li>
+<li><b>Civil rights (Sec. XVI):</b> deputies are bound by federal civil rights laws and must offer an interpreter to people with limited English.</li>
+<li><b>Complaints (Sec. XV, Appendix B):</b> complaints can go to ICE's Office of Professional Responsibility at 1-833-4ICE-OPR or ICEOPRIntake@ice.dhs.gov, or to the Sheriff's Internal Affairs Division or a participating deputy's supervisor. The Sheriff's Office must post how to complain in its facilities, in English and other languages as needed.</li>
+</ul></div>
+<div class="tablewrap"><table>
+<tr><th style="width:27%">Ask</th><th>Question</th><th style="width:25%">Why them</th></tr>
+<tr><td rowspan="3"><b>Utah's U.S. Senators</b> (Mike Lee, John Curtis) and <b>your U.S. House member</b></td><td>The law says asylum cases should be decided within 180 days, and the wait is about 7 years. Will you fund more asylum officers and judges, or change the deadline?</td><td>Only Congress writes immigration law and sets the budget (Art. I, Sec. 8).</td></tr>
+<tr><td>The 7% per-country cap means a 25-year wait for some families. Keep it, raise it, or end it?</td><td>The caps are federal law (§1151, §1152).</td></tr>
+<tr><td>ICE got $75 billion over four years. GAO found it bought warehouses it is now selling. How are you tracking that money?</td><td>Congress funds and oversees ICE; GAO reports to Congress.</td></tr>
+<tr><td rowspan="2"><b>ICE / DHS</b> (Salt Lake City field office; DHS public affairs)</td><td>How many people were removed from Utah in 2026, and how many had a conviction, a pending charge, or neither?</td><td>Only ICE holds the case-level data.</td></tr>
+<tr><td>Of the 93 people Weber County deputies handed to ICE, how many had convictions, and for what?</td><td>ICE controls the records after transfer.</td></tr>
+<tr><td><b>Justice Department, Executive Office for Immigration Review</b></td><td>Salt Lake City has 49,192 pending cases. How many judges are assigned now, and when will more come?</td><td>EOIR hires and assigns immigration judges.</td></tr>
+<tr><td><b>USCIS</b> (or the CIS Ombudsman)</td><td>Why doesn't USCIS publish asylum processing times, and how many Utah asylum cases have waited longer than 180 days?</td><td>USCIS decides affirmative asylum; the Ombudsman reviews delays.</td></tr>
+<tr><td rowspan="2"><b>Weber County Commission</b></td><td>The 2027 budget adds $235,000 in “Federal Immigration” revenue. What does the 287(g) agreement cost in deputy time and jail space, and will you publish it?</td><td>The commission approves the budget (final vote expected Dec. 15).</td></tr>
+<tr><td>Will the county ask ICE for conviction data on everyone handed over and post it? How much federal reimbursement has the county received, and what has it spent on deputy time, training, overtime, transport and jail space?</td><td>The commission approved the agreement and the budget.</td></tr>
+<tr><td><b>Weber County Commission</b> and <b>Weber County Attorney</b></td><td>The Commission approved the agreement 3–0 on June 24, 2025, as part of its consent items: Harvey moved, Froerer seconded, and Bolos, Froerer and Harvey all voted yes (Commission minutes). The agreement lets “either party” end it, and the Sheriff signed for the county side. Can the Commission vote to direct the Sheriff to end it, or does that power rest with the Sheriff alone? The Sheriff's signature is dated June 5, 2025, before the Commission's June 24 vote. Was Commission approval required before he signed, and does that change who can end it? The copy posted with the June 24 agenda had blank signature lines. Why didn't it show his signature? KSL reported the county signed both the jail and the task force models. Was the second agreement on a Commission agenda, and when?</td><td>The Commission approved it, and the County Attorney advises the Commission on its legal authority.</td></tr>
+<tr><td><b>Weber County Sheriff</b></td><td>Of the 404 encounters, why were 93 sent to ICE and 208 released? What decides which happens? Section XII requires your office to track the program's data. Will you publish it? How many complaints have been filed under Appendix B, and what happened to them? Are the complaint instructions posted at the jail, and in which languages?</td><td>The Sheriff signed and runs the agreement.</td></tr>
+<tr><td><b>Your Utah legislators</b></td><td>Should counties have to report how many people they hand to ICE, and why?</td><td>The Legislature sets local reporting rules; H.B. 571 (2026) went the other way and failed.</td></tr>
+<tr><td><b>Utah Lt. Governor's Office</b></td><td>Of the 13 noncitizens who cast ballots, what happened next? 14 checked “No” on the citizenship box. How were their registrations approved, and what has changed?</td><td>The Lt. Governor oversees elections and ran the review.</td></tr>
+</table></div>
+
+<!-- 16 -->
+<h2 id="people">16. People named on this page, and why</h2>
+<div class="tablewrap"><table class="people">
+<tr><th style="width:28%">Person</th><th>Why they're here</th><th style="width:25%">Also in</th></tr>
+<tr><td>Sheriff Ryan Arbon</td><td>Signed and runs Weber County's 287(g) agreement</td><td><a href="weber-county-ice-agreement.html">ICE case file</a></td></tr>
+<tr><td>Commissioners Sharon Bolos, Gage Froerer, Jim Harvey</td><td>Approved the agreement 3–0 as a consent item on June 24, 2025 (Harvey moved, Froerer seconded; Commission minutes). They vote on the 2027 budget. Bolos told KUER she “felt comfortable that we were not seeking to detain people like this couple” (Nov. 6, 2026).</td><td><a href="weber-county-ice-agreement.html">ICE case file</a></td></tr>
+<tr><td>Madison Sheahan</td><td>ICE Deputy Director; signed the Weber County agreement for ICE on July 2, 2025</td><td>—</td></tr>
+<tr><td>Gov. Spencer Cox</td><td>Signed H.B. 226 (2025); announced state cooperation with ICE</td><td>—</td></tr>
+<tr><td>Lt. Gov. Deidre Henderson</td><td>Ran the 2025–26 voter roll citizenship review</td><td>—</td></tr>
+<tr><td>Rep. Candice Pierucci</td><td>Primary sponsor, H.B. 226 (2025)</td><td>—</td></tr>
+<tr><td>Rep. Trevor Lee; Rep. Lisa Shepherd; Sen. Nate Blouin; Rep. Matt MacPherson</td><td>Sponsors of 2026 immigration bills (Section 8)</td><td>—</td></tr>
+<tr><td>Sens. Mike Lee and John Curtis</td><td>Utah's U.S. Senators; Congress sets immigration law and ICE's budget</td><td>—</td></tr>
+<tr><td>DHS Secretary Markwayne Mullin</td><td>Gave the $18,225 cost-per-deportation figure; DHS assault statistics</td><td>—</td></tr>
+</table></div>
+
+<div class="note"><b>How we checked this page:</b> every law was read on its text (U.S. Code via Cornell LII); Supreme Court holdings were checked against the opinions or their official syllabi; numbers carry their source and date. Where sources disagree (ICE vs. TRAC removal counts; DHS vs. court-record assault counts), both are shown. Advocacy groups are labeled as such. Per our rubric, we note where a process followed the rules: the Lt. Governor published the full voter review, ICE publishes yearly totals, and the county held a public hearing on the agreement.</div>
+
+<!-- 17 -->
+<h2 id="sources">17. Sources</h2>
+<details>
+<summary>Show all sources and how each was read</summary>
+<p class="small">“Summary” means a document was read through a tool that returns a summary of its text, not by viewing rendered pages. “Search result” means the figure was read in a search snippet from the named outlet.</p>
+<ul>
+<li>U.S. Constitution, Art. I §8 cl. 4, Art. I §9 cl. 2, Amend. V, Amend. XIV (text)</li>
+<li>8 U.S.C. §§1158, 1182(a)(9)(B), 1225(b)(1), 1226, 1229a, 1229b, 1229c, 1231, 1362, 1447 and 18 U.S.C. §611 — Cornell Legal Information Institute (summary, Dec. 2, 2026)</li>
+<li>Yick Wo v. Hopkins, 118 U.S. 356 (1886) — U.S. Reports syllabus via govinfo (search result)</li>
+<li>Wong Wing v. United States, 163 U.S. 228 (1896) (search result)</li>
+<li>Mathews v. Diaz, 426 U.S. 67 (1976); Plyler v. Doe, 457 U.S. 202 (1982) — Constitution Annotated, Cornell LII (search result)</li>
+<li>Reno v. Flores, 507 U.S. 292 (1993) (search result, Vera Institute quoting the opinion)</li>
+<li>Zadvydas v. Davis, 533 U.S. 678 (2001) — U.S. Reports syllabus (search result)</li>
+<li>Jennings v. Rodriguez (2018) — SCOTUSblog, Justia (search result); Demore v. Kim (2003) — Justia (search result)</li>
+<li>DHS v. Thuraissigiam (2020) — Supreme Court opinion and Ballotpedia (search result)</li>
+<li>Trump v. Barbara (June 30, 2026) — NPR, SCOTUSblog, National Constitution Center, Bloomberg Law</li>
+<li>Blanche v. Lau (June 23, 2026) — Bloomberg Law, SCOTUSblog, Al Jazeera, ABC News, Just Security</li>
+<li>Third-country removals order (Sept. 29, 2026) — NPR/OPB; A.A.R.P. and J.G.G. — The Regulatory Review</li>
+<li>Barbosa da Cunha cert. grant (Oct. 1, 2026) — AP/PBS, Jurist, Fox News, Bloomberg Law</li>
+<li>Utah H.B. 497 (2011) — KSL; ACLU; court order Utah Coalition of La Raza v. Herbert (June 18, 2014)</li>
+<li>Utah H.B. 226 (2025) — KSL, Deseret News, Salt Lake Tribune; H.B. 244 (2019)</li>
+<li>Utah 2026 bills H.B. 571, S.B. 136, H.B. 386, H.B. 136 — le.utah.gov; ACLU of Utah; Voices for Utah Children; Deseret News; Fox13</li>
+<li>Utah voter roll review — Lt. Governor's Office report (May 27, 2026); Deseret News; Salt Lake Tribune; KSL (Weber County review)</li>
+<li>Pew Research Center, unauthorized immigrant estimates (Aug. 2025); KSL; Migration Policy Institute county and state profiles; KUER</li>
+<li>Census Bureau QuickFacts, Weber County (July 2025)</li>
+<li>Center for Migration Studies, via Colorado Sun (Aug. 2026) — overstays vs. entry without inspection</li>
+<li>USAFacts — Utah foreign-born population (2024)</li>
+<li>Presidential Forum, DACA explainer (Oct. 2026)</li>
+<li>TRAC (Syracuse University) — backlog, completion times, removal orders, asylum outcomes, detention quick facts, judge changes (Feb.–Sept. 2026)</li>
+<li>State Department Visa Bulletin, Nov. 2026 and Dec. 2025 (statutory limits)</li>
+<li>USCIS processing times via Boundless; bordercrossinglaw.com (USCIS figures, Sept.–Oct. 2026); Niskanen Center (Aug. 2026)</li>
+<li>Center for Immigration Studies (Sept. 2026) — USCIS asylum backlog citing DHS figures</li>
+<li>Sen. Adam Schiff's office, research one-pager (Aug. 2026) — representation outcomes</li>
+<li>Gigafact (April 2026); AP via AJC (Aug. 2026) — asylum rates; in absentia orders</li>
+<li>Migration Policy Institute, deportations fact sheet (Oct. 2026)</li>
+<li>ICE annual reports FY2019, FY2023, FY2024; ICE FY2026 releases; DHS Yearbook Table 39; CBS News</li>
+<li>ABC News (June 2026, Deportation Data Project data); CBS News; Washington Times; Brennan Center</li>
+<li>NPR (Jan. 2026), Brennan Center, GAO-26-108663 and GAO-27-108665 — budgets, detention costs</li>
+<li>ICE FY2020 budget testimony (Albence, July 2019)</li>
+<li>Bloomberg (DHS $17,121); Latin Times / VisaVerge (Mullin $18,225); OpenTheBooks (ICE $10,854, FY2016)</li>
+<li>Bloomberg Law (Sept. 30, 2026) — deaths in custody; NPR (April 2026) — DHS death-rate statement</li>
+<li>ProPublica, via Mediaite and others (Oct. 2026) — U.S. citizens held</li>
+<li>ABC News (Sept. 2026), KSAT, Newsweek — shootings</li>
+<li>DHS statements via Fox News, The Center Square, Signal SCV — officer assault figures</li>
+<li>Los Angeles Times (via Sen. Padilla's office reprint); NPR/Colorado Public Radio (Oct. 2025) — court-record assault counts</li>
+<li>AILA (2026) — federal rulings on unlawful detention</li>
+<li>KFF — Emergency Medicaid (Oct. 2024) and immigrant eligibility</li>
+<li>Institute on Taxation and Economic Policy (July 2024); Utah Policy — taxes</li>
+<li>Cato Institute, Policy Analysis 977 and Briefing Paper 198 (March 2026) — crime and incarceration</li>
+<li>Presidential Determinations 2025-13 and 2026-14; Congressional Research Service IF13277 — refugee ceiling</li>
+<li>USCIS policy memos via Columbia, Boston University, NPR — benefit holds</li>
+<li>Univ. of Colorado; Ogletree Deakins — H-1B fee status</li>
+<li>KUER, Macy Lipkin, Nov. 6, 2026: Chilean couple arrest, Weber County commissioners, 404-encounter breakdown, Deportation Data Project analysis (summary)</li>
+<li>Utah Lt. Governor, Citizenship Review Full Summary (May 2026), read as a PDF summary</li>
+<li>Office of the Legislative Auditor General, Report 2026-28, Utah's election system (Sept. 15, 2026), read as a PDF summary</li>
+<li>TRAC Immigration Court Quick Facts, Sept. 2026 (search result); TRAC Report 780 (Sept. 11, 2026)</li>
+<li>GAO-26-108663, Sept. 24, 2026, read as a PDF summary; GAO-27-108665, Nov. 19, 2026 (GAO product page)</li>
+<li>Supreme Court order list, Sept. 29, 2026: DHS v. D.V.D. (summary)</li>
+<li>Yamataya v. Fisher, 189 U.S. 86 (1903); Landon v. Plasencia, 459 U.S. 21 (1982); Campos-Chaves v. Garland (2024)</li>
+<li>Law360, Aug. 5, 2026 (asylum fee order); Newsweek and Daeryun Law: $105 yearly asylum fee (search results)</li>
+<li>State Dept. Visa Bulletin, Nov. 2026. The Dec. 2026 bulletin could not be opened to check, so it is not used.</li>
+<li>KUER, Aug. 26, 2026: Weber County 287(g) reimbursement agreement, $115,000 payment (search result)</li>
+<li>KSL Investigators: “A dozen Utah agencies signed deals with ICE” (search result), on Weber's jail and task force models. Salt Lake Tribune, Sept. 17, 2025: Weber task force agreement signed July 2</li>
+<li>Utah Code 17-50-301, county powers (le.utah.gov)</li>
+<li>Weber County Commission minutes, June 24, 2025, consent item 10 (utah.gov Public Notice, read as a PDF summary)</li>
+<li>Weber County Sheriff's Office–ICE Memorandum of Agreement, 287(g) Task Force Model, ICE file WeberCoSheriffsOfficeUT_TFM_MOA_07022025.pdf (14 pages). Text read by extraction. The signature page (p. 9) was checked as a rendered image, including the handwritten date 6-5-2025.</li>
+<li>Weber County Hive, Weber County ICE Agreement case file (TR 100.21)</li>
+<li>Utah Division of State History — Utah under Spain and Mexico</li>
+</ul>
+</details>
+
+</main>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=2"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+try{mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});}catch(e){}
+try{
+var map=L.map('map',{scrollWheelZoom:false}).setView([40.3,-111.95],7);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:12,attribution:'© OpenStreetMap contributors'}).addTo(map);
+    var pts=[
+      [41.2230,-111.9738,'<b>Weber County (Ogden)</b><br>287(g) agreement, July 2025<br>404 encounters → 93 to ICE (Feb.–Aug. 2026)'],
+      [40.7608,-111.8910,'<b>Salt Lake City</b><br>Immigration court: 49,192 pending cases (March 2026)<br>Salt Lake County: ~78,000 without status (est.)<br>County jail holds ICE detainees at $73.10/day'],
+      [40.2338,-111.6585,'<b>Utah County (Provo)</b><br>~24,000 without status (est.)<br>ICE partnership approved July 2025'],
+      [37.1041,-113.5841,'<b>Washington County (St. George)</b><br>First Utah county 287(g) agreement<br>Jail holds ICE detainees at $82/day'],
+      [40.5308,-112.2983,'<b>Tooele County</b><br>Jail holds ICE detainees at $85/day']
+    ];
+    pts.forEach(function(p){L.marker([p[0],p[1]]).addTo(map).bindPopup(p[2]);});
+}catch(e){document.getElementById('map').innerHTML='<p style="padding:16px">Map could not load here. It shows Weber, Salt Lake, Utah, Washington and Tooele counties.</p>';}
+</script>
+</body>
+</html>

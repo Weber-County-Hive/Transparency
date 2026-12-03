@@ -123,6 +123,16 @@ var HBX = {
       "name": "Weber County's ICE Agreement, in Plain Words"
     },
     {
+      "callNumber": "TR 100.23",
+      "slug": "how-immigration-works",
+      "name": "Who Gets Due Process? How Immigration Works"
+    },
+    {
+      "callNumber": "TR 100.24",
+      "slug": "how-immigration-works-plain",
+      "name": "How Immigration Works, in Plain Words"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"

@@ -17,6 +17,19 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-ICE-02",
+    title: "Who Gets Due Process? How Immigration Works: the Laws, the Constitution, and Where the Line Backs Up",
+    category: "Explainer",
+    summary: "What people say vs. what the record shows: the Constitution and 8 U.S. Code, Supreme Court rulings, Utah's own immigration laws, legal timelines vs. real waits (asylum: 180 days by law, about 7 years in practice), who has been removed and for what, ICE's budget then and now, and harm on the record. Includes the Weber County agreement's signing timeline: Sheriff's signature dated June 5, 2025; Commission vote June 24; ICE signature July 2.",
+    officials: ["Ryan Arbon", "Sharon Bolos", "Gage Froerer", "Jim Harvey", "Mike Lee", "John Curtis"],
+    status: "documented",
+    published: "Dec 2, 2026",
+    updated: "Dec 2, 2026",
+    plain: true,
+    link: "how-immigration-works.html",
+    pairWith: "CASE 2026-ICE-01"
+  },
+  {
     caseNumber: "CASE 2026-ICE-01",
     title: "90 Days to Leave, 1,000 Days to Be Heard: Weber County's ICE Agreement",
     category: "Public Finance",
