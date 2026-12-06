@@ -133,6 +133,26 @@ var HBX = {
       "name": "How Immigration Works, in Plain Words"
     },
     {
+      "callNumber": "TR 100.25",
+      "slug": "powder-mountain-rewritten-agreement",
+      "name": "Powder Mountain's Rewritten Agreement"
+    },
+    {
+      "callNumber": "TR 100.26",
+      "slug": "powder-mountain-rewritten-agreement-plain",
+      "name": "Powder Mountain's New Deal, in Plain Words"
+    },
+    {
+      "callNumber": "TR 100.27",
+      "slug": "westbridge-meadows",
+      "name": "Westbridge Meadows: About 417 More Acres"
+    },
+    {
+      "callNumber": "TR 100.28",
+      "slug": "westbridge-meadows-plain",
+      "name": "Westbridge Meadows, in Plain Words"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs</title>
+<meta name="description" content="Powder Mountain's amended and restated development agreement with Weber County: what changes from 2015, the money terms, Summit Pass Road, and the Dec. 10 hearing.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  :root{
+    --navy:#1b2a4a; --blue:#1f5fbf; --light:#eef3fb; --line:#cfd9ea;
+    --ink:#1b2a4a; --muted:#4a5a78; --ok:#1e7a46; --okbg:#e7f5ec; --open:#8a5a00; --openbg:#fff4dc;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6}
+  header.top{background:var(--navy);color:#fff;padding:18px 16px}
+  header.top .brand{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  header.top h1{margin:6px 0 4px;font-size:34px;line-height:1.2}
+  header.top .sub{font-size:19px;opacity:.95}
+  .dates{font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:10px;opacity:.85}
+  main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+  h2{font-size:28px;margin:44px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+  h3{font-size:22px;margin:26px 0 8px}
+  a{color:var(--blue)}
+  .plain{background:var(--light);border-left:6px solid var(--blue);padding:14px 16px;margin:14px 0;border-radius:4px}
+  .plain b.lbl{display:block;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
+  .key{border:2px solid var(--navy);padding:14px 16px;border-radius:6px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  tr:nth-child(even) td{background:#f7f9fd}
+  .tablewrap{overflow-x:auto}
+  .tag{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .tag.doc{background:var(--okbg);color:var(--ok)}
+  .tag.open{background:var(--openbg);color:var(--open)}
+  .pending{background:var(--openbg);border:1px dashed var(--open);padding:12px 14px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  .counter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .counter div{flex:1 1 150px;background:var(--light);border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center;font-family:Arial,Helvetica,sans-serif}
+  .counter b{display:block;font-size:30px;color:var(--navy)}
+  .counter span{font-size:14px;color:var(--muted)}
+  #map{height:420px;border:2px solid var(--navy);border-radius:6px;margin:12px 0}
+  .mermaid{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:14px 0;text-align:center}
+  .checker{border:2px solid var(--blue);border-radius:8px;padding:16px;margin:16px 0;background:#fbfdff}
+  .checker label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;margin:12px 0 4px}
+  .checker select{width:100%;font-size:18px;padding:8px;border:1px solid var(--line);border-radius:4px}
+  .checker button{margin-top:14px;font-size:19px;padding:10px 18px;background:var(--blue);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  #result{margin-top:14px;font-size:19px}
+  details{border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:8px 14px}
+  summary{cursor:pointer;font-weight:bold;font-size:20px}
+  .gloss dt{font-weight:bold;margin-top:12px}
+  .gloss dd{margin:2px 0 0 0}
+  .small{font-size:16px;color:var(--muted)}
+  footer{background:var(--navy);color:#fff;padding:18px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-align:center}
+  footer a{color:#cfe0ff}
+  ol.steps li{margin-bottom:10px}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.hs-toc a{font:600 15px Arial,sans-serif;background:#eef3fb;border:1px solid #cfd9ea;border-radius:6px;padding:6px 10px;text-decoration:none;color:#1b2a4a}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+
+.bars{margin:14px 0}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.bar .bl{flex:0 0 42%}
+.bar .bv{display:block;background:var(--blue);color:#fff;font-weight:bold;padding:6px 10px;border-radius:4px;min-width:48px}
+#waitout{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.wbar{height:30px;background:var(--blue);border-radius:4px;margin:4px 0 10px}
+.wbar.v{background:#7a8aa6}
+@media(max-width:600px){.bar .bl{flex-basis:50%}}
+table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · Case File · Weber County</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="top">
+  <div class="brand">Transparency · Case File · Weber County</div>
+  <h1>Powder Mountain's Rewritten Agreement</h1>
+  <div class="sub">What the 2026 rewrite keeps, drops and changes from the 2015 deal; who pays for what; making Summit Pass Road private; and how the hearing dates moved.</div>
+  <div class="dates">CASE 2026-PMDA-01 · Call number TR 100.25 · Posted Dec. 6, 2026 · Data current as of Dec. 5, 2026</div>
+</header>
+<main>
+
+<nav class="hs-toc" aria-label="On this page"><a href="#s1">The basics</a><a href="#s2">Dates and changes</a><a href="#s3">2015 vs. 2026</a><a href="#s4">The money</a><a href="#s5">The roads</a><a href="#s6">Fire and safety</a><a href="#s7">Same night: Powder Beach</a><a href="#where">Map</a><a href="#s8">Auditor's check</a><a href="#s9">Questions to ask</a><a href="#s10">People</a><a href="#s11">Words</a><a href="#sources">Sources</a></nav>
+<div class="hs-plain"><span>Want the short, plain-words version?</span><a class="hs-btn" href="powder-mountain-rewritten-agreement-plain.html">Read it in plain words</a></div>
+<div class="counter" aria-label="Behind this piece">
+<div><b>30+</b><span>records read</span></div><div><b>412</b><span>packet pages searched</span></div><div><b>11</b><span>county notices compared</span></div><div><b>20+</b><span>searches run</span></div></div>
+<p class="small" style="text-align:center">Behind this piece — counts are an estimate.</p>
+
+<div class="key"><b>The short version.</b> Powder Mountain's owner, Summit Mountain Holding Group, wants to replace its 2015 development agreement with Weber County. The rewrite keeps the <b>2,800-unit</b> cap, the donations and the 1.5% buyer fee. It sets an end date of <b>Dec. 31, 2046</b>, with automatic renewals to 2066, and the developer keeps its density rights after that. It drops several 2015 promises, including about <b>98 deed-restricted seasonal workforce housing units</b>, employee transit and a second public road. The Weber County Planning Commission holds a public hearing on <b>Thursday, Dec. 10, 2026, at 5 PM</b> at the Weber Center. Separately, the county has petitioned to make part of <b>Summit Pass Road and all of Spring Park Road private</b>; that hearing is before the County Commission on <b>Tuesday, Dec. 15, at 10 AM</b>.</div>
+
+<h2 id="s1">The basics</h2>
+<div class="tablewrap"><table>
+<tr><th>Item</th><th>What the record shows</th></tr>
+<tr><td>File</td><td>ZDA2026-05, "amended and restated development agreement" for Powder Mountain (Dec. 10 agenda, item 3.1)</td></tr>
+<tr><td>Applicant</td><td>Summit Mountain Holding Group; agent Brooke Hontz</td></tr>
+<tr><td>Land</td><td>6,198 acres in the DRR-1 (Destination Recreation Resort) zone, off Powder Mountain and Summit Pass roads, 6500 Powder Mountain Road, Eden</td></tr>
+<tr><td>What it replaces</td><td>The development agreement recorded Jan. 14, 2015, and its amendments recorded July 12, 2019, and Nov. 30, 2022</td></tr>
+<tr><td>Who decides</td><td>The Planning Commission makes a recommendation. The County Commission makes the final decision at a later meeting.</td></tr>
+<tr><td>Staff view</td><td>Staff says the rewrite "may significantly help advance the vision and goals of resort development" and calls vacating Summit Pass Road "a needed benefit to the County and its' taxpayers."</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>A development agreement is a contract between the county and a developer. It says what can be built, how much, and what the developer must give or build in return. This one would replace the deal Powder Mountain has had since 2015.</div>
+
+<h2 id="s2">How the dates changed</h2>
+<p>The county's 2026 notices give the new dates but <b>do not say why</b> the dates moved. In November 2025, the county's notices for a Powder Mountain park-and-ride item did give reasons, such as a cancelled meeting and "insufficient notice."</p>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>Step</th></tr>
+<tr><td>April 8, 2026</td><td>Area A (Mid Mountain) plan changes approved at a staff-level administrative review as "slight and inconsequential" under the 2022 amendment.</td></tr>
+<tr><td>Spring 2026</td><td>Appeal BOA 2026-01 to the county Appeal Authority over a code enforcement statement about enforcing the agreement, involving Powder Mountain West Subdivision (May 28 packet).</td></tr>
+<tr><td>Feb. 10 and July 28, 2026</td><td>Weber Fire District resolution and county ordinance letting Weber Fire serve the Cache County side of the resort. No dollar terms posted.</td></tr>
+<tr><td>Sept. 1, 2026</td><td>Area B (The Ridge) and Area C (Earl's Village) plan changes filed as administrative items. Area C used file number ZDA2026-05.</td></tr>
+<tr><td>Oct. 26, 2026</td><td>County Commission work session. The minutes say Sean Wilkinson proposed a new fee structure for applications, and Brooke Hontz said Powder Mountain is comfortable with the fee amendments. They also discussed an avalanche mitigation and access easement on about 40 acres at Wolf Creek Canyon. Commissioners debated limiting it to avalanche control or allowing broader ski area operations, along with public road maintenance or possible road vacation. Courtlan Erickson was to draft an easement limited to avalanche control "while leaving room for future expansion."</td></tr>
+<tr><td>Dec. 1, 2026</td><td>The Dec. 10 staff report still lists "Agenda Date: December 1, 2026."</td></tr>
+<tr><td>Nov. 25, 2026</td><td>County notice titled "Notice of Rescheduled Hearing" sets the hearing for <b>Thursday, Dec. 10, 5 PM</b>, and says the "Meeting date and time is subject to change." No reason given.</td></tr>
+<tr><td>Dec. 4, 2026</td><td>County notice: Weber County "has petitioned" the County Commission to vacate part of Summit Pass Road and all of Spring Park Road. Hearing Tuesday, Dec. 15, 10 AM.</td></tr>
+<tr><td>Dec. 10, 2026</td><td>Planning Commission public hearing, 5 PM. The same night, Huntsville's Planning Commission holds the Powder Beach rezone hearing at 6 PM.</td></tr>
+</table></div>
+<p class="pending"><b>Open question:</b> the Sept. 1 Earl's Village plan change and the Dec. 10 rewrite both use file number ZDA2026-05. The records don't say whether the September filing became the full rewrite or the number was reused. The Nov. 25 notice links Frontier project 27324; the staff report lists project 21974.</p>
+
+<pre class="mermaid">
+flowchart TD
+A["2015 agreement<br>recorded Jan. 14, 2015"] --> B["Amendments<br>2019 and 2022"]
+B --> C["2026: plan changes<br>approved as 'slight and<br>inconsequential'"]
+C --> D["Dec. 10, 5 PM<br>Planning Commission<br>hearing on the rewrite"]
+D --> E["County Commission<br>final decision<br>(date not set)"]
+F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park roads private"] --> E
+</pre>
+
+<h2 id="s3">2015 agreement vs. the 2026 rewrite</h2>
+<p>These come from the county staff report's own summary of the changes (Dec. 10 packet, pages 66–67), checked against the draft agreement.</p>
+<div class="tablewrap"><table>
+<tr><th>Topic</th><th>2015 agreement</th><th>2026 rewrite</th></tr>
+<tr><td>2015 rezone promises</td><td>The 2015 Rezone Application commitments were enforceable</td><td>"Conceptual and illustrative only" unless restated. Not restated: about 98 deed-restricted seasonal workforce housing units, the Emergency Services Plan, employee transit, and public access to all recreation facilities.</td></tr>
+<tr><td>Workforce housing</td><td>About 98 deed-restricted seasonal units (per staff)</td><td>Before Phase 2 (after 1,477 units), a Workforce Housing Report with a minimum of 20 and up to 40 workforce beds within 15 miles</td></tr>
+<tr><td>Density</td><td>2,800 units</td><td>2,800 units, in two phases: 1,477, then 1,323 more after a traffic study and the workforce report. The rule against moving density between areas is gone.</td></tr>
+<tr><td>End date</td><td>None</td><td>Dec. 31, 2046, renewing automatically for up to four five-year terms; the developer keeps its density rights after termination</td></tr>
+<tr><td>Second public road</td><td>Developer to dedicate 66-foot rights-of-way for a secondary public road (Weber and Cache counties)</td><td>Removed. The county may not deny an application only for lack of secondary access if the Wildfire Management Plan and Fire District approval are in place. The county may still ask for seasonal emergency access if a traffic study shows a need.</td></tr>
+<tr><td>Public recreation</td><td>All recreation facilities available to the public (some may charge fees)</td><td>Free public recreation is defined as the Trails Master Plan: 15 miles of public trails by Jan. 1, 2028, 35 miles by Jan. 1, 2030, 30 trailhead parking spaces by July 1, 2030. The developer may close or reroute trails for listed reasons.</td></tr>
+<tr><td>Open space</td><td>Not set as a number</td><td>At least 60% of net developable acreage (2,459 of 4,098 acres); the 877-acre Wolf Creek conservation easement counts toward it</td></tr>
+<tr><td>Traffic</td><td>Perpetual employee transit; five travel-demand reduction methods</td><td>Transit and the five methods removed; a traffic study at 1,477 units; the county can request an SR-158 study at 400 building permits</td></tr>
+<tr><td>Fire station</td><td>Combined Sheriff and Fire facility</td><td>Fire station completed and dedicated by Dec. 31, 2028; the Sheriff gets shared workspace. Staff says a station is under construction in the Timberline parking lot.</td></tr>
+<tr><td>If the developer defaults</td><td>Zoning reverts</td><td>Reversion removed. 30-day cure period; the county may suspend permits for the developer and its affiliates during a default.</td></tr>
+<tr><td>Night lighting</td><td>Dark-sky rules</td><td>Night skiing at Sundown is the only exemption, until 10:30 PM</td></tr>
+</table></div>
+
+<h2 id="s4">The money: what the developer pays, what buyers pay, what the public carries</h2>
+<p>The draft agreement does not give a total cost for the developer or the public. Here is every money term it does contain.</p>
+<div class="tablewrap"><table>
+<tr><th>Term</th><th>Who pays</th><th>Where it goes</th><th>Amount</th></tr>
+<tr><td>Community donations (kept from 2015)</td><td>Developer, as units are completed and sold</td><td>Weber County, "solely for the benefit of the local community by purchasing and maintaining open lands or other community projects"</td><td>$100,000 at unit 1; $100,000 at unit 100; $350,000 at unit 1,000; $500,000 at unit 2,000; $500,000 at unit 2,800. <b>$1.55 million total.</b> From the 1,000th unit on, open space or other community benefits can count instead of cash.</td></tr>
+<tr><td>Reinvestment fee (kept from 2015)</td><td>Every buyer of a unit</td><td>The resort's private master association, not the county</td><td>1.5% of the purchase price, with listed exceptions</td></tr>
+<tr><td>Bond reserve deposit</td><td>Developer, per residential building permit, starting with the 51st</td><td>A reserve account for the <b>Series 2013 special assessment bonds</b> (Special Assessment Area, Ordinance 2013-21), used only to cover debt payment shortfalls, then released back to the developer</td><td>$6,000 per permit, until 120 permits after the first 50; $720,000 total</td></tr>
+<tr><td>Fire station</td><td>Developer</td><td>Dedicated to the public</td><td>Deadline Dec. 31, 2028. Cost not in the agreement.</td></tr>
+<tr><td>Trails and trailhead parking</td><td>Developer</td><td>Public, fee-free</td><td>15 miles by 2028; 35 by 2030; 30 spaces by 2030</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">What we can't tell you yet</b>The amount and current status of the 2013 special assessment bonds are not in this packet. The dollar terms for Weber Fire's service to the Cache County side have not been posted. We'll add them as new data when we find them in the records.</div>
+
+<h2 id="s5">The roads: Summit Pass and Spring Park</h2>
+<p>The county's 351-page petition, from its Community Development Department, says Weber County "currently owns and maintains" both roads. It proposes vacating all of Spring Park Road and part of Summit Pass Road. The public part of Summit Pass Road from about Highway 158 to east of the Hidden Lake parking lot stays public. The petition says a road maintenance agreement with Powder Mountain "will be in place prior to recording a vacation ordinance" and that access to the public trails will continue. The reason it gives: Spring Park is reached through private roads, and Summit Pass already continues east as a private road through the Shelter Hill development. In the copy posted online, the director's signature and date lines are blank.</p>
+<p>The rewrite says the developer "agrees to accept the proposed vacation" of the Summit Pass and Spring Park public rights-of-way. On Dec. 4, the county posted that it "has petitioned the Weber County Commission to vacate a portion of Summit Pass Road and all of Spring Park Road, so that these areas may be dedicated as private roadways, with appropriate access and utility easements to remain in place." The notice says a property owner's signature "is not required for the vacation to take effect."</p>
+<p>The rewrite also says that if the county grants the developer an easement for road access over the vacated roads, that access satisfies the county's road-access rules "to the same extent" as if the roads had stayed public. County staff calls the vacation "a needed benefit to the County and its' taxpayers," and says public access continues.</p>
+<p class="pending"><b>Time listed two ways:</b> the state's public notice website lists the start time as <b>10:00 PM</b>. The notice text on the same page, and the county's own notice, say <b>10 a.m.</b></p>
+<div class="key"><b>Hearing:</b> Weber County Commission, Tuesday, Dec. 15, 2026, 10 AM, Commission Chambers, Weber Center, 2380 Washington Blvd. The county asks people to call 801-399-8406 to confirm the time.</div>
+
+<h3>The 40 acres at Wolf Creek Canyon</h3>
+<p>The Oct. 26 work session minutes describe county property of about 40 acres at Wolf Creek Canyon. Commissioners discussed whether an easement there should be for avalanche control only or allow broader ski area operations. They decided the county attorney's office (Courtlan Erickson) would draft an avalanche-control easement "while leaving room for future expansion," and research other ski resort easements and special use permits. We have not found a draft or signed easement in the records yet.</p>
+<h2 id="s6">Fire and safety</h2>
+<ul>
+<li>The draft keeps one way up the mountain for most purposes and removes the second public road. A traffic study at 1,477 units decides whether more access is needed; staff says any added access would be emergency-only.</li>
+<li>A fire station is required by Dec. 31, 2028. Staff says one is under construction in the Timberline lot.</li>
+<li>Weber Fire District serves the Cache County side of the resort under a Feb. 10, 2026 district resolution and a July 28, 2026 county ordinance. See <a href="weber-fire-district-growth.html">Weber Fire District growth</a> and <a href="weber-hive-then-vs-now.html">Then vs. Now</a> for the second-access history.</li>
+</ul>
+
+<h2 id="s7">The same night: Powder Beach in Huntsville</h2>
+<p>At 6 PM on Dec. 10, Huntsville's Planning Commission holds a public hearing on Ordinance 2026-12-10, rezoning 6510 E 100 S from R-1 (Residential) to RC (Recreation). The town's packet names Powder Beach LLC as owner and Brooke Hontz as applicant, the same agent listed for Powder Mountain's rewrite. Huntsville's notice includes a Zoom link, so a person can comment at the county at 5 PM and join Huntsville remotely at 6. <a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Read the Huntsville ordinance</a>.</p>
+
+<h2 id="where">Map</h2>
+<div id="map"></div>
+<p class="small">Markers are approximate and placed for reference only.</p>
+
+<h2 id="s8">Auditor's check: transparency, money, environment</h2>
+<div class="tablewrap"><table>
+<tr><th>Test</th><th>Finding</th></tr>
+<tr><td>Transparency</td><td><span class="tag open">Needs a further look</span> The hearing was noticed and the packet posted. The date moved with no reason stated, and several 2026 plan changes were approved at staff level as "slight and inconsequential."</td></tr>
+<tr><td>Financial accountability</td><td><span class="tag open">Needs a further look</span> Donations, the buyer fee and the bond reserve are spelled out. The 2013 bond amounts, the Cache County fire terms and the value of the vacated roads are not in the packet.</td></tr>
+<tr><td>Environmental impact</td><td><span class="tag doc">Documented</span> 60% open space and the 877-acre Wolf Creek easement are in writing; dark-sky rules stay except Sundown night skiing.</td></tr>
+<tr><td>Public process</td><td><span class="tag doc">Documented</span> Public hearing at the Planning Commission; the County Commission decides later; the road vacation has its own hearing.</td></tr>
+</table></div>
+
+<h2 id="s9">Questions to ask, and who to ask</h2>
+<ul>
+<li><b>Weber County Planning Division</b> (Tammy Aydelotte, 801-399-8794): Why did the hearing move from Dec. 1 to Thursday, Dec. 10? Why does the rewrite use the same file number as the Earl's Village change?</li>
+<li><b>Weber County Commission</b> (801-399-8406): What is the value of the Summit Pass and Spring Park roads being made private, and who maintains them now?</li>
+<li><b>Commission and Planning Commission:</b> Why were the 98 workforce housing units and employee transit not restated? What replaces public access to all recreation facilities?</li>
+<li><b>Weber County Community Development</b> (Sean Wilkinson): Who will pay for plowing, repairs and avalanche control on the roads once they're private? Will the maintenance agreement be public before the Dec. 15 vote?</li>
+<li><b>County Commission and County Attorney's office:</b> Which parcels make up the 40 acres at Wolf Creek Canyon? What would "future expansion" of the easement allow?</li>
+<li><b>Planning Division or Commission office:</b> Will the state notice listing the road hearing at 10:00 PM be corrected?</li>
+<li><b>Weber Fire District:</b> What does Cache County pay for service on its side of the resort?</li>
+<li><b>Weber County Treasurer or bond trustee:</b> How much is owed on the Series 2013 special assessment bonds, and has the reserve ever been used?</li>
+</ul>
+
+<h2 id="s10">People and groups in the record</h2>
+<ul>
+<li><b>Summit Mountain Holding Group</b>: the developer named in the agreement.</li>
+<li><b>Brooke Hontz</b>: agent for Summit Mountain Holding Group on ZDA2026-05; applicant on Huntsville's Powder Beach rezone.</li>
+<li><b>Tammy Aydelotte</b>: county planner presenting the staff report.</li>
+<li><b>Sean Wilkinson</b>: Weber County Community Development Director; signs the road vacation petition; proposed the new application fee structure on Oct. 26.</li>
+<li><b>Courtlan Erickson</b>: named in the Oct. 26 minutes to draft the avalanche-control easement.</li>
+<li><b>Commissioners Gage Froerer, Sharon Bolos and Jim Harvey</b>: present at the Oct. 26 work session; the County Commission decides both the agreement and the road vacation.</li>
+<li><b>Reed Hastings</b>: has owned Powder Mountain since 2023, according to published reports. He is not named in the Dec. 10 packet.</li>
+</ul>
+
+<h2 id="s11">Words on this page</h2>
+<ul>
+<li><b>Vacate (a road):</b> the county gives up a public road, here so it can become a private road with easements.</li>
+<li><b>Special assessment area:</b> an area where property owners pay an extra charge to repay bonds that built infrastructure.</li>
+<li><b>Reinvestment fee:</b> a fee paid on a home sale to a homeowners' or master association.</li>
+<li><b>"Slight and inconsequential":</b> the standard the 2022 amendment set for plan changes county staff can approve without a full legislative review.</li>
+</ul>
+
+<p>Related Hive case files: <a href="weber-hive-powder-mountain-water.html">Powder Mountain water (E6863)</a> · <a href="weber-hive-then-vs-now.html">Then vs. Now</a> · <a href="weber-fire-district-growth.html">Weber Fire District growth</a> · <a href="westbridge-meadows.html">Westbridge Meadows (same Dec. 10 meeting)</a> · <a href="https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html">Who Decides, Part 3: MIDA</a> · <a href="https://webercountyhive.substack.com/">Read the Hive on Substack</a></p>
+
+<details id="sources"><summary><b>Sources and how each was read</b></summary>
+<ul>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Agenda.pdf">Weber County Planning Commission agenda, Dec. 10, 2026</a> — text extraction</li>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Packet_Scanned.pdf">Dec. 10 packet (scanned, 412 pages)</a>: staff report ZDA2026-05 pp. 65–70; draft amended and restated agreement pp. 73–102 — read by text recognition of the scanned pages</li>
+<li><a href="https://www.webercountyutah.gov/news/post.php?id=335">County notice, Nov. 25, 2026: Notice of Rescheduled Hearing (Powder Mountain)</a> — page text</li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/work_session/min_pdf/min_10262026.pdf">County Commission work session minutes, Oct. 26, 2026</a> — text extraction, both pages</li>
+<li><a href="https://www.webercountyutah.gov/planning/documents/WC%20petition%20to%20vacate%20a%20portion%20of%20Summit%20Pass%20and%20Spring%20Park%20Rd.pdf">County petition to vacate a portion of Summit Pass Road and all of Spring Park Road (351 pages)</a> — text extraction of the petition and the start of Exhibit A; the owner and utility exhibits were not read in full</li>
+<li><a href="https://www.utah.gov/pmn/sitemap/notice/1128593.html">State public notice for the Dec. 15 road hearing</a> — page text</li>
+<li><a href="https://www.webercountyutah.gov/news/post.php?id=339">County notice, Dec. 4, 2026: Vacation of a Portion of Summit Pass Road and All of Spring Park Road</a> — page text</li>
+<li><a href="https://webercountyutah.gov/planning/documents/uploads/2026%20AR%20April%208%20Adm%20Review%20Minutes_Approval.pdf">Administrative Review minutes, April 8, 2026 (ZDA2026-01)</a> — search summary</li>
+<li><a href="https://www.utah.gov/pmn/files/1480879.pdf">Sept. 1, 2026 staff report, Area B (The Ridge)</a> — search summary; earlier chat reading</li>
+<li><a href="https://webercountyutah.gov/planning/documents/uploads/2026%20BOA%20May%2028%20Packet%20link.pdf">Appeal Authority packet, May 28, 2026 (BOA 2026-01)</a> — search summary</li>
+<li><a href="https://webercountyutah.gov/news/post.php?id=257">County notice, Nov. 24, 2025 (park-and-ride hearing rescheduled)</a> — search summary</li>
+<li>Weber Fire District Resolution 04-2026 (Feb. 10, 2026) and county ordinance (July 28, 2026) — from our research database</li>
+<li><a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Huntsville Ordinance 2026-12-10</a> and Notice of Public Hearing (Nov. 30, 2026) — rendered pages</li>
+</ul>
+<p class="small">"Search summary" means the document was read through a tool that returns a summary of its text, not by viewing rendered pages.</p>
+</details>
+
+</main>
+
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=4"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});
+var map=L.map('map',{scrollWheelZoom:false}).setView([41.32,-111.86],10);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+[[41.3626,-111.7600,'Powder Mountain resort (approximate)'],
+ [41.3700,-111.7800,'Summit Pass Road area (approximate)'],
+ [41.2216,-111.9706,'Weber Center, 2380 Washington Blvd.: Dec. 10 Planning Commission (5 PM) and Dec. 15 County Commission (10 AM)'],
+ [41.2604,-111.7686,'Huntsville Town Hall: Powder Beach rezone hearing, Dec. 10, 6 PM (approximate)']
+].forEach(function(m){L.marker([m[0],m[1]]).addTo(map).bindPopup(m[2]);});
+</script>
+</body>
+</html>

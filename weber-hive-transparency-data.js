@@ -17,6 +17,28 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-PMDA-01",
+    title: "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
+    category: "Growth & Land Use",
+    summary: "Powder Mountain's owner wants to replace its 2015 development agreement with Weber County. The rewrite keeps the 2,800-unit cap, $1.55 million in donations and the 1.5% buyer fee; adds an end date of 2046 with renewals; and drops about 98 seasonal workforce housing units, employee transit and a second public road. Plus the county's petition to make Summit Pass and Spring Park roads private, and how the hearing dates moved.",
+    officials: ["Weber County Planning Commission", "Weber County Commission", "Summit Mountain Holding Group"],
+    status: "pending",
+    published: "Dec 6, 2026",
+    plain: true,
+    link: "powder-mountain-rewritten-agreement.html"
+  },
+  {
+    caseNumber: "CASE 2026-WBM-01",
+    title: "Westbridge Meadows: About 417 More Acres Up for a Hearing",
+    category: "Growth & Land Use",
+    summary: "Two West Weber rezones would add 287.05 acres (McFarland) and 129.58 acres (Price) to Westbridge Meadows. What the staff reports say, how the acreage changed between notices, and who pays: impact-fee credits, county stormwater costs, and owners waiving protests of future taxes.",
+    officials: ["Weber County Planning Commission", "Weber County Commission", "Nilson Land Holdings"],
+    status: "pending",
+    published: "Dec 6, 2026",
+    plain: true,
+    link: "westbridge-meadows.html"
+  },
+  {
     caseNumber: "CASE 2026-ICE-02",
     title: "Who Gets Due Process? How Immigration Works: the Laws, the Constitution, and Where the Line Backs Up",
     category: "Explainer",

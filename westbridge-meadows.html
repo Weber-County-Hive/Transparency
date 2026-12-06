@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Westbridge Meadows: About 417 More Acres Up for a Hearing</title>
+<meta name="description" content="Two West Weber rezones would add about 417 acres to Westbridge Meadows: homes, money terms, the date changes, and the Dec. 10 hearing.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  :root{
+    --navy:#1b2a4a; --blue:#1f5fbf; --light:#eef3fb; --line:#cfd9ea;
+    --ink:#1b2a4a; --muted:#4a5a78; --ok:#1e7a46; --okbg:#e7f5ec; --open:#8a5a00; --openbg:#fff4dc;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6}
+  header.top{background:var(--navy);color:#fff;padding:18px 16px}
+  header.top .brand{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  header.top h1{margin:6px 0 4px;font-size:34px;line-height:1.2}
+  header.top .sub{font-size:19px;opacity:.95}
+  .dates{font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:10px;opacity:.85}
+  main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+  h2{font-size:28px;margin:44px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+  h3{font-size:22px;margin:26px 0 8px}
+  a{color:var(--blue)}
+  .plain{background:var(--light);border-left:6px solid var(--blue);padding:14px 16px;margin:14px 0;border-radius:4px}
+  .plain b.lbl{display:block;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
+  .key{border:2px solid var(--navy);padding:14px 16px;border-radius:6px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  tr:nth-child(even) td{background:#f7f9fd}
+  .tablewrap{overflow-x:auto}
+  .tag{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .tag.doc{background:var(--okbg);color:var(--ok)}
+  .tag.open{background:var(--openbg);color:var(--open)}
+  .pending{background:var(--openbg);border:1px dashed var(--open);padding:12px 14px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  .counter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .counter div{flex:1 1 150px;background:var(--light);border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center;font-family:Arial,Helvetica,sans-serif}
+  .counter b{display:block;font-size:30px;color:var(--navy)}
+  .counter span{font-size:14px;color:var(--muted)}
+  #map{height:420px;border:2px solid var(--navy);border-radius:6px;margin:12px 0}
+  .mermaid{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:14px 0;text-align:center}
+  .checker{border:2px solid var(--blue);border-radius:8px;padding:16px;margin:16px 0;background:#fbfdff}
+  .checker label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;margin:12px 0 4px}
+  .checker select{width:100%;font-size:18px;padding:8px;border:1px solid var(--line);border-radius:4px}
+  .checker button{margin-top:14px;font-size:19px;padding:10px 18px;background:var(--blue);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  #result{margin-top:14px;font-size:19px}
+  details{border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:8px 14px}
+  summary{cursor:pointer;font-weight:bold;font-size:20px}
+  .gloss dt{font-weight:bold;margin-top:12px}
+  .gloss dd{margin:2px 0 0 0}
+  .small{font-size:16px;color:var(--muted)}
+  footer{background:var(--navy);color:#fff;padding:18px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-align:center}
+  footer a{color:#cfe0ff}
+  ol.steps li{margin-bottom:10px}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.hs-toc a{font:600 15px Arial,sans-serif;background:#eef3fb;border:1px solid #cfd9ea;border-radius:6px;padding:6px 10px;text-decoration:none;color:#1b2a4a}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+
+.bars{margin:14px 0}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.bar .bl{flex:0 0 42%}
+.bar .bv{display:block;background:var(--blue);color:#fff;font-weight:bold;padding:6px 10px;border-radius:4px;min-width:48px}
+#waitout{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.wbar{height:30px;background:var(--blue);border-radius:4px;margin:4px 0 10px}
+.wbar.v{background:#7a8aa6}
+@media(max-width:600px){.bar .bl{flex-basis:50%}}
+table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · Case File · Weber County</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="top">
+  <div class="brand">Transparency · Case File · Weber County</div>
+  <h1>Westbridge Meadows: About 417 More Acres</h1>
+  <div class="sub">Two rezones would add McFarland and Price land to the Westbridge Meadows plan. What the staff reports say, who pays for what, and how the hearing dates moved.</div>
+  <div class="dates">CASE 2026-WBM-01 · Call number TR 100.27 · Posted Dec. 6, 2026 · Data current as of Dec. 5, 2026</div>
+</header>
+<main>
+
+<nav class="hs-toc" aria-label="On this page"><a href="#s1">The basics</a><a href="#s2">Dates and changes</a><a href="#s3">McFarland</a><a href="#s4">Price</a><a href="#s5">The money</a><a href="#where">Map</a><a href="#s6">Auditor's check</a><a href="#s7">Questions to ask</a><a href="#s8">People</a><a href="#s9">Words</a><a href="#sources">Sources</a></nav>
+<div class="hs-plain"><span>Want the short, plain-words version?</span><a class="hs-btn" href="westbridge-meadows-plain.html">Read it in plain words</a></div>
+<div class="counter" aria-label="Behind this piece">
+<div><b>15+</b><span>records read</span></div><div><b>412</b><span>packet pages searched</span></div><div><b>11</b><span>county notices compared</span></div><div><b>15+</b><span>searches run</span></div></div>
+<p class="small" style="text-align:center">Behind this piece — counts are an estimate.</p>
+
+<div class="key"><b>The short version.</b> Two rezones on the Weber County Planning Commission's <b>Thursday, Dec. 10, 2026</b> agenda would add about <b>417 acres</b> in West Weber to the Westbridge Meadows development area: <b>287.05 acres</b> (McFarland, ZMA2026-08) and <b>129.58 acres</b> (Price, ZMA2026-12). Staff recommends approval of McFarland and takes no position on Price. The hearing was first noticed for Nov. 17; that meeting was cancelled, and the county's notices do not give a reason. The meeting starts at 5 PM at the Weber Center, 2380 Washington Blvd., Ogden.</div>
+
+<h2 id="s1">The basics</h2>
+<div class="tablewrap"><table>
+<tr><th>Item</th><th>McFarland (ZMA2026-08)</th><th>Price (ZMA2026-12)</th></tr>
+<tr><td>Agenda item</td><td>3.4</td><td>3.5</td></tr>
+<tr><td>Acres</td><td>287.05</td><td>129.58 (the Dec. 2 notice says 129.59)</td></tr>
+<tr><td>Owner / applicant</td><td>Nilson Land Holdings (agent Mark Staples). Staff says Nilson acquired Westbridge Meadows LLC.</td><td>Mountain Views Land and Livestock and Moon Properties (agent John Price)</td></tr>
+<tr><td>Homes</td><td>Up to 1,148 homes on this land; the overall Westbridge Meadows ceiling of 13,200 homes stays the same</td><td>Up to 5 homes per acre (R-3A)</td></tr>
+<tr><td>Staff position</td><td>Recommends approval</td><td>Neutral; suggests a 200-foot buffer next to Inland Port land and R1-15 lots within 600 feet of 7500 West</td></tr>
+<tr><td>Who decides</td><td colspan="2">The Planning Commission recommends; the County Commission decides at a later meeting.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>A rezone changes what can be built on land. Here, farmland in West Weber would join the Westbridge Meadows master plan, where the developer has a contract with the county about how many homes, which roads and parks, and who pays for what.</div>
+
+<h2 id="s2">How the dates changed</h2>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>Step</th></tr>
+<tr><td>Sept. 2, 2025</td><td>Weber County adopts Ordinance 2025-23, the Westbridge Meadows rezone and development agreement.</td></tr>
+<tr><td>Aug. 11, 2026</td><td>The agreement area is reduced to 985.24 acres.</td></tr>
+<tr><td>Sept. 15, 2026</td><td>The amended agreement is recorded (Entry 3434094).</td></tr>
+<tr><td>Oct. 6, 2026</td><td>Planning Commission work session: McFarland, about 283 acres, R-3A, "no greater than 6 units to the acre." Price is not on it.</td></tr>
+<tr><td>Nov. 6, 2026</td><td>County notices set hearings for Nov. 17. McFarland is about 285.5 acres, "No new density is being proposed." Price is about 93 acres with three options: R-3A in Westbridge, R1-5 with an agreement, or R1-15 with an agreement.</td></tr>
+<tr><td>Nov. 10, 2026</td><td>Work session: McFarland 283 acres; Price "approximately 103 acres."</td></tr>
+<tr><td>Nov. 16, 2026</td><td>County notice: the Nov. 17 meeting is cancelled, and Dec. 1 is called the final meeting of the year. No reason given.</td></tr>
+<tr><td>Dec. 2, 2026</td><td>Two notices titled "Second Rescheduling" move both rezones to Thursday, Dec. 10. They call the hearing "previously rescheduled"; we did not find that first notice. McFarland is still 285.5 acres. Price is now 129.59 acres, R-3A only. The Planning Commission's regular meetings are Tuesdays.</td></tr>
+<tr><td>Dec. 10 packet</td><td>McFarland is 287.05 acres with a 1,148-home cap; Price is 129.58 acres.</td></tr>
+<tr><td>Dec. 10, 2026</td><td>Public hearing, 5 PM, Weber Center. Powder Mountain's rewritten agreement is on the same agenda.</td></tr>
+</table></div>
+<p class="pending"><b>What changed between notices:</b> Price went from about 93 to 103 to 129.59 acres, and its options narrowed to R-3A only. McFarland went from about 283 to 285.5 to 287.05 acres, and its limit went from "6 units to the acre" to 1,148 homes.</p>
+<p class="pending"><b>Open question:</b> we did not find a notice explaining why the Nov. 17 meeting was cancelled or why Dec. 1 was not used. In November 2025, the county's rescheduling notices did state reasons.</p>
+<pre class="mermaid">
+flowchart TD
+A["Sept. 2, 2025<br>Westbridge Meadows<br>adopted (Ord. 2025-23)"] --> B["Aug.–Sept. 2026<br>area reduced to<br>985.24 acres, recorded"]
+B --> C["Nov. 17 hearing<br>noticed, then<br>meeting cancelled"]
+C --> D["Dec. 10, 5 PM<br>Planning Commission<br>hearing: +417 acres"]
+D --> E["County Commission<br>final decision<br>(date not set)"]
+</pre>
+
+<h2 id="s3">McFarland: what the staff report says</h2>
+<ul>
+<li>Staff estimates about 9,500 homes could be built in the area under current zoning; the agreement keeps the ceiling at 13,200.</li>
+<li>2200 South gets road improvements. Staff notes concerns about stormwater swales.</li>
+<li>No new traffic study was submitted for this addition.</li>
+<li>Parks: the agreement sets 1 acre of park per 34 lots and includes an option for a park of up to 190 acres.</li>
+<li>The staff report says it was prepared with AI assistance.</li>
+</ul>
+
+<h2 id="s4">Price: what the staff report says</h2>
+<ul>
+<li>Up to 5 homes per acre on 129.58 acres.</li>
+<li>Staff takes no position, and suggests a 200-foot buffer next to Inland Port land and larger R1-15 lots within 600 feet of 7500 West.</li>
+<li>The November notice described 93 acres with three zoning options; the December notice lists 129.59 acres with R-3A only.</li>
+</ul>
+
+<h2 id="s5">The money: who pays for what</h2>
+<p>The agreement does not give a total cost to the developer or the public. These are the money terms it contains.</p>
+<div class="tablewrap"><table>
+<tr><th>Term</th><th>What it says</th></tr>
+<tr><td>Impact-fee credits</td><td>The developer gets impact-fee credits for building the 7500 West pathway and the pedestrian bridges.</td></tr>
+<tr><td>Stormwater</td><td>The county pays the extra cost when stormwater pipes are made bigger than the development needs.</td></tr>
+<tr><td>Service districts (10.6.1)</td><td>Owners must annex into service districts.</td></tr>
+<tr><td>Municipal services tax (10.6.2)</td><td>The county may add a municipal services tax.</td></tr>
+<tr><td>Protest waiver (10.6.3)</td><td>Owners waive protests of future taxes and taxing entities, for all future owners.</td></tr>
+<tr><td>Fire station land</td><td>Land for a fire station must be provided before the 500th certificate of occupancy.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Whoever buys a home there agrees ahead of time not to protest new service taxes or new taxing districts. That promise carries to every later owner. Compare the county's $7,500-per-home park donation in nearby West Weber rezones: <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">West Weber's $7,500 per home</a>.</div>
+
+<h2 id="where">Map</h2>
+<div id="map"></div>
+<p class="small">Markers are approximate and placed for reference only.</p>
+
+<h2 id="s6">Auditor's check: transparency, money, environment</h2>
+<div class="tablewrap"><table>
+<tr><th>Test</th><th>Finding</th></tr>
+<tr><td>Transparency</td><td><span class="tag open">Needs a further look</span> Hearings noticed and packet posted; the Nov. 17 cancellation has no stated reason; the Price application changed size and zoning between notices.</td></tr>
+<tr><td>Financial accountability</td><td><span class="tag open">Needs a further look</span> Credits, stormwater cost sharing and future taxes are in writing, but no dollar totals.</td></tr>
+<tr><td>Environmental impact</td><td><span class="tag open">Needs a further look</span> Stormwater swale concerns noted by staff; no new traffic study; Inland Port buffer suggested for Price.</td></tr>
+<tr><td>Public process</td><td><span class="tag doc">Documented</span> Public hearing at the Planning Commission; final decision by the County Commission.</td></tr>
+</table></div>
+
+<h2 id="s7">Questions to ask, and who to ask</h2>
+<ul>
+<li><b>Weber County Planning Division</b> (801-399-8794): Why was the Nov. 17 meeting cancelled, and why wasn't Dec. 1 used? Where is the first rescheduling notice?</li>
+<li><b>Planning Division:</b> Which parcels explain the Price land growing from 93 to 129.59 acres?</li>
+<li><b>Planning Commission:</b> Why no new traffic study for 287 more acres? How will 2200 South handle the added homes?</li>
+<li><b>County Commission</b> (801-399-8406): How much will the stormwater upsizing cost the county? What would a municipal services tax cost a homeowner?</li>
+<li><b>Weber Fire District:</b> When will the fire station land be used, and who pays to build the station?</li>
+</ul>
+
+<h2 id="s8">People and groups in the record</h2>
+<ul>
+<li><b>Nilson Land Holdings</b>: applicant for McFarland; staff says it acquired Westbridge Meadows LLC.</li>
+<li><b>Mark Staples</b>: agent for Nilson Land Holdings.</li>
+<li><b>Mountain Views Land and Livestock, Moon Properties</b>: owners named on the Price application; <b>John Price</b>, agent.</li>
+</ul>
+
+<h2 id="s9">Words on this page</h2>
+<ul>
+<li><b>Impact fee credit:</b> a developer builds something the public would otherwise pay for with impact fees, and pays less in fees in return.</li>
+<li><b>Certificate of occupancy:</b> the permit that says a new home is ready to live in.</li>
+<li><b>Municipal services tax:</b> a county tax on unincorporated areas for services cities usually provide.</li>
+</ul>
+
+<p>Related Hive case files: <a href="powder-mountain-rewritten-agreement.html">Powder Mountain's rewritten agreement (same Dec. 10 meeting)</a> · <a href="https://weber-county-hive.github.io/PIDS-Utah/west-weber-7500-black-pine.html">West Weber's $7,500 per home</a> · <a href="weber-fire-district-annexation.html">Weber Fire District annexation</a> · <a href="weber-fire-district-growth.html">Weber Fire District growth</a> · <a href="https://webercountyhive.substack.com/">Read the Hive on Substack</a></p>
+
+<details id="sources"><summary><b>Sources and how each was read</b></summary>
+<ul>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Agenda.pdf">Weber County Planning Commission agenda, Dec. 10, 2026</a> — text extraction</li>
+<li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Packet_Scanned.pdf">Dec. 10 packet (scanned)</a>: McFarland staff report and agreement pp. 233–241; Price staff report pp. 405–411 — read by text recognition of the scanned pages</li>
+<li>County notices Nov. 6 (#325, #326), Nov. 16 (#327) and Dec. 2 (#337, #338), webercountyutah.gov/news — page text</li>
+<li>Planning Commission agendas, Oct. 6 work session (utah.gov/pmn 1496281), Nov. 10 (amended) and Nov. 17 (rescheduled) — text extraction</li>
+<li>Weber County Ordinance 2025-23 and recorded amendment, Entry 3434094, as cited in the staff report</li>
+</ul>
+</details>
+
+</main>
+
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=4"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});
+var map=L.map('map',{scrollWheelZoom:false}).setView([41.20,-112.05],12);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+[[41.2150,-112.0850,'McFarland rezone, 287.05 acres, near 2200 South (approximate)'],
+ [41.2300,-112.1300,'Price rezone, 129.58 acres, west of 7500 West (approximate)'],
+ [41.2216,-111.9706,'Weber Center, 2380 Washington Blvd.: hearing Dec. 10, 5 PM']
+].forEach(function(m){L.marker([m[0],m[1]]).addTo(map).bindPopup(m[2]);});
+</script>
+</body>
+</html>
