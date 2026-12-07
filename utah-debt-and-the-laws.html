@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Approves Utah's Debt? The Growth, the Laws and the Votes | The Weber County Hive</title>
+<meta name="description" content="How public borrowing has grown in Utah: public infrastructure districts, MIDA, the Inland Port and four counties, with the state laws that allow it, who sponsored them and how they voted.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#FFFFFF;
+    --gold:#1D4ED8;
+    --warm-gold:#1D4ED8;
+    --cream:#14213D;
+    --gray:#3E4C66;
+    --line:#D5DCE8;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--black);
+    color:var(--cream);
+    font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+    line-height:1.7;
+    font-size:19px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--warm-gold);}
+  a:hover{color:var(--gold);}
+
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+
+  /* Masthead */
+  .masthead{padding:56px 24px 40px;text-align:center;}
+  .hexagon{
+    width:44px;height:44px;margin:0 auto 14px;
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+  }
+  .hexagon svg{width:100%;height:100%;}
+  .lockup{font-family:'Playfair Display', serif;}
+  .lockup .hive{
+    color:var(--gold);
+    font-size:22px;letter-spacing:0.18em;
+    font-weight:700;text-transform:uppercase;
+  }
+  .lockup .county{
+    display:block;
+    color:var(--gray);
+    font-size:13px;letter-spacing:0.32em;
+    text-transform:uppercase;
+    margin-top:4px;
+  }
+  .eyebrow-link{
+    display:inline-block;margin-top:22px;
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;font-size:16px;color:var(--warm-gold);
+    text-decoration:none;border-bottom:1px solid var(--line);
+    padding-bottom:2px;
+  }
+  .eyebrow-link:hover{color:var(--gold);border-color:var(--gold);}
+
+  /* Article header */
+  .article-header{padding:8px 24px 44px;text-align:center;border-bottom:1px solid var(--line);}
+  .kicker{
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;color:var(--warm-gold);
+    font-size:16px;letter-spacing:0.02em;margin-bottom:18px;
+  }
+  h1{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:clamp(30px, 4.4vw, 46px);
+    line-height:1.18;
+    color:var(--cream);
+    margin:0 0 20px;
+  }
+  .dek{
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;color:var(--warm-gold);
+    font-size:19px;line-height:1.55;
+    max-width:600px;margin:0 auto;
+  }
+  .byline{
+    margin-top:26px;color:var(--gray);
+    font-size:15px;letter-spacing:0.06em;text-transform:uppercase;
+  }
+  .byline span{color:var(--warm-gold);}
+
+  .hero-svg{
+    margin:36px auto 0;max-width:700px;
+    border:1px solid var(--line);
+    background:rgba(29,78,216,0.04);
+    padding:20px 10px;
+  }
+  .hero-svg svg{width:100%;height:auto;display:block;}
+
+  /* Body */
+  article{padding:52px 24px 20px;}
+  article p{
+    font-size:19px;color:#14213D;margin:0 0 24px;
+  }
+  article h2{
+    font-family:'Playfair Display', serif;
+    font-weight:600;font-style:italic;
+    color:var(--gold);
+    font-size:26px;
+    margin:52px 0 22px;
+    padding-bottom:14px;
+    border-bottom:1px solid var(--line);
+  }
+  article h2:first-of-type{margin-top:8px;}
+  .lede{font-size:20px;color:var(--cream);}
+  .figure-line{
+    margin:32px 0;padding:22px 26px;
+    border-left:2px solid var(--gold);
+    background:rgba(29,78,216,0.05);
+  }
+  .figure-line p{margin:0;font-size:18px;color:var(--cream);}
+  .figure-line p + p{margin-top:12px;}
+  .callout{
+    margin:36px 0;padding:24px 28px;
+    border:1px solid var(--line);
+    background:rgba(29,78,216,0.03);
+  }
+  .callout .label{
+    display:block;color:var(--warm-gold);
+    font-size:13px;letter-spacing:0.18em;text-transform:uppercase;
+    margin-bottom:12px;
+  }
+  .callout p{margin:0;font-size:17px;color:#14213D;}
+  .callout p + p{margin-top:14px;}
+  .callout ul{margin:14px 0;padding-left:20px;font-size:17px;color:#14213D;}
+  .callout li + li{margin-top:6px;}
+  h3.sub{font-family:'Playfair Display', serif;font-size:20px;color:#14213D;margin:36px 0 12px;}
+  .divider{
+    width:56px;height:1px;background:var(--gold);
+    margin:56px auto;
+  }
+  .closing p{font-size:19px;}
+  .closing p:last-of-type{
+    font-style:italic;color:var(--cream);
+  }
+
+  /* Sources */
+  .sources{
+    padding:20px 24px 8px;
+    border-top:1px solid var(--line);
+    margin-top:20px;
+  }
+  .sources h3{
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;font-weight:400;
+    color:var(--warm-gold);
+    font-size:16px;letter-spacing:0.12em;text-transform:uppercase;
+    margin:0 0 18px;
+  }
+  .sources summary{
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;font-weight:400;cursor:pointer;
+    color:var(--warm-gold);
+    font-size:16px;letter-spacing:0.12em;text-transform:uppercase;
+    margin:0 0 4px;list-style:none;
+    padding:6px 0;
+    display:flex;align-items:center;gap:10px;
+  }
+  .sources summary::-webkit-details-marker{display:none;}
+  .sources summary::before{
+    content:"›";
+    display:inline-block;
+    font-size:19px;color:var(--gold);
+    transform:rotate(0deg);
+    transition:transform 0.18s ease;
+  }
+  .sources[open] summary::before{transform:rotate(90deg);}
+  .sources[open] summary{margin-bottom:18px;}
+  .sources ul{margin-top:18px;}
+  .sources ul{margin:0;padding:0;list-style:none;}
+  .sources li{
+    font-size:16px;color:var(--gray);
+    padding:9px 0;border-bottom:1px solid rgba(0,0,0,0.08);
+  }
+  .sources li:last-child{border-bottom:none;}
+  .method-note{
+    margin-top:20px;font-size:15px;font-style:italic;
+    color:var(--gray);
+  }
+
+  /* Footer */
+  footer{
+    text-align:center;padding:56px 24px 64px;
+  }
+  .footer-line{
+    color:var(--gold);
+    font-size:13px;letter-spacing:0.28em;text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .footer-url{
+    color:var(--gray);font-size:15px;
+  }
+
+  @media (max-width:520px){
+    article p, .lede{font-size:19px;}
+    .wrap{padding-left:16px;padding-right:16px;}
+    .figure-line{padding:18px 18px;}
+    .callout{padding:20px 18px;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+  }
+
+  /* Diagrams & charts */
+  .viz-block{
+    margin:44px 0;padding:30px 26px;
+    border:1px solid var(--line);
+    background:rgba(29,78,216,0.04);
+  }
+  .viz-title{
+    font-family:'Source Serif 4', Georgia, serif;
+    font-style:italic;color:var(--warm-gold);
+    font-size:15px;letter-spacing:0.14em;text-transform:uppercase;
+    margin:0 0 20px;
+  }
+  .viz-caption{
+    font-size:16px;color:var(--gray);font-style:italic;
+    margin:16px 0 0;
+  }
+  .mermaid{
+    background:transparent;
+    display:flex;justify-content:center;
+    overflow-x:auto;
+  }
+
+  /* Horizontal bar chart */
+  .bar-chart{margin:0;}
+  .bar-row{margin:0 0 18px;}
+  .bar-row:last-child{margin-bottom:0;}
+  .bar-row .bar-meta{
+    display:flex;justify-content:space-between;align-items:baseline;
+    font-size:16px;color:var(--cream);margin-bottom:6px;
+  }
+  .bar-row .bar-meta .amt{
+    font-family:'Playfair Display', serif;font-weight:700;
+    color:var(--cream);font-size:16px;
+  }
+  .bar-track{
+    width:100%;height:14px;background:rgba(0,0,0,0.06);
+    position:relative;
+  }
+  .bar-fill{height:100%;}
+  .bar-fill.cat-differential{background:#1D4ED8;}
+  .bar-fill.cat-bond{background:#0F1F3D;}
+  .bar-fill.cat-infra{background:#93C5FD;}
+
+  .legend{
+    display:flex;flex-wrap:wrap;gap:18px;
+    margin-top:24px;padding-top:18px;
+    border-top:1px solid var(--line);
+  }
+  .legend-item{
+    display:flex;align-items:center;gap:8px;
+    font-size:15px;color:var(--gray);
+  }
+  .legend-swatch{width:12px;height:12px;flex-shrink:0;}
+  .legend-swatch.cat-differential{background:#1D4ED8;}
+  .legend-swatch.cat-bond{background:#0F1F3D;}
+  .legend-swatch.cat-infra{background:#93C5FD;}
+
+  /* Stacked split bar */
+  .split-bar{
+    display:flex;width:100%;height:38px;
+    border:1px solid var(--line);
+  }
+  .split-seg{
+    display:flex;align-items:center;justify-content:center;
+    font-size:15px;font-weight:600;letter-spacing:0.02em;
+  }
+  .split-seg.project-area{
+    width:75%;background:#1D4ED8;color:#FFFFFF;
+  }
+  .split-seg.pass-through{
+    width:25%;background:#E6ECF7;color:#14213D;
+  }
+  .split-labels{
+    display:flex;justify-content:space-between;
+    font-size:15px;color:var(--gray);margin-top:10px;
+  }
+
+  .outlier-badge{
+    margin:0 0 26px;padding:18px 22px;
+    border:1px dashed var(--gold);
+    background:rgba(29,78,216,0.06);
+    display:flex;justify-content:space-between;align-items:baseline;
+    flex-wrap:wrap;gap:10px;
+  }
+  .outlier-badge .oname{font-size:16px;color:var(--cream);}
+  .outlier-badge .oamt{
+    font-family:'Playfair Display', serif;font-weight:700;
+    font-size:22px;color:var(--gold);
+  }
+  .status-tag{
+    font-size:13px;letter-spacing:0.08em;text-transform:uppercase;
+    color:var(--gray);font-style:italic;
+  }
+  .panel-label{
+    font-size:15px;color:var(--warm-gold);
+    letter-spacing:0.1em;text-transform:uppercase;
+    margin:36px 0 18px;
+  }
+  .panel-label:first-child{margin-top:0;}
+
+  /* Glossary chips */
+  .glossary{
+    display:flex;flex-wrap:wrap;gap:10px;
+    margin:24px 0 8px;
+  }
+  .glossary details{
+    border:1px solid var(--line);
+    background:rgba(29,78,216,0.04);
+  }
+  .glossary summary{
+    cursor:pointer;list-style:none;
+    padding:9px 16px;
+    font-size:15px;letter-spacing:0.03em;
+    color:var(--warm-gold);
+    font-family:'Source Serif 4', Georgia, serif;
+    display:flex;align-items:center;gap:6px;
+  }
+  .glossary summary::-webkit-details-marker{display:none;}
+  .glossary summary::before{content:"+";color:var(--gold);font-weight:700;}
+  .glossary details[open] summary::before{content:"−";}
+  .glossary details[open] summary{border-bottom:1px solid var(--line);}
+  .glossary p{
+    margin:0;padding:12px 16px 14px;
+    font-size:16px;color:#14213D;line-height:1.6;
+  }
+
+  /* Quick nav */
+  .quicknav{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:20px 0 0;padding:18px 0 0;
+    border-top:1px solid var(--line);
+  }
+  .quicknav a{
+    font-size:13px;letter-spacing:0.04em;
+    color:var(--warm-gold);text-decoration:none;
+    border:1px solid var(--line);
+    padding:6px 12px;
+    white-space:nowrap;
+  }
+  .quicknav a:hover{color:var(--gold);border-color:var(--gold);}
+
+  /* Data table */
+  .data-table{width:100%;border-collapse:collapse;margin:0;}
+  .data-table th{
+    text-align:left;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;
+    color:var(--warm-gold);font-weight:400;
+    padding:0 12px 10px 0;border-bottom:1px solid var(--gold);
+  }
+  .data-table td{
+    font-size:16px;color:#14213D;
+    padding:12px 12px 12px 0;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+    vertical-align:top;
+  }
+  .data-table td.num{
+    font-family:'Playfair Display', serif;font-weight:700;
+    color:var(--warm-gold);white-space:nowrap;
+  }
+  .data-table tr:last-child td{border-bottom:none;}
+
+  /* For/Against grid */
+  .split-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+    margin:36px 0;
+  }
+  .split-col{background:var(--black);padding:24px 22px;}
+  .split-col h4{
+    font-family:'Playfair Display', serif;font-style:italic;font-weight:600;
+    color:var(--gold);font-size:17px;margin:0 0 14px;
+  }
+  .split-col ul{margin:0;padding:0;list-style:none;}
+  .split-col li{
+    font-size:16px;color:#14213D;line-height:1.6;
+    padding:0 0 14px 18px;position:relative;
+  }
+  .split-col li:last-child{padding-bottom:0;}
+  .split-col li::before{
+    content:"—";position:absolute;left:0;color:var(--warm-gold);
+  }
+  @media (max-width:560px){
+    .split-grid{grid-template-columns:1fr;}
+  }
+
+  /* Register calculator */
+  .calc-box{
+    display:flex;flex-wrap:wrap;gap:14px;
+    margin:24px 0;
+  }
+  .calc-item{
+    flex:1 1 140px;
+    border:1px solid var(--line);
+    background:rgba(29,78,216,0.04);
+    padding:18px 16px;text-align:center;
+  }
+  .calc-item .spend{font-size:15px;color:var(--gray);margin-bottom:8px;}
+  .calc-item .tax{
+    font-family:'Playfair Display', serif;font-weight:700;
+    font-size:24px;color:var(--gold);
+  }
+
+  @media (max-width:520px){
+    .viz-block{padding:22px 16px;}
+    .bar-row .bar-meta{font-size:15px;}
+  }
+
+  /* ===== Readable-at-any-width components (added Sept. 24, 2026) ===== */
+  .hero-duo{
+    margin:36px auto 0;max-width:700px;
+    display:grid;grid-template-columns:1fr 1fr;gap:1px;
+    background:var(--line);border:1px solid var(--line);
+  }
+  .hero-panel{background:#F2F5FA;padding:24px 22px;text-align:center;}
+  .hero-panel h3{
+    font-family:'Playfair Display', serif;font-weight:700;letter-spacing:0.06em;
+    font-size:19px;color:var(--warm-gold);margin:0 0 14px;
+  }
+  .hero-panel .icon{display:block;margin:0 auto 16px;width:110px;height:64px;}
+  .hero-panel .box{border:1px solid var(--warm-gold);padding:12px 16px;text-align:left;}
+  .hero-panel .box-title{
+    font-style:italic;font-size:15px;letter-spacing:0.1em;text-transform:uppercase;
+    color:var(--warm-gold);text-align:center;border-bottom:1px solid var(--gold);
+    padding-bottom:8px;margin-bottom:8px;
+  }
+  .hero-panel .row{display:flex;justify-content:space-between;font-size:17px;color:#14213D;padding:3px 0;}
+  .hero-panel .row b{color:var(--warm-gold);}
+  .hero-panel .line{font-size:17px;color:#14213D;text-align:center;padding:3px 0;}
+  .hero-panel .foot{font-size:16px;color:var(--gray);margin:14px 0 0;}
+
+  .flow{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+  .flow-node{
+    border:1px solid var(--gold);background:#F2F5FA;
+    padding:14px 16px;font-size:17px;color:#14213D;text-align:center;line-height:1.5;
+  }
+  .flow-node.q{background:#FFF;border-style:dashed;font-weight:600;}
+  .flow-node.end{background:rgba(180,35,24,0.08);border-color:#B42318;font-weight:600;}
+  .flow-arrow{text-align:center;color:var(--warm-gold);font-size:22px;line-height:1;padding:6px 0;}
+  .flow-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .flow-col{display:flex;flex-direction:column;}
+  .flow-tag{
+    align-self:center;font-size:15px;letter-spacing:0.1em;text-transform:uppercase;
+    color:#FFF;background:var(--warm-gold);padding:3px 12px;margin-bottom:6px;
+  }
+  .flow-tag.yes{background:#B42318;}
+
+  .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .tool-card{border:1px solid var(--line);background:#FFF;padding:18px 16px;display:flex;flex-direction:column;}
+  .tool-num{
+    width:34px;height:34px;border-radius:50%;color:#FFFFFF;
+    font-family:'Playfair Display', serif;font-weight:700;font-size:19px;
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px;
+  }
+  .tool-card h4{font-family:'Playfair Display', serif;font-size:19px;margin:0 0 10px;color:#14213D;line-height:1.3;}
+  .tool-card svg{width:100%;max-width:150px;height:70px;margin:4px 0 12px;}
+  .tool-card p{font-size:17px;margin:0;color:#14213D;line-height:1.55;}
+  .shared-q{
+    margin-top:14px;padding:12px 16px;border:1px solid var(--gold);background:rgba(29,78,216,0.12);
+    font-family:'Playfair Display', serif;font-style:italic;font-weight:700;font-size:18px;text-align:center;color:#14213D;
+  }
+
+  .big-split{display:flex;width:100%;min-height:64px;border:1px solid var(--line);}
+  .big-split > div{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:8px 6px;text-align:center;
+  }
+  .big-split .pct{font-family:'Playfair Display', serif;font-weight:700;font-size:24px;line-height:1.1;}
+  .big-split .lbl{font-size:15px;letter-spacing:0.06em;text-transform:uppercase;}
+  .split-figs{display:grid;gap:12px;margin-top:14px;}
+  .split-figs .fig{border-left:4px solid var(--gold);padding:6px 12px;}
+  .split-figs .fig b{font-family:'Playfair Display', serif;font-size:22px;color:#14213D;display:block;}
+  .split-figs .fig span{font-size:16px;color:#14213D;}
+
+  .dmap-source{
+    border:2px solid var(--warm-gold);background:#F2F5FA;padding:16px;text-align:center;
+    font-size:18px;color:#14213D;font-weight:600;
+  }
+  .dmap-source small{display:block;font-weight:400;font-size:16px;color:var(--gray);margin-top:4px;}
+  .dmap-arrow{text-align:center;font-size:16px;color:var(--warm-gold);font-style:italic;padding:10px 0;}
+  .dmap-arrow::after{content:"\2193";display:block;font-size:24px;font-style:normal;line-height:1.1;}
+  .dmap-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .dmap-group{border:1px dashed var(--gold);padding:12px;background:#FFF;}
+  .dmap-group .gname{font-size:15px;letter-spacing:0.1em;text-transform:uppercase;color:var(--warm-gold);margin-bottom:8px;}
+  .dmap-item{border:1px solid var(--line);background:#FFFFFF;padding:10px 12px;font-size:17px;color:#14213D;line-height:1.45;}
+  .dmap-item + .dmap-item{margin-top:8px;}
+  .dmap-item .amt{display:block;font-family:'Playfair Display', serif;font-weight:700;font-size:19px;color:var(--warm-gold);}
+  .dmap-item.child{margin-left:14px;border-left:3px solid var(--gold);}
+
+  .window{display:flex;width:100%;border:1px solid var(--line);margin-top:6px;}
+  .window > div{padding:12px;font-size:16px;color:#14213D;line-height:1.45;}
+  .window .w1{flex:3;background:#1D4ED8;}
+  .window .w2{flex:2;background:#E6ECF7;}
+  .window b{display:block;font-size:15px;letter-spacing:0.08em;text-transform:uppercase;}
+
+  .ctl-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;}
+  .seg-btn{
+    font-family:inherit;font-size:16px;padding:8px 14px;cursor:pointer;
+    border:1px solid var(--warm-gold);background:#FFF;color:var(--warm-gold);
+  }
+  .seg-btn[aria-pressed="true"]{background:var(--warm-gold);color:#FFF;}
+  .seg-btn:focus-visible,.hive-input:focus-visible{outline:3px solid #B42318;outline-offset:2px;}
+
+  .hbar{display:grid;grid-template-columns:minmax(118px,34%) 1fr;gap:4px 12px;align-items:center;}
+  .hbar .n{font-size:16px;color:#14213D;line-height:1.3;}
+  .hbar .t{position:relative;height:28px;background:rgba(0,0,0,0.05);}
+  .hbar .f{height:100%;background:#1D4ED8;transition:width .35s ease;}
+  .hbar .f.hl{background:#B42318;}
+  .hbar .v{
+    position:absolute;top:50%;transform:translateY(-50%);
+    font-family:'Playfair Display', serif;font-weight:700;font-size:16px;color:#14213D;white-space:nowrap;
+  }
+  .hbar .na{font-size:16px;color:var(--gray);font-style:italic;}
+
+  .city-tool label{display:block;font-size:16px;color:var(--gray);margin:0 0 6px;}
+  .hive-input{
+    font-family:inherit;font-size:18px;padding:10px 12px;width:100%;
+    border:1px solid var(--warm-gold);background:#FFF;color:#14213D;
+  }
+  .city-tool .inputs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px;}
+  .result-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+  .result{border:1px solid var(--line);background:#FFF;padding:14px;}
+  .result .k{font-size:16px;color:var(--gray);line-height:1.35;}
+  .result .val{font-family:'Playfair Display', serif;font-weight:700;font-size:26px;color:var(--warm-gold);line-height:1.2;margin-top:4px;}
+  .result .sub{font-size:16px;color:#14213D;margin-top:2px;}
+
+  .rate-table td,.rate-table th{font-size:17px;}
+
+  .tl-years{display:flex;gap:4px;align-items:flex-end;margin:0 0 20px;overflow-x:auto;padding-bottom:4px;}
+  .tl-years .yr{flex:1 1 0;min-width:0;text-align:center;}
+  .tl-years .dots{display:flex;flex-direction:column-reverse;align-items:center;gap:3px;min-height:20px;}
+  .tl-years .dot{width:13px;height:13px;border-radius:50%;}
+  .tl-years .lab{font-size:15px;color:var(--gray);margin-top:6px;}
+  .cat-dev{background:#1D4ED8;}
+  .cat-tax{background:#B42318;}
+  .cat-vote{background:#0F1F3D;}
+  .tl{position:relative;margin:0;padding:0 0 0 22px;list-style:none;border-left:2px solid var(--line);}
+  .tl li{position:relative;padding:0 0 18px 8px;}
+  .tl li::before{
+    content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;
+    background:var(--c,#1D4ED8);border:2px solid #FFFFFF;
+  }
+  .tl .d{font-size:16px;font-weight:600;color:var(--warm-gold);letter-spacing:0.04em;}
+  .tl .tag{
+    display:inline-block;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;
+    color:#FFF;padding:1px 8px;margin-left:6px;vertical-align:1px;
+  }
+  .tl .txt{font-size:17px;color:#14213D;line-height:1.5;margin-top:2px;}
+  .tl li[hidden]{display:none;}
+  .legend-item .legend-swatch{border-radius:50%;}
+
+  .crt .inputs{display:grid;gap:16px;margin-bottom:20px;}
+  .crt input[type=range]{width:100%;accent-color:#1D4ED8;height:28px;}
+  .crt .rv{font-family:'Playfair Display', serif;font-weight:700;color:var(--warm-gold);}
+  .stack-row{margin-bottom:14px;}
+  .stack-row .sl{font-size:16px;color:#14213D;margin-bottom:6px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+  .stack{display:flex;height:34px;background:rgba(0,0,0,0.05);}
+  .stack > span{height:100%;transition:width .3s ease;}
+  .s-exist{background:#1D4ED8;}
+  .s-new{background:#1D4ED8;}
+  .s-div{background:repeating-linear-gradient(45deg,#B42318 0 6px,#E06B5F 6px 12px);}
+
+  .fire-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0;}
+  .fire-card{border:1px solid var(--line);background:#FFF;padding:16px;}
+  .fire-card .k{font-size:16px;color:var(--gray);line-height:1.35;}
+  .fire-card .val{font-family:'Playfair Display', serif;font-weight:700;font-size:28px;color:var(--warm-gold);margin:6px 0 2px;}
+  .fire-card .sub{font-size:16px;color:#14213D;line-height:1.4;}
+  .fire-card.warn{border-color:#B42318;}
+  .fire-card.warn .val{color:#B42318;}
+
+  @media (max-width:640px){
+    .hero-duo{grid-template-columns:1fr;}
+    .tools-grid{grid-template-columns:1fr;}
+    .dmap-grid{grid-template-columns:1fr;}
+    .flow-cols{grid-template-columns:1fr;gap:18px;}
+    .city-tool .inputs{grid-template-columns:1fr;}
+    .fire-cards{grid-template-columns:1fr;}
+    .hbar{grid-template-columns:minmax(104px,38%) 1fr;}
+    .big-split .pct{font-size:20px;}
+    .big-split .lbl{font-size:13px;}
+  }
+  /* minimum label size for readability */
+  .data-table th{font-size:15px;}
+  .status-tag{font-size:15px !important;}
+  .tl .tag{font-size:15px;}
+  .big-split .lbl{font-size:15px;}
+  @media (max-width:640px){ .big-split .lbl{font-size:13px;letter-spacing:0.02em;} }
+  blockquote{margin:28px 0;padding:20px 24px;border-left:3px solid var(--warm-gold);background:rgba(29,78,216,0.06);font-style:italic;font-size:18px;color:#14213D;line-height:1.7;}
+  .bill{border:1px solid #D5DCE8;background:#FFF;padding:16px 16px 12px;}
+  .bill .bl > span:last-child{text-align:right;white-space:nowrap;font-weight:700;}
+  .bill small{display:block;font-size:16px;line-height:1.4;}
+  .bill h4{font-family:'Source Serif 4',Georgia,serif;font-size:16px;letter-spacing:0.1em;text-transform:uppercase;color:var(--warm-gold);margin:0 0 10px;text-align:center;}
+  .bill .bl{display:flex;justify-content:space-between;gap:10px;font-size:16px;color:#14213D;padding:7px 0;border-bottom:1px dashed #D5DCE8;}
+  .bill .bl:last-child{border-bottom:none;}
+  .bill .bl.new{background:rgba(180,35,24,0.07);font-weight:700;}
+  .bill .bl.cut{background:rgba(15,31,61,0.08);}
+  .bill .muted{color:var(--gray);}
+  .bills{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .seats{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px;}
+  .seat{flex:1 1 140px;border:1px solid var(--line);background:#FFF;padding:10px 12px;font-size:16px;color:#14213D;}
+  .seat b{display:block;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--warm-gold);font-weight:400;}
+  .seat.q{border:2px dashed #B42318;background:rgba(180,35,24,0.05);}
+  .qa details{border:1px solid var(--line);background:#FFF;margin:0 0 10px;}
+  .qa summary{cursor:pointer;padding:14px 16px;font-size:18px;font-weight:600;color:#14213D;list-style:none;}
+  .qa summary::-webkit-details-marker{display:none;}
+  .qa summary::before{content:"+ ";color:var(--warm-gold);}
+  .qa details[open] summary::before{content:"\2212\00a0";}
+  .qa .ans{padding:0 16px 14px;font-size:17px;color:#14213D;line-height:1.6;}
+  .qa .ask{margin-top:10px;padding:10px 12px;border-left:3px solid #0F1F3D;background:rgba(15,31,61,0.07);font-size:16px;}
+  .qa .ask b{color:#0F1F3D;}
+  @media (max-width:640px){ .bills{grid-template-columns:1fr;} }
+  .data-table td{overflow-wrap:anywhere;}
+  .gcard{border:1px solid var(--line);background:#FFF;padding:16px;margin:0 0 16px;}
+  .gcard h4{font-family:'Playfair Display',serif;font-size:19px;margin:0 0 10px;color:#14213D;}
+  .grow{display:grid;grid-template-columns:150px 64px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px dashed #D5DCE8;}
+  .grow .c{font-size:15px;letter-spacing:0.08em;text-transform:uppercase;color:var(--warm-gold);padding-top:4px;}
+  .grow .g{font-family:'Playfair Display',serif;font-weight:700;font-size:28px;line-height:1;color:#14213D;text-align:center;}
+  .grow .g.na{font-size:15px;font-family:inherit;font-weight:400;color:var(--gray);padding-top:6px;}
+  .grow .w{font-size:16px;color:#14213D;line-height:1.55;}
+  @media (max-width:640px){ .grow{grid-template-columns:1fr 56px;} .grow .w{grid-column:1 / -1;} }
+  /* ===== Growth case file additions ===== */
+  .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;}
+  .tabs button{font-family:inherit;font-size:16px;padding:8px 14px;border:1px solid var(--line);background:transparent;color:#14213D;cursor:pointer;}
+  .tabs button[aria-selected="true"]{background:#1D4ED8;color:#FFFFFF;border-color:#1D4ED8;font-weight:600;}
+  .tabpanel[hidden]{display:none;}
+  .tabpanel h4{font-family:'Playfair Display', serif;font-size:20px;margin:0 0 6px;color:var(--cream);}
+  .tabpanel .big{font-family:'Playfair Display', serif;font-weight:700;font-size:34px;color:var(--warm-gold);line-height:1.1;margin:6px 0 4px;}
+  .tabpanel .meta{font-size:16px;color:var(--gray);margin:0 0 12px;}
+  .tabpanel p{font-size:17px;color:#14213D;margin:0 0 12px;}
+  .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:16px;margin:10px 0 0;}
+  .kv dt{color:var(--gray);}
+  .kv dd{margin:0;color:#14213D;font-weight:600;}
+  .said{border:1px solid var(--line);margin:0 0 10px;background:#FFFFFF;}
+  .said summary{cursor:pointer;padding:14px 16px;font-size:17px;list-style:none;display:flex;gap:12px;align-items:flex-start;}
+  .said summary::-webkit-details-marker{display:none;}
+  .said summary .who{flex:0 0 auto;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--warm-gold);border:1px solid var(--line);padding:2px 6px;margin-top:3px;}
+  .said summary .q{font-style:italic;color:#14213D;}
+  .said .rec{padding:0 16px 16px 16px;font-size:16px;color:#14213D;border-top:1px dashed var(--line);}
+  .said .rec b.v{display:inline-block;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;padding:2px 7px;margin:12px 0 6px;color:#fff;}
+  .v.ok{background:#1E7B3C;} .v.part{background:#1D4ED8;} .v.gap{background:#B42318;}
+  .seg-bar{display:flex;width:100%;height:40px;border:1px solid var(--line);margin:8px 0 6px;}
+  .seg-bar div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;overflow:hidden;white-space:nowrap;transition:width .4s;}
+  .ent-row{margin:0 0 16px;}
+  .ent-row .top{display:flex;justify-content:space-between;font-size:16px;margin-bottom:4px;gap:10px;}
+  .ent-row .top b{font-family:'Playfair Display', serif;}
+  .ent-row.hl .top span:first-child{font-weight:700;color:#14213D;}
+  .toggle{display:inline-flex;border:1px solid var(--line);margin:0 0 18px;}
+  .toggle button{font-family:inherit;font-size:15px;padding:6px 12px;border:0;background:transparent;cursor:pointer;color:#14213D;}
+  .toggle button[aria-pressed="true"]{background:#1D4ED8;color:#FFFFFF;font-weight:600;}
+  .stations{list-style:none;margin:0;padding:0;}
+  .stations li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.08);font-size:16px;color:#14213D;}
+  .stations li:last-child{border-bottom:none;}
+  .stations li[hidden]{display:none;}
+  .stations .st{font-size:13px;letter-spacing:0.08em;text-transform:uppercase;padding:2px 7px;white-space:nowrap;align-self:flex-start;}
+  .st.now{background:rgba(0,0,0,0.06);color:#3E4C66;}
+  .st.new{background:#1D4ED8;color:#FFFFFF;}
+  .st.dev{background:#1E7B3C;color:#fff;}
+  .st.open{border:1px dashed #B42318;color:#B42318;}
+  .fil{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;}
+  .fil button{font-family:inherit;font-size:15px;padding:5px 10px;border:1px solid var(--line);background:transparent;cursor:pointer;color:#14213D;}
+  .fil button[aria-pressed="true"]{background:#14213D;color:#FFFFFF;}
+  .link-card{display:block;border:1px solid var(--gold);padding:16px 18px;margin:14px 0;text-decoration:none;background:rgba(29,78,216,0.06);}
+  .link-card .lk{font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:var(--warm-gold);}
+  .link-card .lt{display:block;font-family:'Playfair Display', serif;font-size:19px;color:var(--cream);margin-top:4px;}
+  .link-card .ld{display:block;font-size:16px;color:#3E4C66;margin-top:4px;}
+  @media (max-width:640px){
+    table.cardtbl tr:first-child{display:none;}
+    table.cardtbl tr{display:block;padding:12px 0;border-bottom:1px solid var(--line);}
+    table.cardtbl td{display:block;border:none;padding:3px 0;}
+    table.cardtbl td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:var(--warm-gold);}
+  }
+  .house-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media (max-width:640px){.house-grid{grid-template-columns:1fr;}}
+  .house{border:1px solid var(--line);background:#FFFFFF;padding:16px;}
+  .h-name{font-family:'Playfair Display',serif;font-weight:700;font-size:17px;color:#14213D;}
+  .h-bill{font-size:16px;color:var(--gray);margin:2px 0 10px;}
+  .h-bar{display:flex;gap:2px;height:44px;}
+  .h-bar .seg{display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;font-weight:600;border-radius:4px;text-align:center;line-height:1.2;padding:0 4px;}
+  .seg.kept{background:#0F1F3D;} .seg.cra{background:#B42318;}
+  .h-note{font-size:16px;color:#14213D;margin-top:10px;line-height:1.5;}
+  .yr-chart{display:flex;align-items:flex-end;gap:14px;height:260px;border-bottom:1px solid rgba(0,0,0,0.25);}
+  .yr-col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;cursor:pointer;}
+  .yr-col .val{font-size:15px;font-weight:600;color:#14213D;text-align:center;margin-bottom:4px;}
+  .yr-col .stackb{display:flex;flex-direction:column;gap:2px;}
+  .yr-col .stackb div:first-child{border-radius:4px 4px 0 0;}
+  .yr-col:hover .stackb, .yr-col:focus .stackb{outline:2px solid #14213D;outline-offset:2px;}
+  .yr-labels{display:flex;gap:14px;margin-top:6px;}
+  .yr-labels div{flex:1;text-align:center;font-size:13px;color:var(--gray);line-height:1.35;}
+  .yr-tip{margin-top:12px;font-size:16px;color:#14213D;min-height:44px;}
+  .rate-chart{display:flex;align-items:flex-end;gap:10px;height:250px;border-bottom:1px solid rgba(0,0,0,0.25);}
+  .rate-chart .yr-col .val{font-size:13px;}
+  .rate-labels{display:flex;gap:10px;margin-top:6px;}
+  .rate-labels div{flex:1;text-align:center;font-size:13px;color:var(--gray);line-height:1.3;}
+  .split-grid.three{grid-template-columns:1fr 1fr 1fr;}
+  @media (max-width:640px){.split-grid.three{grid-template-columns:1fr;}}
+  .hive-field label{display:block;font-size:16px;color:#14213D;margin-bottom:6px;}
+  input[type=range]{accent-color:#0F1F3D;}
+  .pie-wrap{display:flex;gap:22px;align-items:center;}
+  .pie{flex:0 0 220px;}
+  @media (max-width:640px){.pie-wrap{flex-direction:column;}.pie{flex:none;}}
+  .kid-steps{margin:0;padding-left:20px;font-size:17px;color:#14213D;line-height:1.55;}
+  .kid-steps li{margin-bottom:10px;}
+  .kid-steps .sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:middle;}
+  .shortv{border:2px solid #1D4ED8;background:#F2F5FA;padding:20px 22px;margin:8px 0 26px;}
+  .shortv-h{font-family:'Playfair Display',serif;font-weight:700;font-size:20px;color:#14213D;margin-bottom:10px;}
+  .shortv ol{margin:0;padding-left:22px;font-size:17px;color:#14213D;line-height:1.55;}
+  .shortv li{margin-bottom:8px;}
+  .shortv-f{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:16px;color:#3E4C66;}
+  .rel-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .rel-grid .link-card{margin:0;}
+  @media (max-width:640px){.rel-grid{grid-template-columns:1fr;}}
+  .pj-chart{display:flex;align-items:flex-end;gap:4px;height:220px;border-bottom:1px solid rgba(0,0,0,0.25);margin-top:14px;}
+  .pj-chart div{flex:1;background:#0F1F3D;border-radius:3px 3px 0 0;position:relative;}
+  .pj-chart div:first-child{background:#0F1F3D;}
+
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+
+html{font-size:112.5%}
+.hs-short{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:18px 22px;margin:0 0 24px}
+.hs-short ul{margin:0;padding-left:22px}
+.hs-short li{margin-bottom:8px;max-width:68ch}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.hs-toc a{font-family:Arial,sans-serif;font-size:.85rem;padding:8px 13px;border:1px solid #D5DCE8;background:#FFFFFF;color:#14213D;text-decoration:none;border-radius:999px}
+.hs-toc a:hover{border-color:#1D4ED8}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+.hs-pages{background:#FFFFFF;border:1px solid #D5DCE8;margin:0 0 24px}
+.hs-pages summary{cursor:pointer;padding:13px 18px;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#14213D;font-weight:bold}
+.hs-pages ol{margin:0;padding:4px 18px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 18px}
+.hs-pages li{font-size:.95rem;line-height:1.35}
+.hs-pages li.cur{font-weight:bold}
+.hs-pages li.cur a{color:#14213D;text-decoration:none}
+.hs-pages small{display:block;font-size:.8rem;color:#3E4C66;font-weight:normal}
+.hs-parts{background:#F2F5FA;border:2px solid #1D4ED8;border-radius:6px;padding:14px 16px;margin:0 0 24px;font-family:Arial,sans-serif}
+.hs-parts .lab{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;font-weight:bold;color:#14213D;margin:0 0 8px}
+.hs-parts ol{margin:0 0 10px;padding-left:24px;font-size:1rem;line-height:1.45}
+.hs-parts li.cur{font-weight:bold}
+.hs-parts li.cur a{color:#14213D;text-decoration:none}
+.hs-parts .nav{display:flex;flex-wrap:wrap;gap:10px}
+.hs-parts .nav a{display:inline-block;background:#1D4ED8;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:5px;font-size:1rem}
+.hs-flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.hs-flip{text-align:left;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;cursor:pointer;font:inherit;color:#14213D;min-height:96px}
+.hs-flip .ft{font-weight:bold;font-size:1.05rem}
+.hs-flip .fh{font-family:Arial,sans-serif;font-size:.78rem;color:#3E4C66;margin-top:6px}
+.hs-flip .fd{display:none;margin-top:8px;font-size:.95rem}
+.hs-flip[aria-expanded="true"] .fd{display:block}
+.hs-flip[aria-expanded="true"] .fh{display:none}
+.hs-qa{display:grid;gap:10px}
+.hs-qa div{background:#FFFFFF;border-left:4px solid #1D4ED8;padding:12px 16px}
+.hs-qa b{display:block;font-family:Arial,sans-serif;font-size:.88rem;color:#1D4ED8;margin-bottom:4px}
+.hs-counter{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.hs-counter div{background:#0F1F3D;color:#FFFFFF;padding:14px;text-align:center}
+.hs-counter .n{font-family:Arial,sans-serif;font-size:1.7rem;font-weight:bold}
+.hs-counter .l{font-size:.82rem}
+.hs-updates{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin-top:14px}
+.hs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.hs-cards a{display:block;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;text-decoration:none;color:#14213D}
+.hs-cards a b{display:block;margin-bottom:4px}
+.hs-cards a span{font-size:.9rem;color:#3E4C66}
+.hs-upd{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hs-upd li{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:12px 16px}
+.hs-upd .d{display:block;font-family:Arial,sans-serif;font-weight:bold;font-size:.85rem;color:#1D4ED8;margin-bottom:4px}
+.hs-upd .s{display:block;font-size:.85rem;color:#3E4C66;margin-top:4px}
+.hs-bars{display:grid;grid-template-columns:minmax(110px,36%) 1fr;gap:12px 12px;align-items:center;font-family:Arial,sans-serif;font-size:1rem}
+.hs-bars .lab{text-align:right}
+.hs-bars .tr{display:flex;align-items:center}
+.hs-bars .fl{height:34px;background:#1D4ED8;border-radius:0 4px 4px 0;flex-shrink:0}
+.hs-bars .fl.alt{background:#0F1F3D}
+.hs-bars .v{margin-left:8px;font-weight:bold}
+.hs-fig{background:#FFFFFF;border:1px solid #D5DCE8;padding:18px 20px;margin:0 0 24px}
+.hs-fig h3{margin:0 0 4px;font-size:1.15rem}
+.hs-fig .sub{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin:0 0 14px}
+.hs-date{font-family:Arial,sans-serif;font-size:.9rem;margin-top:14px;opacity:.95}
+.mermaid{display:flex;justify-content:center;margin:12px 0}
+.mermaid svg{max-width:100% !important;height:auto}
+@media(max-width:640px){.hs-bars{grid-template-columns:minmax(90px,40%) 1fr;font-size:.9rem}}
+</style>
+<style>
+table.rt{width:100%;border-collapse:collapse;font-size:16px;margin:18px 0 28px}
+table.rt th,table.rt td{border:1px solid #D5DCE8;padding:9px 10px;text-align:left;vertical-align:top}
+table.rt th{background:#EEF3FC;color:#14213D}
+table.rt td.n{white-space:nowrap;text-align:right}
+.v-aye{color:#14213D;font-weight:600}.v-no{color:#3E4C66;font-style:italic}
+.tw{overflow-x:auto}
+.plainbox{margin:30px 0;padding:20px 24px;border:2px solid #1D4ED8;border-radius:10px;background:#F5F8FF}
+.plainbox b.l{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#1D4ED8;margin-bottom:8px}
+.bars text{font-family:Georgia,serif}
+</style>
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · TR 100.31</span><span><a href="index.html">← Transparency home</a> · <a href="utah-debt-and-the-laws-plain.html">Plain-words version</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+<header class="article-header">
+  <div class="kicker">Public records · State, county and authority debt</div>
+  <h1>Who Approves Utah's Debt?</h1>
+  <p class="dek">How public borrowing has grown in Utah's districts, MIDA, the Inland Port and four counties, and the state laws that allow it, with who sponsored them and how they voted.</p>
+  <div class="byline">The Weber County Hive <span>·</span> Independent Accountability Journalism</div>
+  <p class="hs-date">CASE 2026-DEBT-01 · Posted Dec. 7, 2026 · Updated Dec. 7, 2026</p>
+</header>
+
+<article class="wrap">
+<h2 id="short">The short version</h2>
+<p class="lede">Utah's state government and most counties carry little debt. The fast growth is somewhere else: in public infrastructure districts (PIDs) and state authorities like MIDA, whose boards are appointed, not elected, and whose bonds do not go to a public vote.</p>
+<div class="figure-line">
+<p><b>$5.3 billion</b> in PID debt by October 2026, up from $3.6 billion a year earlier (State Auditor, via the Salt Lake Tribune).</p>
+<p><b>More than 3 times</b> the state's own general obligation and lease debt of $1.2 billion (State Treasurer, 2025 Debt Affordability Study).</p>
+<p><b>$1.09 billion</b> owed by MIDA and its districts on June 30, 2026, with up to $450 million more authorized Nov. 16, 2026 (MIDA audit; Mountain Village PID minutes).</p>
+<p><b>Weber County's own debt fell</b> from $99.2 million in 2016 to $40.1 million in 2025 (Weber County financial report).</p>
+</div>
+<div class="plainbox"><b class="l">In plain words</b>A county's own property-tax bonds (general obligation bonds) go to voters. A PID's bonds don't. A PID is set up by a city, county or state authority, usually at a developer's request, and its bonds are repaid by the owners inside it. MIDA's bonds are repaid from tax growth and hotel and resort taxes in its project areas. Those debts are not in the state's debt totals, and the public does not vote on them.</div>
+
+<h2 id="pids">The escalation: public infrastructure districts</h2>
+<p>The Legislature created PIDs in 2019. The State Auditor's office counted just over $4 billion in PID debt in fall 2025, $5.267 billion in August 2026 and $5.3 billion by October 2026, across about 250 districts. Fewer than half were meeting state transparency requirements, the auditor said.</p>
+<div class="hero-svg"><svg viewBox="0 0 760 336" role="img" aria-label="Public infrastructure district (PID) debt in Utah vs. the state's own debt"><text x="10" y="24" font-size="17" fill="#14213D" font-family="Georgia,serif">Public infrastructure district (PID) debt in Utah vs. the state's own debt</text><text x="10" y="68" font-size="16" fill="#14213D">State of Utah's own GO</text><text x="10" y="86" font-size="16" fill="#14213D">and lease debt</text><rect x="290" y="50" width="8" height="26" fill="#14213D"/><text x="304" y="69" font-size="16" fill="#14213D">$1.2 billion</text><text x="10" y="118" font-size="16" fill="#14213D">All PIDs, fall 2025</text><rect x="290" y="100" width="26" height="26" fill="#1D4ED8"/><text x="322" y="119" font-size="16" fill="#14213D">just over $4 billion</text><text x="10" y="160" font-size="16" fill="#14213D">All PIDs, Aug. 2026</text><rect x="290" y="142" width="34" height="26" fill="#1D4ED8"/><text x="330" y="161" font-size="16" fill="#14213D">$5.267 billion</text><text x="10" y="202" font-size="16" fill="#14213D">All PIDs, Oct. 2026</text><rect x="290" y="184" width="34" height="26" fill="#1D4ED8"/><text x="330" y="203" font-size="16" fill="#14213D">$5.3 billion</text><text x="10" y="244" font-size="16" fill="#14213D">Projected once 150</text><text x="10" y="262" font-size="16" fill="#14213D">unborrowed PIDs borrow</text><rect x="290" y="226" width="89" height="26" fill="#F59E0B"/><text x="385" y="245" font-size="16" fill="#14213D">$13.8 billion</text><text x="10" y="294" font-size="16" fill="#14213D">Projected in 10 years</text><text x="10" y="312" font-size="16" fill="#14213D">(about 500 new PIDs)</text><rect x="290" y="276" width="290" height="26" fill="#F59E0B"/><text x="586" y="295" font-size="16" fill="#14213D">$44.9 billion</text></svg></div>
+<p>The auditor's office expects the total to reach $13.8 billion once about 150 districts that have not borrowed yet do so, and about $44.9 billion within ten years if roughly 500 more districts form at the current pace. In March 2026 she compared PID financing with the state's pending general obligation bonds: about four times as much.</p>
+<p>The State Treasurer's 2025 Debt Affordability Study put PID and infrastructure financing district debt at more than three times the state's own GO and lease-revenue debt, and noted it does not count most debt issued by cities, counties and state-created entities.</p>
+<div class="plainbox"><b class="l">In plain words</b>The state's own debt is $1.2 billion. Districts that no one votes on now owe more than four times that, and the State Auditor expects that to keep climbing fast.</div>
+
+<h2 id="mida">MIDA and its districts</h2>
+<p>MIDA's board is appointed. Since 2020, MIDA and its four Wasatch County PIDs have issued about $1.1 billion in bonds, not counting interest (Park Record, Dec. 3, 2026). MIDA's FY2026 audit lists $1,091,654,113 owed on June 30, 2026, counting the districts it created.</p>
+<div class="hero-svg"><svg viewBox="0 0 760 286" role="img" aria-label="MIDA and its districts: bonds issued, added up over time"><text x="10" y="24" font-size="17" fill="#14213D" font-family="Georgia,serif">MIDA and its districts: bonds issued, added up over time</text><text x="10" y="68" font-size="16" fill="#14213D">By end of 2021</text><rect x="290" y="50" width="114" height="26" fill="#1D4ED8"/><text x="410" y="69" font-size="16" fill="#14213D">$430.8 million</text><text x="10" y="110" font-size="16" fill="#14213D">By end of 2024</text><rect x="290" y="92" width="206" height="26" fill="#1D4ED8"/><text x="502" y="111" font-size="16" fill="#14213D">$775.8 million</text><text x="10" y="152" font-size="16" fill="#14213D">By end of 2025</text><rect x="290" y="134" width="276" height="26" fill="#1D4ED8"/><text x="572" y="153" font-size="16" fill="#14213D">$1.04 billion</text><text x="10" y="194" font-size="16" fill="#14213D">Owed June 30, 2026</text><text x="10" y="212" font-size="16" fill="#14213D">(MIDA audit)</text><rect x="290" y="176" width="290" height="26" fill="#14213D"/><text x="586" y="195" font-size="16" fill="#14213D">$1.09 billion</text><text x="10" y="244" font-size="16" fill="#14213D">Plus: authorized Nov. 16,</text><text x="10" y="262" font-size="16" fill="#14213D">2026, not yet sold</text><rect x="290" y="226" width="120" height="26" fill="#F59E0B"/><text x="416" y="245" font-size="16" fill="#14213D">up to $450 million more</text></svg></div>
+<p>Adding up the bonds issued in the years we read: $430.8 million in 2021 ($260 million MIDA bonds, $71 million Golf and Equestrian Center PID, $99.8 million Mountain Village PID), $345 million in 2024 ($300 million Mountain Village, $45 million Mountain Veterans Program PID), and $262.4 million in 2025 ($139.1 million Cormont PID, $123.3 million Mountain Village). The remaining $53.3 million of Mountain Village PID debt in the audit is not itemized in the records we read.</p>
+<p>On Nov. 16, 2026, the Mountain Village PID board authorized up to $450 million more (Resolution 2026-04). The bonds have not been sold; the State Auditor's office says a public hearing must be held first, and MIDA paused that hearing in early December. See <a href="gage-froerer-debt-votes.html">Gage Froerer's Debt Votes</a> for who moved and seconded each item.</p>
+
+<h2 id="uipa">The Inland Port (UIPA)</h2>
+<ul>
+<li><b>Crossroads PID:</b> UIPA sold $150 million in tax differential bonds. The district's FY2026 budget lists about $6.5 million a year in bond interest, paid from UIPA tax differential.</li>
+<li><b>Tooele Valley PID:</b> issued $33 million in bonds. Its governing document (UIPA Res. 2025-15) says that as long as debt follows the document, "there is no limit to the amount of Debt that may be issued by the District."</li>
+<li><b>Promontory Commerce Center PID (West Weber):</b> priced a $25 million bond in May 2026.</li>
+</ul>
+<p>In UIPA's West Weber project area, UIPA's plan keeps 75% of the growth in property tax for 25 years per parcel. Owners inside a PID pay a second layer, the PID charge, to repay its bonds. More in <a href="https://webercountyhive.substack.com/p/the-inland-port-told-legislators">The Inland Port Told Legislators Its Side</a>.</p>
+
+<h2 id="counties">The counties: their own debt</h2>
+<p>From each county's own ten-year debt table. These totals are the county government's debt only. They do not include PID, MIDA or redevelopment agency debt inside the county.</p>
+<div class="tw"><table class="rt"><tr><th>County</th><th>Earlier</th><th>Latest</th><th>What changed</th></tr>
+<tr><td>Weber</td><td class="n">$99.2M (2016)</td><td class="n">$40.1M (2025)</td><td>Down about 60%. GO bonds fell from $49.3M to $29.8M; sales tax revenue bonds from $21.9M to $0.8M.</td></tr>
+<tr><td>Davis</td><td class="n">$65.2M (2016)</td><td class="n">$83.8M (2025)</td><td>No GO debt since 2021. Revenue bonds rose from $19.5M (2021) to $68.0M (2022).</td></tr>
+<tr><td>Summit</td><td class="n">$10.9M (2016)</td><td class="n">$182.9M (2025)</td><td>Peaked at $238.7M in 2024. Voter-approved GO bonds ($43.5M in 2022), $80M in leases (2023) and sales tax revenue bonds. In January 2026 the county sold another $91.6M in resort communities sales tax bonds, not in the 2025 total.</td></tr>
+<tr><td>Wasatch</td><td class="n">$11.4M (2023)</td><td class="n">$33.6M (2024)</td><td>Mainly $23.4M in lease revenue bonds for the courts building expansion. (A ten-year table was not in the report we read.)</td></tr>
+</table></div>
+<div class="hero-svg"><svg viewBox="0 0 760 446" role="img" aria-label="Each county's own debt vs. MIDA's (millions of dollars)"><text x="10" y="24" font-size="17" fill="#14213D" font-family="Georgia,serif">Each county's own debt vs. MIDA's (millions of dollars)</text><text x="10" y="68" font-size="16" fill="#14213D">Weber County 2016</text><rect x="290" y="50" width="26" height="26" fill="#94A3B8"/><text x="322" y="69" font-size="16" fill="#14213D">$99.2M</text><text x="10" y="110" font-size="16" fill="#14213D">Weber County 2025</text><rect x="290" y="92" width="11" height="26" fill="#1D4ED8"/><text x="307" y="111" font-size="16" fill="#14213D">$40.1M</text><text x="10" y="152" font-size="16" fill="#14213D">Davis County 2016</text><rect x="290" y="134" width="17" height="26" fill="#94A3B8"/><text x="313" y="153" font-size="16" fill="#14213D">$65.2M</text><text x="10" y="194" font-size="16" fill="#14213D">Davis County 2025</text><rect x="290" y="176" width="22" height="26" fill="#1D4ED8"/><text x="318" y="195" font-size="16" fill="#14213D">$83.8M</text><text x="10" y="236" font-size="16" fill="#14213D">Summit County 2016</text><rect x="290" y="218" width="3" height="26" fill="#94A3B8"/><text x="299" y="237" font-size="16" fill="#14213D">$10.9M</text><text x="10" y="278" font-size="16" fill="#14213D">Summit County 2025</text><rect x="290" y="260" width="49" height="26" fill="#1D4ED8"/><text x="345" y="279" font-size="16" fill="#14213D">$182.9M</text><text x="10" y="320" font-size="16" fill="#14213D">Wasatch County 2023</text><rect x="290" y="302" width="3" height="26" fill="#94A3B8"/><text x="299" y="321" font-size="16" fill="#14213D">$11.4M</text><text x="10" y="362" font-size="16" fill="#14213D">Wasatch County 2024</text><rect x="290" y="344" width="9" height="26" fill="#1D4ED8"/><text x="305" y="363" font-size="16" fill="#14213D">$33.6M</text><text x="10" y="404" font-size="16" fill="#14213D">MIDA + its districts,</text><text x="10" y="422" font-size="16" fill="#14213D">mostly Wasatch County*</text><rect x="290" y="386" width="290" height="26" fill="#F59E0B"/><text x="586" y="405" font-size="16" fill="#14213D">$1.09 billion</text></svg></div>
+<p style="font-size:15px;color:#3E4C66">*This bar is MIDA's total with its districts, mostly in Wasatch County (Mountain Village, Cormont, Golf and Equestrian Center) plus the Mountain Veterans Program district. It is not county debt.</p>
+<p>The Reason Foundation counted $2 billion in debt across all 29 Utah counties in its 2025 report: Salt Lake County $804 million, Utah County $340 million and Summit County $240 million. Utah ranked 45th in total state and local debt per person, at $7,805, under half the national average of $18,376.</p>
+<div class="plainbox"><b class="l">In plain words</b>Weber County paid down its own debt over ten years. Summit County's grew about 17 times, part of it approved by voters. Next to either, MIDA's $1.09 billion in Wasatch County is more than five times Summit County's own debt and about 32 times Wasatch County's.</div>
+
+<h2 id="laws">The laws that allow it, and the votes</h2>
+<p>Each of these bills widened what an appointed board or district can borrow or tax. Votes are read from the Legislature's roll calls. Stuart Adams joined the Senate in 2009 and Jerry Stevenson in January 2010; both sit on the MIDA board. Gage Froerer served in the Utah House before becoming a Weber County commissioner.</p>
+<div class="tw"><table class="rt"><tr><th>Year</th><th>Bill</th><th>What it did</th><th>Sponsors</th><th>Final votes</th><th>Adams</th><th>Stevenson</th><th>Froerer</th></tr><tr><td>2007</td><td><b>S.B. 232</b></td><td>Created MIDA, a state authority with an appointed board</td><td>Sen. Sheldon Killpack</td><td>Not yet read</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2009</td><td><b>S.B. 56</b></td><td>MIDA amendments</td><td>Sen. Sheldon Killpack; House: Rep. Brad Dee</td><td>Not yet read</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2013</td><td><b>H.B. 325</b></td><td>MIDA amendments, including a MIDA energy tax and board membership changes</td><td>Rep. Brad Dee; Senate: Sen. Jerry Stevenson</td><td>House 70–0–5 (Mar. 1); Senate 23–3–3 (Mar. 13)</td><td>Yes</td><td>Yes</td><td>Yes (House)</td></tr><tr><td>2018</td><td><b>S.B. 240</b></td><td>MIDA amendments, adding a MIDA accommodations (hotel) tax</td><td>Sen. Jerry Stevenson; House: Rep. Val Peterson</td><td>Senate 27–0–2; House 71–0–4; Senate concurred 27–0–2 (Mar. 8)</td><td>Yes</td><td>Yes</td><td>Yes (House)</td></tr><tr><td>2019</td><td><b>S.B. 228</b></td><td>Public Infrastructure District Act: lets cities, counties and state authorities create PIDs that can borrow</td><td>Sen. Daniel McCay; House: Rep. James Dunnigan</td><td>Senate 25–0–4; House 66–1–8; Senate concurred 26–0–3 (Mar. 14)</td><td>Yes</td><td>Absent on 1st vote; yes on final</td><td>Not in the Legislature (county commissioner)</td></tr><tr><td>2020</td><td><b>S.B. 192</b></td><td>Amendments Relating to MIDA; the Mountain Village PID's creation was tied to its effective date</td><td>Sen. Jerry Stevenson; House: Rep. Val Peterson</td><td>Senate 27–0–2; House 59–12–4; Senate concurred 27–0–2 (Mar. 12)</td><td>Yes</td><td>Yes</td><td>—</td></tr><tr><td>2024</td><td><b>S.B. 169</b></td><td>MIDA modifications, letting MIDA add a resort communities sales tax</td><td>Sen. Jerry Stevenson; House: Rep. Val Peterson</td><td>Senate 23–4–2; House 65–2–8; Senate concurred 20–3–6 (Feb. 29)</td><td>Absent on 1st vote; yes on final</td><td>Yes</td><td>—</td></tr><tr><td>2024</td><td><b>H.B. 13</b></td><td>Infrastructure Financing Districts (a new kind of district)</td><td>Rep. James Dunnigan; Senate: Sen. Kirk Cullimore</td><td>House 74–0–1; Senate 24–3–2; House concurred 64–6–5 (Feb. 28)</td><td>Yes</td><td>Absent on 1st vote; yes on final</td><td>—</td></tr><tr><td>2025</td><td><b>S.B. 333</b></td><td>Major Sporting Event Venue Zone Act: lets a city or county capture property and sales tax growth around a venue, use it to bond, and add resort taxes</td><td>Sen. Jerry Stevenson; House: Rep. Jon Hawkins</td><td>Not yet read</td><td>—</td><td>—</td><td>—</td></tr></table></div>
+<p>The 2025 S.B. 333 also requires local taxing entities to take part once a venue zone meets the law's requirements, and sends each proposal to a state review committee.</p>
+<div class="plainbox"><b class="l">In plain words</b>Stevenson was the primary or Senate sponsor of five of these nine bills. Every final roll call we read passed with wide margins, and both MIDA board members who sit in the Senate voted yes on each final passage we read.</div>
+
+<h2 id="say">Where the public does get a say</h2>
+<ul>
+<li><b>County GO bonds</b> go to voters (Summit County's 2022 bonds; Weber County's Nov. 2023 bond election).</li>
+<li><b>PIDs</b>: the creating city, county or authority must hold a public hearing before creating one, and each PID must follow state transparency rules. Forming the district, appointing its board and issuing its bonds take no public vote. The State Auditor says fewer than half are meeting the transparency rules.</li>
+<li><b>MIDA's $450 million</b>: a public hearing is still required before the bonds can be sold.</li>
+<li><b>Your legislators</b> vote on every bill above. The 2027 session starts in January.</li>
+</ul>
+
+<h2 id="missing">What we have not read yet</h2>
+<ul>
+<li>Roll calls for 2007 S.B. 232, 2009 S.B. 56 and 2025 S.B. 333.</li>
+<li>Each county's debt before 2016, and Wasatch County's ten-year table.</li>
+<li>City and redevelopment agency debt (Clearfield, Wasatch County Council votes are next).</li>
+<li>Year-by-year PID totals before fall 2025.</li>
+</ul>
+
+<h2 id="ask">Questions to ask, and who to ask</h2>
+<ul>
+<li><b>Your state senator and representative:</b> Should PID and MIDA bonds count in the state's debt totals? Should they need a public vote?</li>
+<li><b>Utah State Auditor's Office:</b> Which PIDs are behind on transparency filings, and what happens if one can't pay?</li>
+<li><b>MIDA board:</b> When will the hearing on the $450 million be held, and how much tax money is pledged, for how many years?</li>
+<li><b>Your county commission or council:</b> How many PIDs has the county created, and what is their total authorized debt?</li>
+</ul>
+
+<h2 id="connected">Connected Hive work</h2>
+<ul>
+<li><a href="gage-froerer-debt-votes.html">Gage Froerer's Debt Votes</a> (every MIDA and county vote, with motions)</li>
+<li><a href="powder-mountain-rewritten-agreement.html">Powder Mountain's Rewritten Agreement</a> (Nordic Village bonds, county PID limits)</li>
+<li><a href="https://weber-county-hive.github.io/Unelected-Power/stratos-who-pays.html">Stratos: who pays</a> (MIDA in Box Elder County)</li>
+<li><a href="https://webercountyhive.substack.com/p/the-rate-went-down-the-bill-didnt">The Rate Went Down. The Bill Didn't.</a></li>
+<li><a href="https://webercountyhive.substack.com/p/the-inland-port-told-legislators">The Inland Port Told Legislators Its Side</a></li>
+</ul>
+</article>
+
+<details class="sources wrap" id="sources"><summary>Sources (tap to open)</summary><ul>
+<li><a href="https://www.sltrib.com/news/politics/2026/10/20/sec-regulators-warn-risks-quasi/" target="_blank" rel="noopener">Salt Lake Tribune, Oct. 20, 2026: $5.3B, up from $3.6B; $44.9B projection</a></li>
+<li><a href="https://wisevoter.com/world/us/ut/2026/12/04/utah-mida-pauses-450m-deer-valley-bond-hearing" target="_blank" rel="noopener">Wisevoter, Dec. 4, 2026: $13.8B projection; MIDA hearing paused</a></li>
+<li><a href="https://www.kpcw.org/state-regional/2026-03-20/why-utah-auditor-worries-about-developers-bonding-for-infrastructure" target="_blank" rel="noopener">KPCW, Mar. 20, 2026: PID debt vs. pending state GO bonds</a></li>
+<li><a href="https://www.bondbuyer.com/news/public-infrastructure-district-practices-debt-spark-concern-in-utah" target="_blank" rel="noopener">The Bond Buyer, Nov. 10, 2026</a></li>
+<li><a href="https://treasurer.utah.gov/wp-content/uploads/2025-Debt-Affordability-Study_Released-November-1.pdf" target="_blank" rel="noopener">Utah State Treasurer, 2025 Debt Affordability Study</a></li>
+<li><a href="https://www.parkrecord.com/2026/12/03/state-auditor-utahns-are-right-to-call-for-greater-mida-transparency/" target="_blank" rel="noopener">Park Record, Dec. 3, 2026: State Auditor on MIDA; $1.1B since 2020</a></li>
+<li><a href="https://midaut.org/s/2026-Audited-Financials.pdf" target="_blank" rel="noopener">MIDA audited financial statements, FY2026 (Note 9)</a></li>
+<li><a href="https://inlandportauthority.utah.gov/all-news/utah-inland-port-authority-secures-150-million-for-public-infrastructure/" target="_blank" rel="noopener">UIPA: Crossroads PID $150M bonds</a>; <a href="https://inlandportauthority.utah.gov/wp-content/uploads/2026-Budget-Crossroads-PID-Board-Meeting.pdf" target="_blank" rel="noopener">Crossroads PID FY2026 budget</a></li>
+<li><a href="https://inlandportauthority.utah.gov/wp-content/uploads/RES-2025-15-Creating-the-TV-PID.pdf" target="_blank" rel="noopener">UIPA Res. 2025-15, Tooele Valley PID governing document</a></li>
+<li><a href="https://www.webercountyutah.gov/Transparency/CAFR/2025-weber-county-final.pdf" target="_blank" rel="noopener">Weber County 2025 financial report, statistical section pp. 161-163</a></li>
+<li><a href="https://www.daviscountyutah.gov/docs/auditorlibraries/finance/acfr/davis-county-acfr-2025.pdf" target="_blank" rel="noopener">Davis County 2025 financial report, Statistical Schedule 9</a></li>
+<li><a href="https://summitcounty.granicus.com/services/legistar/download/pdf/4380603/2025_Summit_County_ACFR__2_.pdf" target="_blank" rel="noopener">Summit County 2025 financial report, p. 110</a>; <a href="https://main.prospectus.spglobal.com/api/PdfDownload/101074?action=Get" target="_blank" rel="noopener">Summit County Series 2026 bonds ($91,645,000)</a></li>
+<li><a href="https://www.wasatchcounty.gov/DocumentCenter/View/1125/2024-Audit-Report" target="_blank" rel="noopener">Wasatch County 2024 audit report (MD&A debt table)</a></li>
+<li><a href="https://www.deseret.com/politics/2025/11/13/new-york-has-highest-government-debt-per-capita-in-the-country-utah-has-one-of-the-lowest/" target="_blank" rel="noopener">Deseret News on the Reason Foundation report, Nov. 13, 2025</a></li>
+<li>Bills and roll calls, le.utah.gov: <a href="https://le.utah.gov/~2013/bills/static/HB0325.html" target="_blank" rel="noopener">2013 H.B. 325</a>; <a href="https://le.utah.gov/~2018/bills/static/SB0240.html" target="_blank" rel="noopener">2018 S.B. 240</a>; <a href="https://le.utah.gov/~2019/bills/static/SB0228.html" target="_blank" rel="noopener">2019 S.B. 228</a>; <a href="https://le.utah.gov/~2020/bills/static/SB0192.html" target="_blank" rel="noopener">2020 S.B. 192</a>; <a href="https://le.utah.gov/~2024/bills/static/SB0169.html" target="_blank" rel="noopener">2024 S.B. 169</a>; <a href="https://le.utah.gov/~2024/bills/static/HB0013.html" target="_blank" rel="noopener">2024 H.B. 13</a>; <a href="https://le.utah.gov/Session/2025/bills/enrolled/SB0333.pdf" target="_blank" rel="noopener">2025 S.B. 333 (enrolled)</a>; <a href="https://le.utah.gov/~2007/bills/static/SB0232.html" target="_blank" rel="noopener">2007 S.B. 232</a>; <a href="https://le.utah.gov/~2009/bills/static/SB0056.html" target="_blank" rel="noopener">2009 S.B. 56</a></li>
+<li><a href="https://senate.utah.gov/wp-content/uploads/STEVEJW_bio.pdf" target="_blank" rel="noopener">Senate bio, Jerry Stevenson</a>; <a href="https://senate.utah.gov/?p=288" target="_blank" rel="noopener">Senate leadership page (Adams appointed 2009)</a></li>
+<li>Our earlier pieces: The Inland Port Told Legislators Its Side; The Rate Went Down. The Bill Didn't.; Gage Froerer's Debt Votes</li>
+</ul></details>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
