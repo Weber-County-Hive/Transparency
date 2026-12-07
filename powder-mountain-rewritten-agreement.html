@@ -114,6 +114,29 @@
 .wbar.v{background:#7a8aa6}
 @media(max-width:600px){.bar .bl{flex-basis:50%}}
 table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+
+.gcard{border:1px solid var(--line);background:#fff;padding:16px;margin:0 0 16px;border-radius:6px}
+.gcard h4{font-size:20px;margin:0 0 6px;color:var(--navy)}
+.gcard .gv{font-size:16px;margin:0 0 8px;color:var(--navy)}
+.grow{display:grid;grid-template-columns:170px 64px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px dashed var(--line)}
+.grow .c{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);padding-top:5px}
+.grow .g{font-weight:700;font-size:28px;line-height:1;color:var(--navy);text-align:center}
+.grow .g.na{font-size:14px;font-weight:400;color:var(--muted);padding-top:6px}
+.grow .w{font-size:17px;color:var(--ink);line-height:1.55}
+.grow.ov{border-top:2px solid var(--navy)}
+table.gtable td,table.gtable th{text-align:center;vertical-align:middle}
+table.gtable td:first-child,table.gtable th:first-child{text-align:left}
+table.gtable td b{font-size:20px}
+@media (max-width:640px){.grow{grid-template-columns:1fr 56px}.grow .w{grid-column:1 / -1}}
+
+.mbars{border:1px solid var(--line);border-radius:6px;padding:16px;background:#fff;font-family:Arial,Helvetica,sans-serif}
+.mb-title{font-size:19px;font-weight:bold;color:var(--navy);margin:0 0 12px}
+.mb-row{margin:0 0 14px}
+.mb-lab{font-size:17px;color:var(--navy);margin:0 0 4px}
+.mb-line{display:flex;align-items:center;gap:10px}
+.mb-bar{display:block;height:30px;border-radius:4px;min-width:5px}
+.mb-lab b{font-size:18px}
+.mb-val{font-size:18px;font-weight:bold;color:var(--navy);white-space:nowrap}
 </style>
 <link rel="icon" type="image/png" href="hive-bee.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
@@ -126,20 +149,31 @@ table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-la
   <div class="brand">Transparency · Case File · Weber County</div>
   <h1>Powder Mountain's Rewritten Agreement</h1>
   <div class="sub">What the 2026 rewrite keeps, drops and changes from the 2015 deal; who pays for what; making Summit Pass Road private; and how the hearing dates moved.</div>
-  <div class="dates">CASE 2026-PMDA-01 · Call number TR 100.25 · Posted Dec. 6, 2026 · Data current as of Dec. 5, 2026</div>
+  <div class="dates">CASE 2026-PMDA-01 · Call number TR 100.25 · Posted Dec. 6, 2026 · Updated Dec. 7, 2026 · Data current as of Dec. 6, 2026</div>
 </header>
 <main>
 
-<nav class="hs-toc" aria-label="On this page"><a href="#s1">The basics</a><a href="#s2">Dates and changes</a><a href="#s3">2015 vs. 2026</a><a href="#s4">The money</a><a href="#s5">The roads</a><a href="#s6">Fire and safety</a><a href="#s7">Same night: Powder Beach</a><a href="#where">Map</a><a href="#s8">Auditor's check</a><a href="#s9">Questions to ask</a><a href="#s10">People</a><a href="#s11">Words</a><a href="#sources">Sources</a></nav>
+<nav class="hs-toc" aria-label="On this page"><a href="#s1">The basics</a><a href="#s2">Dates and changes</a><a href="#nordicstaff">Staff approvals: Nordic too?</a><a href="#escalation">Timeline 2013–now</a><a href="#s3">2015 vs. 2026</a><a href="#ski">Public skiing</a><a href="#homecost">Cost to a homeowner</a><a href="#housing">Housing</a><a href="#gives">Gives and gets</a><a href="#s4">The money</a><a href="#simple">Snow, donations, buyer fee</a><a href="#s5">The roads</a><a href="#roadmoney">Who paid for the roads</a><a href="#publicmoney">Public money since 2013</a><a href="#tworesorts">Two resorts</a><a href="#boundary">City boundary</a><a href="#legcheck">Legislature check</a><a href="#leads">Open leads</a><a href="#s6">Fire and safety</a><a href="#s7">Same night: Powder Beach</a><a href="#where">Map</a><a href="#perspectives">Gains and losses</a><a href="#rubric">Grades</a><a href="#s8">Auditor's check</a><a href="#s9">Questions to ask</a><a href="#s10">People</a><a href="#s11">Words</a><a href="#sources">Sources</a></nav>
 <div class="hs-plain"><span>Want the short, plain-words version?</span><a class="hs-btn" href="powder-mountain-rewritten-agreement-plain.html">Read it in plain words</a></div>
+<div class="key" id="pm-all" style="border-color:var(--blue)"><b>Everything Powder Mountain in Hive records.</b> Every page connects back here.
+<ul style="margin:6px 0 0">
+<li><a href="powder-mountain-rewritten-agreement.html">The rewritten development agreement (this page)</a> · <a href="powder-mountain-rewritten-agreement-plain.html">plain-words version</a></li>
+<li><a href="powder-mountain-rewritten-agreement.html#ski">Public skiing: today vs. the rewrite</a> · <a href="powder-mountain-rewritten-agreement.html#gives">What the county gives, what the developer gives</a></li>
+<li><a href="powder-mountain-rewritten-agreement.html#roadmoney">Who has paid for the roads (2013 bonds, overlay tax)</a> · <a href="powder-mountain-rewritten-agreement.html#publicmoney">Public money since 2013</a> · <a href="powder-mountain-rewritten-agreement.html#leads">Open leads</a></li>
+<li><a href="weber-hive-powder-mountain-water.html">Powder Mountain water rights (E6863)</a></li>
+<li><a href="weber-hive-then-vs-now.html">Then vs. Now: the second way off the mountain</a></li>
+<li><a href="weber-fire-district-growth.html">Weber Fire District growth: service to the Cache County side</a></li>
+<li><a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Powder Beach rezone, Huntsville (same agent, Dec. 10)</a></li>
+<li><a href="https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html">Who Decides, Part 3: MIDA</a></li>
+</ul></div>
 <div class="counter" aria-label="Behind this piece">
 <div><b>30+</b><span>records read</span></div><div><b>412</b><span>packet pages searched</span></div><div><b>11</b><span>county notices compared</span></div><div><b>20+</b><span>searches run</span></div></div>
 <p class="small" style="text-align:center">Behind this piece — counts are an estimate.</p>
 
 <div class="key"><b>The short version.</b> Powder Mountain's owner, Summit Mountain Holding Group, wants to replace its 2015 development agreement with Weber County. The rewrite keeps the <b>2,800-unit</b> cap, the donations and the 1.5% buyer fee. It sets an end date of <b>Dec. 31, 2046</b>, with automatic renewals to 2066, and the developer keeps its density rights after that. It drops several 2015 promises, including about <b>98 deed-restricted seasonal workforce housing units</b>, employee transit and a second public road. The Weber County Planning Commission holds a public hearing on <b>Thursday, Dec. 10, 2026, at 5 PM</b> at the Weber Center. Separately, the county has petitioned to make part of <b>Summit Pass Road and all of Spring Park Road private</b>; that hearing is before the County Commission on <b>Tuesday, Dec. 15, at 10 AM</b>.</div>
 
-
 <section class="hive-watch" id="watch" style="margin:28px 0"><h2>Watch: the short video</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px;max-width:900px"><figure style="margin:0"><div style="position:relative;width:100%;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#14213D"><iframe src="https://www.youtube.com/embed/EjUdx6F7il8" title="Who pays to plow the roads to Powder Mountain?" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><figcaption style="font-family:Arial,sans-serif;font-size:15px;line-height:1.35;margin-top:6px">Who pays to plow the roads to Powder Mountain? · <a href="https://www.youtube.com/shorts/EjUdx6F7il8">YouTube</a></figcaption></figure></div><p style="font-family:Arial,sans-serif;font-size:14px;margin-top:8px">Short videos from the Hive YouTube, built from the records on this page. If a video doesn't load, tap "YouTube" under it.</p></section>
+
 <h2 id="s1">The basics</h2>
 <div class="tablewrap"><table>
 <tr><th>Item</th><th>What the record shows</th></tr>
@@ -177,6 +211,94 @@ D --> E["County Commission<br>final decision<br>(date not set)"]
 F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park roads private"] --> E
 </pre>
 
+<h3 id="nordicstaff">Is the same staff-level route used at Nordic Village?</h3>
+<p class="small">Added Dec. 7, 2026, from the Nordic Village development agreement, county staff reports, agendas and minutes.</p>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Powder Mountain</th><th>Nordic Village</th></tr>
+<tr><td>Does the agreement let staff approve changes without a Planning Commission or County Commission vote?</td><td>Yes. Under the 2022 amendment, staff can approve changes that qualify as "slight and inconsequential." The April 8, 2026 administrative review minutes record staff using that authority for Area A (<a href="https://webercountyutah.gov/planning/documents/uploads/2026%20AR%20April%208%20Adm%20Review%20Minutes_Approval.pdf">minutes</a>).</td><td>Not in the 2022 agreement's text we read. Section 14 says "Any future amendments to this Agreement shall be considered as Modification Applications," which go to the Planning Commission for a recommendation and then to the County Commission (<a href="https://www.webercountyutah.gov/commission/documents/uploads/H3-2-%20Development%20Agreement%20Nordic%20Area.pdf">2022 agreement</a>). The words "slight," "inconsequential" and "administrative" do not appear in it. The 2025 Second Amendment's Section 8 also requires approval from "the Weber County Planning Commission and the Weber County Commission." We could not find the Oct. 13, 2023 First Amendment's text online; see the questions below.</td></tr>
+<tr><td>A plan change to move density</td><td>2026 Area A, B and C plan changes handled as administrative items.</td><td>ZDA2025-09, to "shift project density further west," went to an Ogden Valley Planning Commission work session (Aug. 5, 2025) and public hearing (Aug. 26, 2025), then a County Commission public hearing (Sept. 30, 2025). The staff report lists the decision as "Legislative" (<a href="https://www.webercountyutah.gov/commission/documents/uploads/9.30.25%20CC%20Nordic%20DA_Final_%20c.pdf">staff report</a>; <a href="https://www.utah.gov/pmn/sitemap/noticehistory/277019.html">Sept. 30 agenda</a>).</td></tr>
+<tr><td>A public road given up for the resort area</td><td>Summit Pass (part) and Spring Park roads; County Commission hearing Dec. 15, 2026.</td><td>Part of Nordic Valley Way, vacated for Nordic Village (VAC 2025-04, County Commission, March 25, 2025). Asked about it at the hearing, county planner Tammy Aydelotte said: "No, this did not go before the Planning Commission" (<a href="https://webercountyutah.gov/commission/documents/minutes/min_03252025_2.pdf">minutes</a>).</td></tr>
+<tr><td>Other staff-level approvals in 2026</td><td>April 22, 2026: Prado at Powder Mountain Phases 1 and 2 (39 lots) and Enclave at Powder Mountain Phase 1 subdivisions approved at administrative review, with trail-rebuilding conditions (<a href="https://webercountyutah.gov/planning/documents/uploads/2026%20AR%20April%2022%20Adm%20Review%20Minutes_Approved.pdf">minutes</a>). Subdivision plats are handled at staff level under county code.</td><td>Nordic Village Phase 1B (23 lots) preliminary subdivision went to the Ogden Valley Planning Commission (Aug. 26, 2025 agenda).</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Powder Mountain's agreement has a staff-level route for "slight and inconsequential" changes, and staff used it in 2026. Nordic Village's 2022 agreement, as written, sends amendments to both commissions, and its 2025 density change went through public hearings. The Nordic Valley Way road vacation in 2025 skipped the Planning Commission and went straight to the County Commission, the same route set for Powder Mountain's roads on Dec. 15.</div>
+<h2 id="escalation">The dates, all in one place: 2013 to now</h2>
+<p class="small">Added Dec. 7, 2026. Every row is a dated action already documented on this page, with its record. Counts are of the actions on this page, not every county action ever taken on Powder Mountain, Nordic Valley or the city.</p>
+<div class="counter"><div><b>18</b><span>actions in 2026 on this page</span></div><div><b>22</b><span>actions in 2013–2025 combined</span></div><div><b>Jan. 2, 2026</b><span>Ogden Valley City's certificate issued</span></div></div>
+<p><b>Actions on this page, by year</b></p>
+<div class="bars">
+<div class="bar"><span class="bl">2013</span><span class="bv" style="width:17%">3</span></div>
+<div class="bar"><span class="bl">2014</span><span class="bv" style="width:11%">2</span></div>
+<div class="bar"><span class="bl">2015</span><span class="bv" style="width:6%">1</span></div>
+<div class="bar"><span class="bl">2016</span><span class="bv" style="width:4%">0</span></div>
+<div class="bar"><span class="bl">2017</span><span class="bv" style="width:6%">1</span></div>
+<div class="bar"><span class="bl">2018</span><span class="bv" style="width:4%">0</span></div>
+<div class="bar"><span class="bl">2019</span><span class="bv" style="width:6%">1</span></div>
+<div class="bar"><span class="bl">2020</span><span class="bv" style="width:17%">3</span></div>
+<div class="bar"><span class="bl">2021</span><span class="bv" style="width:4%">0</span></div>
+<div class="bar"><span class="bl">2022</span><span class="bv" style="width:6%">1</span></div>
+<div class="bar"><span class="bl">2023</span><span class="bv" style="width:17%">3</span></div>
+<div class="bar"><span class="bl">2024</span><span class="bv" style="width:28%">5</span></div>
+<div class="bar"><span class="bl">2025</span><span class="bv" style="width:11%">2</span></div>
+<div class="bar"><span class="bl">2026</span><span class="bv" style="width:100%">18</span></div>
+</div>
+<p class="small">Bars are drawn to scale. Source: the dated records listed below.</p>
+<details open><summary>Every dated action, by year</summary>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>Topic</th><th>What happened</th><th>Record</th></tr>
+<tr><th colspan="4" style="text-align:left">2013 (3)</th></tr>
+<tr><td>March 26, 2013</td><td>County money</td><td>Commission approves an MOU with Summit Mountain Holding Group: county bonds for roads, water and sewer</td><td>Commission minutes</td></tr>
+<tr><td>Aug. 20, 2013</td><td>County money</td><td>Resolution 21-2013: special assessment bonds, not to exceed $17,935,000</td><td>Resolution 21-2013</td></tr>
+<tr><td>Sept. 17, 2013</td><td>County money</td><td>Series 2013 bonds issued: $17,670,000</td><td>2013 financial report</td></tr>
+<tr><th colspan="4" style="text-align:left">2014 (2)</th></tr>
+<tr><td>Jan. 27, 2014</td><td>Powder agreement</td><td>1.5% reinvestment fee covenant recorded (entry 2672941)</td><td>Draft agreement §7</td></tr>
+<tr><td>Oct. 1, 2014</td><td>Powder agreement</td><td>Covenant amended (entry 2704954)</td><td>Draft agreement §7</td></tr>
+<tr><th colspan="4" style="text-align:left">2015 (1)</th></tr>
+<tr><td>Jan. 14, 2015</td><td>Powder agreement</td><td>2015 development agreement recorded</td><td>Dec. 10 staff report</td></tr>
+<tr><th colspan="4" style="text-align:left">2017 (1)</th></tr>
+<tr><td>Jan. 1, 2017</td><td>County money</td><td>Summit Eden project area starts collecting tax increment (to 2036)</td><td>State RDA report</td></tr>
+<tr><th colspan="4" style="text-align:left">2019 (1)</th></tr>
+<tr><td>2019</td><td>Powder agreement</td><td>Agreement amendment</td><td>Dec. 10 staff report</td></tr>
+<tr><th colspan="4" style="text-align:left">2020 (3)</th></tr>
+<tr><td>Sept. 29, 2020</td><td>County money</td><td>Resolution 32-2020 creates the Summit Road Overlay District for snow removal</td><td>Commission minutes</td></tr>
+<tr><td>Nov. 2020</td><td>County money</td><td>Resolutions 40-2020 and 41-2020: up to $16.5 million in refunding bonds authorized</td><td>Commission minutes</td></tr>
+<tr><td>Dec. 15, 2020</td><td>County money</td><td>Resolution 44-2020: overlay tax of $125,000 for 2021</td><td>Commission minutes; Form PT-800</td></tr>
+<tr><th colspan="4" style="text-align:left">2022 (1)</th></tr>
+<tr><td>2022</td><td>Powder agreement</td><td>Agreement amendment (lets some plan changes be approved by staff)</td><td>Dec. 10 staff report</td></tr>
+<tr><th colspan="4" style="text-align:left">2023 (3)</th></tr>
+<tr><td>April 14, 2023</td><td>City formation</td><td>Sponsors file the Ogden Valley feasibility request with the proposed boundary</td><td>Feasibility study p. 5</td></tr>
+<tr><td>Dec. 2023</td><td>City formation</td><td>State feasibility study: Powder Mountain and Snowbasin outside, Nordic Valley inside</td><td>Feasibility study</td></tr>
+<tr><td>Dec. 2023</td><td>Roads and snow</td><td>County license lets Powder Mountain plow county roads at its own expense</td><td>Snow removal license</td></tr>
+<tr><th colspan="4" style="text-align:left">2024 (5)</th></tr>
+<tr><td>June 11, 2024</td><td>Roads and snow</td><td>Overlay tax total: $180,583</td><td>County tax rate summary</td></tr>
+<tr><td>Nov. 5, 2024</td><td>City formation</td><td>Voters approve incorporation, 2,927 to 1,597</td><td>Election results</td></tr>
+<tr><td>Nov. 19, 2024</td><td>Roads and snow</td><td>VAC 2024-01: end of Summit Pass Road to become a private right-of-way</td><td>Staff report</td></tr>
+<tr><td>Nov. 20, 2024</td><td>Nordic Valley</td><td>County creates three Nordic Village PIDs</td><td>County records</td></tr>
+<tr><td>Dec. 2024</td><td>Nordic Valley</td><td>County adopts the Nordic Village project area plan</td><td>County ordinance</td></tr>
+<tr><th colspan="4" style="text-align:left">2025 (2)</th></tr>
+<tr><td>June 2025</td><td>County money</td><td>Yearly state report: Powder Mountain project area received $1,131,185 that year</td><td>State RDA report</td></tr>
+<tr><td>Nov. 2025</td><td>Powder agreement</td><td>County notices on a Powder Mountain park-and-ride item list reasons for date changes</td><td>County notices</td></tr>
+<tr><th colspan="4" style="text-align:left">2026 (18)</th></tr>
+<tr><td>Jan. 2, 2026</td><td>City formation</td><td>Ogden Valley City's certificate issued</td><td>Lt. Governor's Office</td></tr>
+<tr><td>Feb. 10, 2026</td><td>Fire</td><td>Weber Fire District resolution on serving the Cache County side of the resort</td><td>Fire district resolution</td></tr>
+<tr><td>Feb. 26 and March 5, 2026</td><td>Huntsville</td><td>Powder Beach LLC parcels consolidated (about 2.4 acres)</td><td>Huntsville agendas</td></tr>
+<tr><td>April 2, 2026</td><td>Nordic Valley</td><td>Nordic Village participation agreement, up to $55 million</td><td>Participation agreement</td></tr>
+<tr><td>April 8, 2026</td><td>Powder agreement</td><td>Area A plan changes approved at staff level as "slight and inconsequential"</td><td>Administrative review</td></tr>
+<tr><td>Spring 2026</td><td>Powder agreement</td><td>Appeal BOA 2026-01 over enforcing the agreement</td><td>May 28 Appeal Authority packet</td></tr>
+<tr><td>June 16 and 18, 2026</td><td>Huntsville</td><td>Work sessions on the Powder Beach rezone and development agreement</td><td>Meeting summaries</td></tr>
+<tr><td>June 2026</td><td>County money</td><td>Yearly state report: project area received $1,386,553 that year</td><td>State RDA report</td></tr>
+<tr><td>July 28, 2026</td><td>Fire</td><td>County ordinance on Weber Fire serving the Cache County side</td><td>County ordinance</td></tr>
+<tr><td>Aug. 18, 2026</td><td>City formation</td><td>City council votes 3–2 for a conditional 512.6% property tax increase</td><td>City council</td></tr>
+<tr><td>Sept. 1, 2026</td><td>Powder agreement</td><td>Area B and Area C plan changes filed as administrative items</td><td>County filings</td></tr>
+<tr><td>Oct. 26, 2026</td><td>Roads and snow</td><td>Commission work session: fees, 40-acre Wolf Creek Canyon easement, road vacation</td><td>Work session minutes</td></tr>
+<tr><td>Nov. 25, 2026</td><td>Powder agreement</td><td>Notice of rescheduled hearing: Dec. 10</td><td>County notice</td></tr>
+<tr><td>Nov. 30, 2026</td><td>Roads and snow</td><td>Work session on a draft road deal paid from the overlay tax</td><td>Meeting summary</td></tr>
+<tr><td>Dec. 4, 2026</td><td>Roads and snow</td><td>County notice: petition to make Summit Pass (part) and Spring Park roads private</td><td>County notice</td></tr>
+<tr><td>Dec. 10, 2026</td><td>Powder agreement</td><td>Planning Commission hearing on the rewrite, 5 PM</td><td>County agenda</td></tr>
+<tr><td>Dec. 10, 2026</td><td>Huntsville</td><td>Huntsville hearing on the Powder Beach rezone, 6 PM</td><td>Huntsville notice</td></tr>
+<tr><td>Dec. 15, 2026</td><td>Roads and snow</td><td>County Commission hearing on making the roads private, 10 AM</td><td>County notice</td></tr>
+</table></div>
+</details>
+<div class="plain"><b class="lbl">In plain words</b>From 2013 to 2025, this page has 22 dated actions, spread over 13 years. In 2026 it has 18, starting after Ogden Valley City's certificate was issued on Jan. 2, 2026. The records do not say why the actions were timed this way.</div>
 <h2 id="s3">2015 agreement vs. the 2026 rewrite</h2>
 <p>These come from the county staff report's own summary of the changes (Dec. 10 packet, pages 66–67), checked against the draft agreement.</p>
 <div class="tablewrap"><table>
@@ -194,6 +316,77 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 <tr><td>Night lighting</td><td>Dark-sky rules</td><td>Night skiing at Sundown is the only exemption, until 10:30 PM</td></tr>
 </table></div>
 
+<h2 id="ski">Public skiing: what's in writing now vs. what the rewrite proposes</h2>
+<p class="small">Added Dec. 7, 2026. From the draft agreement's definitions (§4.4.2) and §4.4.9 "Public Ski Terrain" (Dec. 10 packet, pp. 78, 80–81), and the staff report (p. 67).</p>
+<div class="counter" aria-label="Public ski terrain numbers">
+<div><b>1,500</b><span>acres: the rewrite's minimum public ski terrain</span></div>
+<div><b>about 5,000</b><span>public skiable acres today (published reports, not county records)</span></div>
+<div><b>3,000+</b><span>private acres for Powder Haven members (published reports)</span></div>
+</div>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Now (2015 agreement)</th><th>Proposed (2026 rewrite)</th></tr>
+<tr><td>What does the agreement promise the public?</td><td>Staff: the existing agreement "does state that all recreation facilities will be available to the public, though some may be fee-based." Public access to all recreation facilities was one of the 2015 rezone promises.</td><td>At least <b>1,500 acres</b> of "Skiable Terrain" designated each ski season as "Public Ski Terrain." The 2015 promise of public access to all recreation facilities is not restated.</td></tr>
+<tr><td>Is it lift skiing, or hiking and backcountry?</td><td>Not defined by acreage.</td><td>Either. "Skiable Terrain" is terrain inside the ski area boundary that the developer designates for skiing, and "may be reached by lift, by hiking, or by snowcat." It includes groomed and ungroomed runs, glades, chutes and bowls. The acres are measured with the developer's own GIS data.</td></tr>
+<tr><td>Do you need a pass?</td><td>"Some may be fee-based."</td><td>Yes. Access goes to people "who buy or hold a Public Ski Product," defined as a lift-access ticket or pass sold to the public. The developer has "sole discretion" over price, product types, capacity limits, reservations and blackout dates. Only one public product must be offered each season.</td></tr>
+<tr><td>Where is the public terrain?</td><td>Not mapped by acreage.</td><td>The map is "for illustration only." The developer may move, reconfigure, expand or reduce it, for reasons including "resort economics," as long as 1,500 acres remain. No amendment needed. The county can ask for a map no more than once per season.</td></tr>
+<tr><td>When is it open?</td><td>Not set.</td><td>Season length, days and hours are "in the sole discretion of the Developer." Closures for snow, avalanche danger, ski patrol, lift outages, construction or legal reasons are not a breach.</td></tr>
+<tr><td>What does "fee-based" mean?</td><td>The phrase comes from the staff report's summary of the 2015 agreement (p. 67): recreation facilities available to the public, "though some may be fee-based." The 2015 agreement's page is not in the Dec. 10 packet, and we found no definition or limit on the fees.</td><td>Ski access: the developer has "sole discretion over pricing, product types, availability and terms of sale." Trails: "fee-free" public use June 1–Oct. 31. Art Loop Trails: the Powder Art Foundation "may restrict public access... at any time and for any reason," and if fee-free access is restricted they do not count toward the required trail miles.</td></tr>
+<tr><td>Summer trails (separate)</td><td>Trail locations and timelines (2019 amendment)</td><td>Fee-free public trails June 1–Oct. 31, open sunrise to sunset: 15 miles by Jan. 1, 2028; 35 miles by Jan. 1, 2030. "Non-Motorized Use" means hiking and bicycling, including Class 1 e-bikes (pedal-assist only). The developer may close, restrict, reroute or relocate trails for private property impacts, construction, public safety or wildlife; closed trails come off the required mileage and must be made up elsewhere. Trails above 6,500 feet are not expected to open before July 1. These are summer trails, not ski terrain.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Right now the agreement says all recreation is open to the public, some for a fee. The rewrite puts a floor of 1,500 acres on public skiing. Those acres can be hike-to or snowcat terrain, not only lift runs. You still need a ticket or pass, and the resort sets the price and the rules. Published reports put today's public side at about 5,000 acres, so 1,500 acres is about 30% of what's public now. The rewrite would let the public side shrink to that floor without coming back to the county.</div>
+<p class="small">Today's acreage figures come from news reports (KPCW, June 13, 2024; The Salt Lake Tribune, 2025; TownLift, Aug. 2026; SnowBrains, 2026), not from county records. Reported totals range from about 8,000 to 8,464 skiable acres.</p>
+
+<h2 id="gives">What the developer asks the county to give, and what it gives in return</h2>
+<p class="small">Added Dec. 7, 2026. From the staff report's summary of changes (pp. 66–67) and the draft agreement. "Kept" means it was already in the 2015 agreement or its amendments.</p>
+<div class="tablewrap"><table>
+<tr><th>The county would give</th><th>The developer would give</th></tr>
+<tr><td><ul>
+<li><b>Two public roads:</b> part of Summit Pass Road and all of Spring Park Road made private (§1.5, Exhibit C; County Commission hearing Dec. 15)</li>
+<li><b>Release from 2015 promises</b> not restated: about 98 deed-restricted seasonal workforce units, the Emergency Services Plan, employee transit, public access to all recreation facilities (§1.6.2)</li>
+<li><b>No required second public road.</b> The county "may not deny an application solely for lack of secondary access" if the developer follows its Wildfire Management Plan and has Fire District approval (§6.1)</li>
+<li><b>Employee transit dropped:</b> the perpetual employee transit commitment and five travel-demand reduction methods removed (§6.2, §6.4)</li>
+<li><b>A term with renewals:</b> to Dec. 31, 2046, renewing automatically to 2066; density rights kept after it ends (§1.7–1.8)</li>
+<li><b>More flexibility:</b> the 2015 master plan replaced by a new concept plan; the rule against moving density between areas removed (§1.6.3–1.6.4, §3)</li>
+<li><b>Default rules changed:</b> land no longer reverts to old zoning on default; instead a 30-day cure period and permit suspension (§10)</li>
+<li><b>Road payment (separate draft):</b> the county would pay Powder Mountain each year an amount equal to the prior year's Summit Road overlay tax, and Powder Mountain asked for one of the county's two snowblowers, free (Nov. 30, 2026 work session)</li>
+</ul></td>
+<td><ul>
+<li><b>Public ski terrain:</b> at least 1,500 acres each season, with the conditions above (§4.4.9). <i>New.</i></li>
+<li><b>Trails:</b> 15 miles of fee-free public trails by 2028, 35 miles by 2030, 30 trailhead parking spaces by July 1, 2030, and a yearly trails report. The developer may close or reroute trails for listed reasons (§4.4). <i>New numbers.</i></li>
+<li><b>Open space:</b> at least 60% of net developable acreage (2,459 of 4,098 acres); the 877-acre Wolf Creek conservation easement counts toward it (§4.3).</li>
+<li><b>Fire station</b> by Dec. 31, 2028; staff says one is under construction (§2.4).</li>
+<li><b>Workforce housing:</b> a report and 20 to 40 beds within 15 miles, before Phase 2 (after 1,477 units).</li>
+<li><b>Traffic studies:</b> at 1,477 units, and an SR 158 study the county can request at 400 building permits (§5.3, §6.2).</li>
+<li><b>Road upkeep:</b> plowing and maintaining the roads once they're private (with the county payment at left).</li>
+<li><b>Donations:</b> $1.55 million to the county as units sell. <i>Kept.</i></li>
+<li><b>Bond reserve:</b> $6,000 per permit, up to $720,000, for the 2013 bonds, later released back to the developer. <i>Kept.</i></li>
+<li><b>Buyer fee:</b> 1.5% paid by buyers to the resort's private master association. <i>Kept.</i></li>
+</ul></td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The county would hand over two roads, drop several 2015 promises, give up the second road requirement and lock in the deal to as late as 2066. In return the developer puts numbers on public skiing, trails and open space, builds the fire station it is already building, and adds a smaller worker-housing promise. The donations, the bond reserve and the buyer fee were already in the old deal.</div>
+
+<h3 id="density">"Moving density between areas," explained</h3>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>What the records show</th></tr>
+<tr><td>What is "density"?</td><td>The number of homes or units allowed. The total stays at 2,800 units.</td></tr>
+<tr><td>How did the 2015 agreement handle it?</td><td>Staff: the 2015 "Exhibit B Master Plan and Development Areas A–F, with fixed density per area," set how many units could go in each area. A rule kept units from being moved from one area to another (staff report, pp. 66–67).</td></tr>
+<tr><td>What does the rewrite do?</td><td>Staff: those areas are "replaced by a new Concept Development Plan (new Exhibit B) plus every approved plat, site plan or CUP," and "the rule against moving density between areas is gone."</td></tr>
+<tr><td>What counts as a small change that skips a new hearing?</td><td>Changing the type of housing within an area (for example, single-family to mixed use), and moving a land use up to 500 feet from where the plan shows it, are "slight and inconsequential" and "will not require amendment of this Agreement." The Planning Division Director decides whether a move is within 500 feet (§3.1.1–3.1.2, p. 76).</td></tr>
+<tr><td>What still needs a public process?</td><td>A change that is not "slight and inconsequential" goes through "the statutory process for legislative amendments to a development agreement" (§3.1.3).</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The total number of units doesn't change. What changes is where they can go. Under the 2015 deal, each area had its own number. Under the rewrite, those per-area numbers go away, and type changes or moves of up to 500 feet can be approved by county staff without a new hearing.</div>
+
+<h3 id="term">The term and renewals, step by step</h3>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>What the draft says (§1.7–1.8, p. 75)</th></tr>
+<tr><td>How long does it last?</td><td>From the day it is recorded "through December 31, 2046."</td></tr>
+<tr><td>What happens in 2046?</td><td>It "shall automatically renew for up to four additional five-year terms": to 2051, 2056, 2061 and 2066.</td></tr>
+<tr><td>How can it end sooner?</td><td>Either party sends written notice "no later than six months before the end of the then-current term" that it does not agree to renewal. For the county, that means a notice by June 30 of 2046, 2051, 2056 or 2061.</td></tr>
+<tr><td>What happens when it ends?</td><td>"The Developer shall retain its unit density rights" (2,800 units), and later development follows "the County's ordinances governing development in the applicable zone at the time an application is submitted."</td></tr>
+<tr><td>What did the 2015 agreement say?</td><td>Staff: "The 2015 DA had no end date."</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The deal runs at least 20 years and can roll over by itself for 20 more, to 2066, unless the county or the developer says no in writing six months before a renewal date. If it ends, the 2,800-unit limit still belongs to the developer, and new building would follow the county's rules at that time.</div>
+
 <h2 id="s4">The money: what the developer pays, what buyers pay, what the public carries</h2>
 <p>The draft agreement does not give a total cost for the developer or the public. Here is every money term it does contain.</p>
 <div class="tablewrap"><table>
@@ -206,6 +399,78 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 </table></div>
 <div class="plain"><b class="lbl">What we can't tell you yet</b>The amount and current status of the 2013 special assessment bonds are not in this packet. The dollar terms for Weber Fire's service to the Cache County side have not been posted. We'll add them as new data when we find them in the records.</div>
 
+<div class="plain" id="reserve"><b class="lbl">The $6,000 deposits, and why the money goes back to the developer</b>
+<ol class="steps">
+<li><b>What it is:</b> starting with the 51st home building permit in the 2013 assessment area, the developer pays $6,000 per permit, until 120 more permits are issued, $720,000 in total (draft §4.9.1–4.9.2).</li>
+<li><b>Where it goes:</b> the county forwards it to the bond trustee, the bank that manages the 2013 bonds, into a "Development Funded Reserve Account." The county must confirm at least once a year that it was deposited (§4.9.1).</li>
+<li><b>What it is for:</b> it "may only be used to make up shortfalls of debt service on the Series 2013 Bonds" (§4.9.3). It is an extra cushion, paid with the developer's own money, in case owners' yearly assessments don't cover a bond payment.</li>
+<li><b>Why it goes back:</b> the draft does not give the reason or the timing. It says the money "shall be released to Developer as provided in Section 5.4(e) of the Indenture," the bond contract, and that the deposits last only as long as the bond documents require (§4.9.3–4.9.4). That bond contract is not in the Dec. 10 packet, and we have not found it yet.</li>
+<li><b>How it differs from the county's pledge:</b> the 2013 bonds also have a reserve paid from bond money. The county pledged to refill that one from public sources if it is drawn down (2025 financial report). The $720,000 account is a separate one, paid by the developer.</li>
+</ol></div>
+<h2 id="simple">Snow removal, donations and the 1.5% buyer fee, made simple</h2>
+<p class="small">Added Dec. 7, 2026. From the draft agreement (packet pp. 81–82 and 85–86), county minutes and tax forms, the Dec. 2023 snow removal license, and Utah Code 57-1-46. Every step below is from a record. Where we have not found something, it says so.</p>
+
+<div class="key">
+<h3 style="margin-top:0">1. Snow removal: who plows, and who pays</h3>
+<ol class="steps">
+<li><b>The roads are county roads today.</b> The county's petition says it "currently owns and maintains" Summit Pass and Spring Park roads.</li>
+<li><b>Plowing up there costs far more.</b> In 2020 the county comptroller said it cost "over $50,000/mile" off Summit Road, compared with about $7,000 a mile elsewhere in unincorporated Ogden Valley.</li>
+<li><b>So owners up there pay an extra tax.</b> Since 2021, property owners in the Summit Road Overlay District pay a tax for snow removal on that road: $125,000 for 2021 and $180,583 in 2024.</li>
+<li><b>Powder Mountain already plows under a 2023 license.</b> In Dec. 2023 the county gave Powder Mountain a license to plow the county roads "at Powder Mountain's own" expense.</li>
+<li><b>The new draft deal changes who pays the resort.</b> At a Nov. 30, 2026 work session, commissioners discussed a 10-year road deal with a possible 10-year renewal. Powder Mountain would maintain the roads and be paid from the overlay tax. One county snowblower was discussed as part of the payment. Staff were told to revise it.</li>
+</ol>
+<div class="plain"><b class="lbl">In one sentence</b>The county would keep collecting the snow tax from owners up there and pass it to the resort to do the plowing. That money is not from the county's general fund. Minutes for the Nov. 30 session were not posted when this page was updated.</div>
+</div>
+
+<div class="key">
+<h3 style="margin-top:0">2. Donations: what the developer pays the county</h3>
+<ol class="steps">
+<li><b>The developer pays the county at five milestones.</b> Each payment is due when that unit is finished (it has a permanent certificate of occupancy) <i>and</i> sold.</li>
+<li><b>The schedule:</b>
+<div class="tablewrap"><table>
+<tr><th>Unit finished and sold</th><th>Donation</th><th>Running total</th></tr>
+<tr><td>1st</td><td>$100,000</td><td>$100,000</td></tr>
+<tr><td>100th</td><td>$100,000</td><td>$200,000</td></tr>
+<tr><td>1,000th</td><td>$350,000</td><td>$550,000</td></tr>
+<tr><td>2,000th</td><td>$500,000</td><td>$1,050,000</td></tr>
+<tr><td>2,800th</td><td>$500,000</td><td>$1,550,000</td></tr>
+</table></div></li>
+<li><b>The county decides how to spend it.</b> The money is to be used "solely for the benefit of the local community by purchasing and maintaining open lands or other community projects, as determined by the County."</li>
+<li><b>Land can count instead of cash, from the 1,000th unit on.</b> If the developer sets aside open space, public use space or conservation land, the county "will consider" counting its value instead of cash.</li>
+<li><b>If it isn't paid, permits can stop.</b> The county can refuse more building permits until the donation is received.</li>
+<li><b>If all 2,800 units are never built,</b> the last payments never come due. The total depends on how many units are built and sold.</li>
+</ol>
+<div class="plain"><b class="lbl">What we have not found</b>Whether the first two payments ($100,000 at unit 1 and $100,000 at unit 100, $200,000 together) have been made, when, and what the county spent them on. See "Where to check it yourself" below.</div>
+</div>
+
+<div class="key">
+<h3 style="margin-top:0">3. The 1.5% buyer fee: how it works</h3>
+<ol class="steps">
+<li><b>It is a fee written into the property records.</b> A "reinvestment fee covenant" was recorded with the Weber County Recorder on Jan. 27, 2014 (entry 2672941) and amended Oct. 1, 2014 (entry 2704954). The draft agreement keeps it in place.</li>
+<li><b>The buyer pays it, and it goes to the resort's master association,</b> the owners' association for the community. It does not go to the county.</li>
+<li><b>The amount is 1.5% of the purchase price.</b> Example: a home that sells for $2,000,000 owes $30,000. A $1,000,000 home owes $15,000.</li>
+<li><b>Most first sales don't pay it.</b> The fee does not apply to sales by the master developer or a neighborhood developer, "including without limitation all initial sales to end purchasers." So it mostly applies when an owner later resells.</li>
+<li><b>Other exceptions:</b> refinancing, foreclosures and bank sales after foreclosure, transfers to a close relative or family trust for estate planning, inheritance, and similar transfers that are not a sale to a buyer paying value.</li>
+<li><b>Selling a share counts too.</b> Selling a timeshare, fractional share or vacation club interest counts as a transfer. So does selling more than half of a company that owns a unit.</li>
+<li><b>State law usually caps these fees at 0.5%.</b> Utah Code 57-1-46 says a fee recorded on or after March 16, 2010 may not exceed .5% of the property's value "unless the burdened property is part of a large master planned development." The law defines that as at least 500 acres or 500 units with a commitment to fund, build or maintain certain things. The draft agreement does not say which part of the law the 1.5% relies on.</li>
+</ol>
+<div class="plain"><b class="lbl">What we have not found</b>How much the 1.5% fee has collected so far, and what the master association spends it on. The draft agreement does not say. The association is private, so its books are not public county records.</div>
+</div>
+
+<h3 id="checkit">Where to check it yourself</h3>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Where the record is</th><th>Who to ask</th></tr>
+<tr><td>Have the first two donations ($200,000) been paid? When, and what was the money spent on?</td><td>Weber County budget and annual financial reports (the county's Transparency page, for example the <a href="https://www.webercountyutah.gov/Transparency/CAFR/Weber%20County%20UT%20CAFR%202012.pdf">2012 report</a>); county revenue and spending on Utah's public finance website, <a href="https://transparent.utah.gov/">transparent.utah.gov</a>; County Commission agendas and minutes</td><td>Weber County Clerk/Auditor; Weber County Commission</td></tr>
+<tr><td>Has the 100th unit been finished and sold?</td><td>Building permits and certificates of occupancy at Powder Mountain</td><td>Weber County Community Development (Planning and Building)</td></tr>
+<tr><td>When does the $720,000 developer reserve go back to the developer?</td><td>The 2013 bond indenture, Section 5.4(e), and the bonds' official statement; public bond documents are posted on the national municipal bond site, <a href="https://emma.msrb.org/">EMMA</a></td><td>Weber County Clerk/Auditor</td></tr>
+<tr><td>What exactly does the 1.5% covenant say?</td><td>The recorded covenant, entry 2672941 (Jan. 27, 2014) and amendment entry 2704954 (Oct. 1, 2014); the draft agreement, §7 (<a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Packet_Scanned.pdf">Dec. 10 packet</a>, pp. 85–86)</td><td>Weber County Recorder's Office</td></tr>
+<tr><td>How much has the 1.5% fee collected, and how is it spent?</td><td>The master association's own budget and financial statements (private)</td><td>Powder Mountain's master association</td></tr>
+<tr><td>How much does the snow tax bring in each year?</td><td>County tax rate forms, for example the <a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20%20Rpt%20800%202021%20Tax%20Rates.pdf">2021 Form PT-800</a>, and the yearly tax rate summary</td><td>Weber County Clerk/Auditor</td></tr>
+<tr><td>What does Powder Mountain's plowing license allow now?</td><td><a href="https://www.webercountyutah.gov/commission/documents/uploads/G9License%20for%20Summit--snow%20removal%20(20231208).pdf">Snow removal license, Dec. 2023</a></td><td>Weber County Commission</td></tr>
+<tr><td>What did commissioners decide about the road deal on Nov. 30?</td><td>Commission work session minutes, once posted</td><td>Weber County Commission</td></tr>
+<tr><td>Which part of state law allows a 1.5% fee here?</td><td><a href="https://le.utah.gov/xcode/Title57/Chapter1/C57-1-S46_2026050620260506.pdf">Utah Code 57-1-46</a></td><td>Weber County Commission; Planning Commission</td></tr>
+</table></div>
+
 <h2 id="s5">The roads: Summit Pass and Spring Park</h2>
 <p>The county's 351-page petition, from its Community Development Department, says Weber County "currently owns and maintains" both roads. It proposes vacating all of Spring Park Road and part of Summit Pass Road. The public part of Summit Pass Road from about Highway 158 to east of the Hidden Lake parking lot stays public. The petition says a road maintenance agreement with Powder Mountain "will be in place prior to recording a vacation ordinance" and that access to the public trails will continue. The reason it gives: Spring Park is reached through private roads, and Summit Pass already continues east as a private road through the Shelter Hill development. In the copy posted online, the director's signature and date lines are blank.</p>
 <p>The rewrite says the developer "agrees to accept the proposed vacation" of the Summit Pass and Spring Park public rights-of-way. On Dec. 4, the county posted that it "has petitioned the Weber County Commission to vacate a portion of Summit Pass Road and all of Spring Park Road, so that these areas may be dedicated as private roadways, with appropriate access and utility easements to remain in place." The notice says a property owner's signature "is not required for the vacation to take effect."</p>
@@ -215,6 +480,231 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 
 <h3>The 40 acres at Wolf Creek Canyon</h3>
 <p>The Oct. 26 work session minutes describe county property of about 40 acres at Wolf Creek Canyon. Commissioners discussed whether an easement there should be for avalanche control only or allow broader ski area operations. They decided the county attorney's office (Courtlan Erickson) would draft an avalanche-control easement "while leaving room for future expansion," and research other ski resort easements and special use permits. We have not found a draft or signed easement in the records yet.</p>
+<h3 id="roadmoney">Who has paid for the roads: the 2013 bonds and the overlay tax</h3>
+<p class="small">Added Dec. 7, 2026, from county minutes, resolutions and tax forms.</p>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>What the record shows</th></tr>
+<tr><td>March 26, 2013</td><td>Commission minutes, MOU with Summit Mountain Holding Group: the county will issue bonds, and "the bond funds will pay for construction of public roads and expansion of publicly owned water and sewer infrastructure." The MOU also "provides the opportunity to create a community development project area plan" using part of the new property tax as a reserve.</td></tr>
+<tr><td>Aug. 20, 2013</td><td>Resolution 21-2013: Series 2013 special assessment bonds (Summit Mountain Assessment Area), "not to exceed $17,935,000," for road, culinary water and sewer improvements. The Standard-Examiner reported the bond at $17.6 million, to be paid by Summit over 20 years starting in 2016.</td></tr>
+<tr><td>2020</td><td>A parameters resolution authorized up to $14,000,000 in Series 2020 special assessment refunding bonds to refund all or part of the 2013 bonds.</td></tr>
+<tr><td>Sept. 29, 2020</td><td>Resolution 32-2020 created the Summit Road Overlay District. The county comptroller said snow removal costs about $1,000 a mile in the lower valley, about $7,000 a mile in unincorporated Ogden Valley, and "over $50,000/mile" off Summit Road. He said valley landowners had been "subsidizing these costs," and the new tax "will help cover snow removal costs just for that road." Vote: 3–0.</td></tr>
+<tr><td>Dec. 15, 2020</td><td>Resolution 44-2020 adopted the overlay district tax for 2021: <b>$125,000</b> for municipal-type services (state Form PT-800).</td></tr>
+<tr><td>June 11, 2024</td><td>County tax rate summary: Summit Road Overlay District, <b>$180,583</b> total revenue.</td></tr>
+<tr><td>Nov. 30, 2026</td><td>Commission work session on a draft 10-year road maintenance agreement with a possible 10-year renewal: Powder Mountain would maintain the roads, paid from Summit Road Overlay District tax proceeds, and one county snowblower was discussed as part of the payment. Staff were told to revise it. Minutes were not yet posted when this page was updated.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The 2013 bonds paid for the roads, water and sewer up top, and property owners in that area repay them, not the general public. Since 2021, owners up there also pay an extra tax for snow removal, because the county said plowing there cost far more than anywhere else. Under the draft road deal, that tax money would go to the resort to do the plowing once the roads are private.</div>
+
+<h3 id="publicmoney">Public money and public obligations since 2013</h3>
+<p class="small">Added Dec. 7, 2026. Every line is a figure from a county record, or is marked "not found" where we have not found the figure.</p>
+<div class="key"><b>How many companies has Weber County issued special assessment bonds for?</b> One. The county's 2025 Annual Comprehensive Financial Report lists a single special assessment bond issue: the 2013 bonds for the Summit Mountain Assessment Area at Powder Mountain. The county set up its Special Assessment Bond Fund in 2013 for these bonds (2017 financial report).</div>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>Record</th><th>Amount</th><th>Who pays</th><th>Status</th></tr>
+<tr><td>March 2013</td><td>MOU: the county "agreed to create a special assessment area and issue approximately $22.5 million of special assessment bonds for public improvements on property owned by Summit" (2012 financial report)</td><td>About $22.5 million planned</td><td>—</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Sept. 17, 2013</td><td>Series 2013 special assessment bonds, "to install public road, water, and sewer infrastructure on private property adjacent to Powder Mountain Ski Resort" (2013 financial report); 5% to 5.75%, due Jan. 15, 2033</td><td>$17,670,000</td><td>Owners of property in the assessment area, through yearly assessments</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Nov. 2020</td><td>Resolutions 40-2020 and 41-2020 authorized up to $16.5 million in refunding bonds; the county's advisor estimated $1.2 million or more in savings. The 2025 financial report lists only the 2013 bonds.</td><td>Up to $16,500,000 authorized</td><td>—</td><td><span class="tag open">Whether issued: not found</span></td></tr>
+<tr><td>End of 2024</td><td>Special assessment bonds outstanding (2025 financial report)</td><td>$10,060,000</td><td>Assessment area owners</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>End of 2025</td><td>Special assessment bonds outstanding (2025 financial report)</td><td>$8,915,000</td><td>Assessment area owners</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Ongoing to 2033</td><td>County pledge: if assessments and foreclosures fall short and the reserves are drawn, the county pledges to refill the bond-funded reserve from a General Fund appropriation, general obligation bonds (with voter approval), other funds, or a property tax of up to .0002 per dollar of taxable value. The pledge is "legally binding as long as any of the 2013 Special Assessment bonds remain outstanding."</td><td>Up to the reserve amount</td><td>Countywide, only if triggered</td><td><span class="tag doc">Documented</span> (no draw found)</td></tr>
+<tr><td>2017–2036</td><td>Summit Eden Powder Mountain Community Development Project (Weber County Redevelopment Agency). The Commission hired Bonneville Research in 2013 (C2013-147); collection began in 2017.</td><td>$77,722,014 authorized; $7,456,159 received through the 2025 report ($1,386,553 that year)</td><td>Weber County (75% of its new tax in the area) and Weber School District (50%)</td><td><span class="tag doc">Documented</span> (state RDA reports)</td></tr>
+<tr><td>Before 2021</td><td>County plowing of Summit roads before the overlay tax; the county said the cost was "over $50,000/mile" (Sept. 29, 2020)</td><td>Yearly total not found</td><td>County municipal services fund</td><td><span class="tag open">Total not found</span></td></tr>
+<tr><td>2021 on</td><td>Summit Road Overlay District tax</td><td>$125,000 (2021); $180,583 (2024)</td><td>Owners in the overlay district</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Dec. 2023</td><td>License letting Powder Mountain plow the county roads "at Powder Mountain's own" expense</td><td>—</td><td>Powder Mountain</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Nov. 19, 2024</td><td>VAC 2024-01: ordinance to vacate the end of Summit Pass Road, to be re-dedicated as a private right-of-way</td><td>No value stated</td><td>—</td><td><span class="tag doc">Documented</span></td></tr>
+<tr><td>Before July 2026</td><td>Weber Fire service to the Cache County side; pay terms not posted</td><td>Not found</td><td>—</td><td><span class="tag open">Amount not found</span></td></tr>
+<tr><td>Proposed (Dec. 15)</td><td>Vacate 12.753 acres of Summit Pass and Spring Park road right-of-way (county petition, Exhibit A)</td><td>No value stated</td><td>—</td><td><span class="tag open">Pending vote</span></td></tr>
+<tr><td>Proposed (draft)</td><td>Road maintenance agreement: payment from overlay tax proceeds to Powder Mountain; one county snowblower discussed (Nov. 30, 2026 work session)</td><td>About equal to the overlay tax ($180,583 in 2024); snowblower value not stated</td><td>Overlay district owners' tax</td><td><span class="tag open">Draft</span></td></tr>
+<tr><td>As units sell</td><td>Developer donations to the county (kept from 2015)</td><td>$1.55 million total; amount paid so far not found</td><td>Developer</td><td><span class="tag open">Paid to date: not found</span></td></tr>
+</table></div>
+<p class="small">Other county-created districts in Weber County have their own bonds, which are not county debt. Examples in Hive records: the Sage Creek Infrastructure Financing District ($8,155,000 special assessment bonds, Dec. 27, 2024) and the Nordic Village public infrastructure districts (up to $80 million in bonding authority).</p>
+
+<div class="plain" id="pledge"><b class="lbl">The county's backup pledge: why, and how much</b>
+<ol class="steps">
+<li><b>What it says:</b> if owners stop paying, foreclosures don't cover it and the bond reserve is drawn down, the county pledges to refill that reserve from a General Fund appropriation, general obligation bonds (with voter approval), other funds, or a property tax of up to .0002 per dollar of taxable value (2025 financial report, Note 9.D).</li>
+<li><b>Why it lasts until the bonds are paid:</b> the report says the pledge is "legally binding as long as any of the 2013 Special Assessment bonds remain outstanding." The last bonds are due Jan. 15, 2033.</li>
+<li><b>Why the county made the pledge:</b> the records we have found do not state a reason. The 2013 minutes and resolutions and the bond documents are where it would be written.</li>
+<li><b>How much the tax could be, per home:</b> a primary home in Utah is taxed on 55% of its market value. At the .0002 limit, a $500,000 home ($275,000 taxable) would pay up to $55 a year. A $300,000 home would pay up to $33. A second home or business is taxed on 100% of its value, so a $500,000 second home would pay up to $100. <i>Our arithmetic on the .0002 limit.</i></li>
+<li><b>How much countywide:</b> the county's 2024 tax rate summary (Form PT-693) lists a general operations rate of .001185 raising $38,164,289. That works out to about $32 billion in taxable value. At .0002, that's up to about $6.4 million a year countywide. For comparison, .0002 is about one-sixth of the county's 2024 general operations rate. <i>Our arithmetic on the county's figures.</i></li>
+<li><b>The ceiling is lower than that:</b> the pledge only covers refilling the reserve, so the most it could ever cost is the reserve amount. The reserve's dollar amount is not found yet.</li>
+<li><b>Has it been used?</b> We found no record of the reserve being drawn or the pledge being used.</li>
+</ol>
+<p class="small">Sources: 2025 Annual Comprehensive Financial Report, Note 9.D; <a href="https://webercountyutah.gov/commission/documents/uploads/H4%20%20Form%20693%20Tax%20Rate%20Summary%20for%20Commission.pdf">Weber County 2024 Form PT-693 tax rate summary</a>; Weber County valuation notices (primary residences taxed at 55% of market value).</p></div>
+<h3 id="normal">Is this normal? Public financing for resort areas in Utah</h3>
+<p class="small">Added Dec. 7, 2026. Figures as reported in each record.</p>
+<div class="tablewrap"><table>
+<tr><th>Place</th><th>Who issued or approved it</th><th>What the record shows</th><th>Source</th></tr>
+<tr><td>Powder Mountain (Summit Mountain Assessment Area), Weber County</td><td>Weber County</td><td>$17,670,000 in special assessment bonds (2013). The only special assessment bond issue in the county's 2025 financial report, with a county pledge to refill the reserve.</td><td>Weber County 2013 and 2025 financial reports</td></tr>
+<tr><td>Black Rock Mountain Resort, Wasatch County</td><td>Black Rock Mountain Resort Public Infrastructure District</td><td>Designated the "Black Rock Mountain Resort Assessment Area" under the Assessment Area Act (Dec. 16, 2024). Amount not in the excerpt we read.</td><td><a href="https://www.utah.gov/pmn/files/1212427.pdf">Designation resolution</a></td></tr>
+<tr><td>Mayflower Mountain Resort, Wasatch County</td><td>MIDA (state authority) and its MIDA Mountain Village Public Infrastructure District</td><td>About $200 million in assessment bonds issued through the district by June 2021, plus tax increment bonds expected to total $250 million over 30 years.</td><td><a href="https://www.kpcw.org/local-news/2021-06-04/construction-of-mayflower-mountain-resorts-first-major-hotel-to-begin-in-fall-2021">KPCW, June 4, 2021</a></td></tr>
+<tr><td>Deer Valley East Village, Wasatch County</td><td>MIDA</td><td>A $450 million bond approved in 2026 that developers can use for amenities; the Salt Lake Tribune reported lawmakers may review the plan.</td><td><a href="https://www.sltrib.com/news/environment/2026/12/04/under-pressure-mida-pauses/">Salt Lake Tribune, Dec. 4, 2026</a></td></tr>
+<tr><td>Brian Head (town), Iron County</td><td>Town of Brian Head</td><td>Special assessment bonds of up to $777,273 (Unit 3) and up to $323,437 (Elk Drive), 2026, for neighborhood improvements.</td><td><a href="https://www.utah.gov/pmn/files/1423843.pdf">Town Council agenda</a></td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Weber County has used special assessment bonds once, for Powder Mountain. Elsewhere in Utah the same tools, assessment areas, PIDs and tax increment, are used for resort areas, often in much larger amounts and often through the state's MIDA authority rather than a county.</div>
+<h2 id="homecost">What it could cost a homeowner: tax increases over 20 to 40 years</h2>
+<p class="small">Added Dec. 7, 2026. Tax rates are from Weber County's valuation notices for a parcel in the Nordic Valley area (tax area 36 in 2024–2025, tax area 600, Ogden Valley City, in 2026) and the county's combined notices of proposed tax increases. <b>Every dollar figure below is our arithmetic on those rates. These are projections, not predictions.</b></p>
+<h3>Step 1: the tax increases on record</h3>
+<div class="tablewrap"><table>
+<tr><th>Year</th><th>Taxing entity</th><th>What the notice shows</th><th>Source</th></tr>
+<tr><td>2025</td><td>Weber School District</td><td>Proposed rate .002791 to .003398, a 21.75% increase; on the district's $524,000 average home, $804.37 to $979.30. The district would receive an additional $14,754,578 a year.</td><td><a href="https://www.webercountyutah.gov/valnotice/2025/22-402-0006.pdf">2025 notice</a>; <a href="https://www.webercountyutah.gov/Clerk_Auditor/documents/fy-combined-ad-2025.pdf">2025 combined notice</a></td></tr>
+<tr><td>2026</td><td>Weber Fire District</td><td>Rate .001065 to .001301, a 22.16% increase (hearing held Nov. 2025).</td><td><a href="https://www.webercountyutah.gov/valnotice/2026/22-402-0006.pdf">2026 notice</a></td></tr>
+<tr><td>2026</td><td>Weber Area 911</td><td>Rate .000159 to .000166, a 4.4% increase.</td><td><a href="https://www.webercountyutah.gov/valnotice/2026/22-402-0006.pdf">2026 notice</a></td></tr>
+<tr><td>2026</td><td>Weber Basin Water</td><td>Rate .000187 to .000200, a 6.95% increase.</td><td><a href="https://www.webercountyutah.gov/valnotice/2026/22-402-0006.pdf">2026 notice</a></td></tr>
+<tr><td>2026</td><td>Ogden Valley City</td><td>On the city's $1,222,000 average home, $104.85 to $640.51, a 512.61% increase. The council voted 3–2 for it on Aug. 18, 2026 as a conditional increase; the city is in court with the Tax Commission.</td><td><a href="https://ogdenvalley.gov/wp-content/uploads/2026/07/WeberCountyCombinedAd2026.pdf">2026 combined notice</a>; our case page GC 002</td></tr>
+<tr><td>2026</td><td>Weber County (its own levy)</td><td>No increase: .001161 to .001137.</td><td><a href="https://www.webercountyutah.gov/valnotice/2026/22-402-0006.pdf">2026 notice</a></td></tr>
+</table></div>
+<h3>Step 2: the whole tax rate for this area, year by year</h3>
+<div class="tablewrap"><table>
+<tr><th>Year</th><th>Total rate</th><th>Tax on a $1,222,000 home you live in (taxable $672,100)</th><th>Tax on a $500,000 home you live in (taxable $275,000)</th></tr>
+<tr><td>2023</td><td>.009577</td><td>$6,437</td><td>$2,634</td></tr>
+<tr><td>2024</td><td>.009454</td><td>$6,354</td><td>$2,600</td></tr>
+<tr><td>2025</td><td>.009644</td><td>$6,482</td><td>$2,652</td></tr>
+<tr><td>2026 (as proposed)</td><td>.009904</td><td>$6,656</td><td>$2,724</td></tr>
+<tr><td>2026 with the city increase</td><td>.010701</td><td>$7,192</td><td>$2,943</td></tr>
+</table></div>
+<p class="small">The home's value is held the same in every year, so the table shows only the effect of the rates. A primary home in Utah is taxed on 55% of its market value. Rates are from the county notices; the 2026 city rate is worked out from the combined notice ($640.51 on $672,100 taxable).</p>
+<h3>Step 3: two ways to project it</h3>
+<div class="tablewrap"><table>
+<tr><th>Way</th><th>What it assumes</th><th>$1,222,000 home</th><th>$500,000 home</th></tr>
+<tr><td><b>A. Flat</b></td><td>The 2025 and 2026 increases stay, and nothing else changes.</td><td>About $977 more a year. $19,531 over 20 years; $39,062 over 40 years.</td><td>About $400 more a year. $7,991 over 20 years; $15,983 over 40 years.</td></tr>
+<tr><td><b>B. Same speed, without the city increase</b></td><td>The whole rate keeps rising at its 2023–2026 average, 1.13% a year.</td><td>Bill of about $8,234 in year 20 and $10,299 in year 40. Extra paid compared with the 2025 bill: about $18,737 over 20 years; $74,695 over 40.</td><td>Bill of about $3,369 in year 20 and $4,214 in year 40. Extra: about $7,667 over 20 years; $30,563 over 40.</td></tr>
+<tr><td><b>B. Same speed, with the city increase</b></td><td>The whole rate keeps rising at its 2023–2026 average including the city increase, 3.77% a year.</td><td>Bill of about $14,524 in year 20 and $30,436 in year 40. Extra: about $79,458 over 20 years; $387,990 over 40.</td><td>Bill of about $5,943 in year 20 and $12,453 in year 40. Extra: about $32,512 over 20 years; $158,752 over 40.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">Why these are only projections</b>Utah's Truth in Taxation law sets each entity's rate from its budget each year, so rates go down when values rise unless the entity holds a hearing to raise its budget. Real bills also change with the home's value. The Ogden Valley City increase depends on the court case. Way B repeats three years of history for decades, which may not happen.</div>
+<h3>Step 4: the same years, side by side with the project-area money</h3>
+<div class="tablewrap"><table>
+<tr><th>Year (report)</th><th>Tax increases on record</th><th>Tax increment sent to the Powder Mountain project area</th></tr>
+<tr><td>2024 report</td><td>—</td><td>$1,131,185 total: Weber County $382,030; Weber School District $749,155</td></tr>
+<tr><td>2025 report</td><td>Weber School District: up to $14,754,578 more a year (2025 notice)</td><td>$1,386,553 total: Weber County $484,875; Weber School District $901,678</td></tr>
+<tr><td>2026</td><td>Weber Fire District 22.16%; Ogden Valley City 512.61% (conditional)</td><td>Not yet reported. Nordic Village: half of fire, school and water new tax from the project area, for up to 15 years starting by 2029</td></tr>
+</table></div>
+<p class="small">The records do not say the increases were made because of the project areas. They are shown side by side by year. Owners pay their full tax bill; the agreed share for the agreed years is then allocated to the project area instead of each entity's budget.</p>
+<h3>Step 5: PID charges, for homes inside the Nordic Village PIDs</h3>
+<p>The three Nordic Village public infrastructure districts can borrow up to $240 million, repaid by a property tax capped at $500 per $100,000 of taxable value (.005), on property inside the districts only. Homes outside the PIDs do not pay it. The dollar amount changes with the home's value.</p>
+<div class="tablewrap"><table>
+<tr><th>Home value</th><th>Most per year, second home (taxed on 100%)</th><th>Most per year, home you live in (taxed on 55%)</th><th>Second home over 30 years at today's value</th></tr>
+<tr><td>$500,000</td><td>$2,500</td><td>$1,375</td><td>$75,000</td></tr>
+<tr><td>$1,000,000</td><td>$5,000</td><td>$2,750</td><td>$150,000</td></tr>
+<tr><td>$1,222,000</td><td>$6,110</td><td>$3,361</td><td>$183,300</td></tr>
+<tr><td>$1,500,000</td><td>$7,500</td><td>$4,125</td><td>$225,000</td></tr>
+</table></div>
+<p class="small">Cap from KSL TV's report on the PID creation (Nov. 2024), cited on our fire district case page. The actual yearly PID rate may be lower than the cap. If a home's value rises, the PID charge rises with it, up to the cap rate.</p>
+<h3 id="onehouse">Step 6: one house, all in: inside a PID vs. outside</h3>
+<p class="small">Our arithmetic: the 2026 proposed rate for this area (.009904) plus the Nordic Village PID cap (.005). Value held at today's amount. The real PID rate may be lower than the cap.</p>
+<div class="tablewrap"><table>
+<tr><th>The house</th><th>Regular property tax a year</th><th>PID charge a year (at the cap)</th><th>Total a year</th><th>Total over 30 years (flat)</th></tr>
+<tr><td>$500,000, you live in it, outside a PID</td><td>$2,724</td><td>$0</td><td><b>$2,724</b></td><td>$81,720</td></tr>
+<tr><td>$500,000, you live in it, inside a Nordic Village PID</td><td>$2,724</td><td>$1,375</td><td><b>$4,099</b></td><td>$122,970</td></tr>
+<tr><td>$1,222,000, you live in it, outside a PID</td><td>$6,656</td><td>$0</td><td><b>$6,656</b></td><td>$199,680</td></tr>
+<tr><td>$1,222,000, you live in it, inside a Nordic Village PID</td><td>$6,656</td><td>$3,361</td><td><b>$10,017</b></td><td>$300,510</td></tr>
+<tr><td>$1,222,000 second home, inside a Nordic Village PID</td><td>$12,103</td><td>$6,110</td><td><b>$18,213</b></td><td>$546,390</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Inside a Nordic Village PID, a home you live in could pay about 50% more a year than the same home outside it, at the cap. That is on top of the rate increases above, which reach every home in the area, inside a PID or not.</div>
+
+<h3 id="whoasks">Step 7: which of these steps needed a public vote?</h3>
+<div class="tablewrap"><table>
+<tr><th>Step</th><th>Law</th><th>What the public gets</th><th>Public vote?</th></tr>
+<tr><td>Raising a property tax rate</td><td>Utah Code 59-2-919 (Truth in Taxation)</td><td>A mailed notice and a public hearing before the vote by the entity's board.</td><td>No</td></tr>
+<tr><td>Creating a PID (Nordic Village, Nov. 20, 2024)</td><td>Utah Code Title 17D, Chapter 4</td><td>The district is created by the county on the consent of the property owners inside it.</td><td>No countywide vote</td></tr>
+<tr><td>A tax increment project area (Summit Eden; Nordic Village)</td><td>Utah Code Title 17C</td><td>A public hearing on the project area plan; each taxing entity's board approves its share.</td><td>No</td></tr>
+<tr><td>Special assessment bonds (2013)</td><td>Utah Code Title 11, Chapter 42</td><td>Notice, a protest period and a hearing for owners inside the area.</td><td>No countywide vote</td></tr>
+<tr><td>Development agreement rewrite; road vacation</td><td>County land use code</td><td>Public hearings (Dec. 10 and Dec. 15, 2026).</td><td>No</td></tr>
+<tr><td>General obligation bonds (one option in the county's 2013 bond pledge)</td><td>Utah Constitution and Utah Code 11-14</td><td>An election.</td><td><b>Yes</b></td></tr>
+</table></div>
+<p class="small">"Public vote" means an election where residents decide. A public hearing lets residents speak; the board still decides. Whether the Nordic Village PIDs' creation included a waiver of the protest period, as the Hive found in two other Weber County districts, is not yet confirmed; see the questions below.</p>
+<h2 id="housing">Housing promises: what each record says</h2>
+<div class="tablewrap"><table>
+<tr><th>Record</th><th>Powder Mountain</th><th>Nordic Village</th></tr>
+<tr><td>Original approvals</td><td>2013 rezone coverage: the rezone "allows for a golf course, affordable housing for employees and other development" (Standard-Examiner, April 2013, as quoted by Ogden Valley Utah Forum). 2015 rezone commitments: about 98 deed-restricted seasonal workforce housing units (staff report, p. 66).</td><td>Project area plan (Dec. 2024): the agency keeps 10% of the increment for housing.</td></tr>
+<tr><td>Proposed now</td><td>The 98 units are not restated. Before Phase 2 (after 1,477 units): a Resort Workforce Housing Report and "a minimum of 20, and up to 40, workforce housing beds within 15 miles." Workforce units do not count toward density.</td><td>10% housing share continues under the April 2, 2026 agreement (up to $55 million total increment).</td></tr>
+<tr><td>Money set aside so far</td><td>State RDA report: "Affordable Housing Funds: $0.00" for the Summit Eden project area (2024 and 2025 reports).</td><td>None yet; collection starts by 2029.</td></tr>
+<tr><td>Units built so far</td><td>Not found in the records reviewed.</td><td>Not found in the records reviewed. Employee housing counts in earlier project presentations are still being checked.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>Powder Mountain's 2015 deal listed about 98 worker housing units. The rewrite drops them and promises 20 to 40 worker beds within 15 miles, but only before the second phase. The state report shows $0 set aside for affordable housing in Powder Mountain's tax increment area so far. Nordic Village's plan sets aside 10% of its tax increment for housing once collection starts.</div>
+
+<h2 id="tworesorts">Two resorts, side by side: questions, and what the records answer</h2>
+<p class="small">Added Dec. 7, 2026. Powder Mountain figures are from the Weber County Redevelopment Agency's yearly reports to the state (filed June 2025 and June 2026). Nordic Village figures are from the county's project area plan and the April 2, 2026 participation agreement. Powder Mountain is outside Ogden Valley City, in unincorporated Weber County. For Nordic Village, KSL reported that the city boundary takes in Nordic Valley's main lodge and the proposed village area; the April 2, 2026 participation agreement describes the project area as "in unincorporated Weber County." See <a href="#boundary">How the city boundary was set</a>. Where a figure is our arithmetic on the record's numbers, it says so.</p>
+<div class="counter" aria-label="Powder Mountain tax increment">
+<div><b>$77.7 million</b><span>tax increment authorized for the Powder Mountain project area, 2017–2036</span></div>
+<div><b>$7,456,159</b><span>received by the project area through the latest yearly report</span></div>
+<div><b>$901,678</b><span>Weber School District's share in the latest year</span></div>
+</div>
+
+<figure style="margin:16px 0">
+<div class="mbars" role="img" aria-label="Powder Mountain project area: tax increment authorized compared with received so far">
+<div class="mb-title">Powder Mountain project area: authorized vs. received</div>
+<div class="mb-row"><div class="mb-lab">Authorized, 2017–2036: <b>$77,722,014</b></div><div class="mb-line"><span class="mb-bar" style="width:100.00%;background:var(--blue)"></span></div></div>
+<div class="mb-row"><div class="mb-lab">Received through the 2025 report: <b>$7,456,159</b></div><div class="mb-line"><span class="mb-bar" style="width:9.59%;background:var(--navy)"></span></div></div>
+<div class="mb-row"><div class="mb-lab">Latest year: Weber County's share: <b>$484,875</b></div><div class="mb-line"><span class="mb-bar" style="width:0.80%;background:var(--navy)"></span></div></div>
+<div class="mb-row"><div class="mb-lab">Latest year: Weber School District's share: <b>$901,678</b></div><div class="mb-line"><span class="mb-bar" style="width:1.16%;background:var(--navy)"></span></div></div>
+</div>
+<figcaption class="small">Bars are drawn to scale. Source: Utah GOED RDA yearly reports, Summit Eden Powder Mountain Community Development Project (2025 report).</figcaption>
+</figure>
+<p><b>How the money moves</b> (for both project areas):</p>
+<pre class="mermaid">
+flowchart TD
+A["Property owners in the project area<br>pay their full tax bill"] --> B["County treasurer<br>collects it"]
+B --> C["Tax on the starting value (base year)<br>goes to each taxing entity's budget"]
+B --> D["Tax on the growth since the base year<br>(the increment)"]
+D --> E["Agreed share, for the agreed years<br>Powder Mountain: county 75%, school district 50%<br>Nordic Village: county 75%; school, fire, water 50%"]
+D --> F["The rest of the growth<br>goes to each entity's budget"]
+E --> G["Redevelopment / reinvestment agency<br>for the project area"]
+G --> H["Project costs<br>(roads, water, sewer, other approved items)"]
+</pre>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>Powder Mountain (Summit Eden)</th><th>Nordic Village</th></tr>
+<tr><td>Does the resort area have a tax increment project area?</td><td>Yes: the "Summit Eden Powder Mountain Community Development Project," run by the Weber County Redevelopment Agency</td><td>Yes: the Nordic Village Community Reinvestment Project Area, about 512 acres; plan adopted December 2024</td></tr>
+<tr><td>Which taxing entities send part of their new property tax to it?</td><td>Weber County (75%) and Weber School District (50%)</td><td>Weber County (75%), Weber School District (50%), Weber Fire District (50%), Weber Basin Water Conservancy District (50%)</td></tr>
+<tr><td>For how long?</td><td>Collection Jan. 1, 2017 to Dec. 31, 2036 (20 years)</td><td>Up to 15 years, starting no later than Jan. 1, 2029</td></tr>
+<tr><td>How much is authorized?</td><td>$77,722,014 total: Weber County $31,909,199; Weber School District $45,812,815</td><td>Up to $55,000,000. The plan's tables project $48,024,217 in new tax over 15 years.</td></tr>
+<tr><td>How much has gone to the project so far?</td><td>$7,456,159 through the 2025 report. Latest year $1,386,553: Weber County $484,875 and Weber School District $901,678. Year before $1,131,185: county $382,030 and school district $749,155.</td><td>None yet; collection starts by 2029</td></tr>
+<tr><td>How much is still authorized?</td><td>$70,253,228 (county remaining: $29,122,587)</td><td>Up to $55,000,000</td></tr>
+<tr><td>What was the land worth at the start, and now?</td><td>Base year 2012: $875,062 taxable value. Now: $335,076,294.</td><td>Base year 2023: $12,549,097. Property tax today: $109,980 a year.</td></tr>
+<tr><td>What is it supposed to pay for?</td><td>The report lists a total infrastructure budget of $203,450,000. Affordable housing funds: $0. Housing units authorized: 1,000.</td><td>Public infrastructure (about $121 million listed: roads, sewer, water, parking, skier buildings, a ladder truck); 10% to housing, 5% to administration</td></tr>
+<tr><td>What reason does the record give?</td><td>2013 MOU: bonds for public roads, water and sewer "necessary to move this development forward." The 2025 report says the project is "outpacing surrounding Ogden Valley residential subdivision in lot sales absorption," with new homes valued at "$2M to $15M per unit."</td><td>The plan says infrastructure costs "would render development of Nordic Village development project unviable" without public participation.</td></tr>
+<tr><td>What else does the county carry?</td><td>The 2013 special assessment bonds ($17.67 million; $8.915 million owed at end of 2025), with the county's pledge to refill the reserve if needed</td><td>Nordic Village public infrastructure districts (separate governments) with up to $80 million in bonding authority</td></tr>
+<tr><td>How much of each entity's share goes to the project? (our arithmetic)</td><td>Of the $1,386,553 last year, 35% came from the county and 65% from the school district (the report's own percentages: 34.97% and 65.03%)</td><td>Applying the plan's percentages to its 15-year projections: county about $10.97 million, school district about $13.5 million, fire about $2.72 million, water about $0.48 million (about $27.7 million in all)</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>When new homes go up, the property tax on them goes up. For these two resort areas, the county and the school district agreed that part of that new tax goes back into the project for years instead of into their own budgets. At Powder Mountain that started in 2017 and runs through 2036, with up to $77.7 million allowed. So far about $7.5 million has gone to it, including about $900,000 from the school district's share last year. Nordic Village's version starts by 2029, with up to $55 million allowed.</div>
+<p class="small">Sources: <a href="https://goedcommunity.utah.gov/RDA/s/rda-project-area-yearly-audit/a39Pl00000GSj7RIAT/2025-summit-eden">state RDA report, Summit Eden, 2025</a> · <a href="https://goedcommunity.utah.gov/RDA/s/rda-project-area-yearly-audit/a39Pl0000084l0XIAQ/2024-summit-eden">2024</a> · <a href="https://goedcommunity.utah.gov/RDA/s/rda-yearly-audit-taxing-entity/a3CPl00000xz5AUMAY/2026-weber-cnty-summit-eden">Weber County entity report 2026</a> · <a href="https://goedcommunity.utah.gov/RDA/s/rda-yearly-audit-taxing-entity/a3CPl00000UqAI9MAN/2025-weber-cnty-summit-eden">2025</a> · <a href="https://goedcommunity.utah.gov/RDA/s/rda-yearly-audit-taxing-entity/a3CPl00000UqAIAMA3/2025-weber-csd-summit-eden">Weber School District entity report 2025</a> · <a href="https://www.utah.gov/pmn/files/1417685.pdf">Nordic Village participation agreement</a> · <a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20%20Ordinance%20Adopting%20the%20Nordic%20Village%20Project%20Area%20Plan.pdf">Nordic Village project area plan</a>. The state reports were read on the state's public report pages on Dec. 6, 2026. The state notes this is the final year agencies report to it.</p>
+
+<h2 id="boundary">How the Ogden Valley City boundary was set</h2>
+<p class="small">Added Dec. 7, 2026, from state incorporation records, the state's feasibility study and news coverage.</p>
+<div class="key"><b>The record:</b> when residents asked at the state's first public hearing how the boundary was set and why Snowbasin and Powder Mountain were left out, each answer was the same: "Boundaries of any proposed incorporation are determined by the sponsors." The record does not show a resort asking to be left out. The six sponsors were Mark Ferrin (primary sponsor), Richard Webb, Brandi Hammon, Jeannie Wendell, Shanna Francis and Nick Dahlkamp.</div>
+<pre class="mermaid">
+flowchart TD
+A["April 14, 2023<br>Sponsors file the feasibility request<br>with the proposed boundary"] --> B["Dec. 2023<br>State feasibility study (LRB)<br>Snowbasin and Powder Mountain outside;<br>Nordic Valley inside"]
+B --> C["First public hearing<br>State answer: boundaries<br>are determined by the sponsors"]
+C --> D["Nov. 5, 2024<br>Voters approve incorporation<br>2,927 to 1,597"]
+D --> E["Nov. 20, 2024<br>County creates three<br>Nordic Village PIDs"]
+E --> F["Dec. 2024<br>County adopts the Nordic Village<br>project area plan (75% / 50% for 15 years)"]
+F --> G["Jan. 2, 2026<br>City's certificate issued"]
+G --> H["April 2, 2026<br>Nordic Village participation agreement<br>(up to $55 million)"]
+</pre>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>What the record shows</th><th>Source</th></tr>
+<tr><td>Who set the boundary?</td><td>"Boundaries of any proposed incorporation are determined by the sponsors."</td><td><a href="https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf">Lt. Governor's Office, first public hearing answers</a></td></tr>
+<tr><td>When was it first set?</td><td>The feasibility request petition "was filed on April 14, 2023." The study says its boundary "differs from the original boundary that was established at the time the request for a feasibility study was certified."</td><td><a href="https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf">Feasibility study</a>, p. 5</td></tr>
+<tr><td>Which resorts are inside?</td><td>Nordic Valley's main lodge and the proposed Nordic Valley village area are inside; Powder Mountain and Snowbasin are not.</td><td><a href="https://www.ksl.com/article/news/utah/counties/weber/ogden-valley-spring-lake-incorporation-proposals-go-to-voters-in-november/51108347">KSL, 2024</a>; <a href="https://www.ksl.com/article/news/utah/counties/weber/ogden-valley-incorporation-meetings-set-booster-foresees-possible-question-on-november-ballot/51026061">KSL, 2024</a>; the sponsors' published overview: "Presently, Snowbasin and Powder Mountain are not included but Nordic Valley is."</td></tr>
+<tr><td>How did the study handle the resorts' sales?</td><td>Snowbasin "comprised 60 percent" of its zip code's taxable sales and the revenue was adjusted; sales in 84310 "were reduced by 20 percent to account for sales generated by Powder Mountain."</td><td>Feasibility study, p. 26</td></tr>
+<tr><td>Where is the city's commercial land?</td><td>"Nearly 90 percent of commercial development's total acreage derives from the Wolf Creek and Nordic Valley resorts."</td><td>Feasibility study, p. 13</td></tr>
+<tr><td>What did the study project for property tax?</td><td>$474,347 in 2024 property tax revenue on $2,614,778,166 in taxable value.</td><td>Feasibility study, p. 25, Table 5.3</td></tr>
+<tr><td>What risk did the study name?</td><td>The lack of commercial or industrial land "can create pressure on the general fund over time as entities balance limited resources."</td><td>Feasibility study, p. 33</td></tr>
+<tr><td>Roads?</td><td>Paved mileage "was reduced to 98 miles to remove Powder Mountain, Ogden Canyon, Evergreen Park Drive, and Causey Drive roads."</td><td>Feasibility study, p. 21</td></tr>
+<tr><td>Could owners ask out?</td><td>Owners could file exclusion requests. In the first exclusion phase, "No record owner of real property... qualified as a specified landowner."</td><td>Lt. Governor's Office, hearing answers</td></tr>
+<tr><td>What happened after?</td><td>On Aug. 18, 2026, the city council voted 3–2 for a conditional 512.6% property tax increase; the city is in court with the Tax Commission.</td><td><a href="https://webercountyhive-coder.github.io/GOVERNMENT-IN-COURT/ogden-valley-city-v-tax-commission.html">Our case page, GC 002</a></td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The six sponsors drew the proposed city line in 2023, and the state said boundaries are the sponsors' call. Powder Mountain and Snowbasin were outside it; Nordic Valley was inside. The state's study took the two outside resorts' sales out of the city's numbers and warned that a city with little commercial land could feel pressure on its general fund.</div>
+
+<h2 id="leads">Open leads: not yet confirmed</h2>
+<div class="pending"><b>Tax increment from the 2013 plan.</b> County records show the start of a tax increment plan for Powder Mountain, but we have not found how it ended.
+<ul>
+<li>March 26, 2013: the MOU "provides the opportunity to create a community development project area plan" using part of the new property tax (Commission minutes).</li>
+<li>May 7, 2013: the Commission hired Bonneville Research (Contract C2013-147, up to $12,800) to develop a project area plan and budget for a Community Development Area for Powder Mountain and Summit (Commission minutes).</li>
+<li>Oct. 23, 2013: the Standard-Examiner reported that the Commission's CDA approval "triggers the negotiations" among Weber County, Weber School District and the Powder Mountain Water and Sewer District over how much new tax revenue flows back into the project. A 2015 Standard-Examiner story said increment "will likely be funneled back into the project for a period of 20 years."</li>
+<li><b>Not found yet:</b> a signed agreement with Weber School District, or yearly amounts. A reader has said about $900,000 of school district property tax went to the project in 2025. We have not confirmed that figure.</li>
+<li><b>Update, Dec. 7: found.</b> The state's yearly reports show the "Summit Eden Powder Mountain Community Development Project." Weber School District's share in the latest year was $901,678, which matches the reader's figure. See <a href="#tworesorts">Two resorts, side by side</a>.</li>
+</ul></div>
+<div class="pending" style="margin-top:10px"><b>A new power substation.</b> In October 2026, a member of Ogden Valley City's Planning Commission said in a public comment that Rocky Mountain Power plans a 6- to 10-acre substation on the valley floor to serve Powder Mountain, Nordic Valley and other growth. Location not chosen. We have found no public record of it yet.</div>
+
 <h2 id="s6">Fire and safety</h2>
 <ul>
 <li>The draft keeps one way up the mountain for most purposes and removes the second public road. A traffic study at 1,477 units decides whether more access is needed; staff says any added access would be emergency-only.</li>
@@ -222,24 +712,161 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 <li>Weber Fire District serves the Cache County side of the resort under a Feb. 10, 2026 district resolution and a July 28, 2026 county ordinance. See <a href="weber-fire-district-growth.html">Weber Fire District growth</a> and <a href="weber-hive-then-vs-now.html">Then vs. Now</a> for the second-access history.</li>
 </ul>
 
+<h3 id="transit">Employee transit: what replaces it</h3>
+<div class="tablewrap"><table>
+<tr><th>Question</th><th>What the record shows</th></tr>
+<tr><td>What is removed?</td><td>"The perpetual employee transit commitment and the five travel-demand reduction methods" (staff report, p. 67, citing §6.2 and §6.4).</td></tr>
+<tr><td>What reason does the draft give?</td><td>No reason specific to transit. The draft's opening recitals say the developer "has requested the elimination of some requirements from its Rezone Application, in recognition of changed conditions, benefits already provided, and other benefits described in this Agreement" (p. 73).</td></tr>
+<tr><td>What takes its place?</td><td>After the 400th platted lot, or with a hotel design review application, whichever comes first, the county may ask the developer to pay for a traffic impact study of SR 158. It must look at "winter transit for employees, guests, and residents," analyze "how the Powder Mountain transit and public transit (e.g. UTA) systems are working," and "provide additional travel demand methods for the resort to implement" (§6.4, p. 85).</td></tr>
+<tr><td>Is the study required?</td><td>The county "shall retain the right to request" it; the county keeps processing applications while it is done.</td></tr>
+</table></div>
+
 <h2 id="s7">The same night: Powder Beach in Huntsville</h2>
 <p>At 6 PM on Dec. 10, Huntsville's Planning Commission holds a public hearing on Ordinance 2026-12-10, rezoning 6510 E 100 S from R-1 (Residential) to RC (Recreation). The town's packet names Powder Beach LLC as owner and Brooke Hontz as applicant, the same agent listed for Powder Mountain's rewrite. Huntsville's notice includes a Zoom link, so a person can comment at the county at 5 PM and join Huntsville remotely at 6. <a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Read the Huntsville ordinance</a>.</p>
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>Huntsville record on Powder Beach LLC (added Dec. 7, 2026)</th></tr>
+<tr><td>Feb. 26 and March 5, 2026</td><td>Planning Commission recommended, and the Town Council approved, consolidating parcels 20-169-0001 and 20-169-0002 for Powder Beach LLC, about 2.403 acres (<a href="https://huntsvilleutah.gov/documents/270/PC_Agenda_2.26.2026.pdf">Feb. 26 agenda</a>; council meeting summary).</td></tr>
+<tr><td>June 16 and 18, 2026</td><td>Work sessions on a draft ordinance (No. 2026.4.23) and a development agreement between Huntsville Town and Powder Beach LLC for "Powder Landing": rezone to Recreation (RC), 30 on-site parking stalls, 5 special events a year over 30 people, Dark Sky lighting, shuttle drop-off on 1st Street only, and stormwater retention to keep runoff out of Pineview Reservoir. Powder Mountain representatives took part. No vote (meeting summaries).</td></tr>
+<tr><td>June 2026</td><td>More than 40 residents, signing as "Concerned Residents of Huntsville," asked the town to reject the agreement and enforce existing zoning, and to disclose any financial terms (meeting summary).</td></tr>
+<tr><td>Dec. 10, 2026, 6 PM</td><td>Planning Commission public hearing on Ordinance 2026-12-10 (R-1 to RC). The petition describes a "Member-only private recreation facility." The Town Council votes later.</td></tr>
+</table></div>
+<p class="small">The June work session details come from published meeting summaries; the town's own minutes are the record to check.</p>
 
 <h2 id="where">Map</h2>
 <div id="map"></div>
 <p class="small">Markers are approximate and placed for reference only.</p>
 
+<h2 id="legcheck">Legislature check: the laws behind each piece</h2>
+<div class="tablewrap"><table>
+<tr><th>Piece on this page</th><th>Law or bill</th><th>What it does</th></tr>
+<tr><td>Who sets a new city's boundary</td><td>Utah Code Title 10, Chapter 2a (incorporation)</td><td>The sponsors' request includes the proposed boundary; the state's answers said boundaries "are determined by the sponsors."</td></tr>
+<tr><td>2013 Summit Mountain bonds</td><td>Utah Code Title 11, Chapter 42 (Assessment Area Act)</td><td>Lets a county create an assessment area and issue bonds repaid by assessments on property inside it.</td></tr>
+<tr><td>The 1.5% buyer fee</td><td>Utah Code 57-1-46 (transfer fee and reinvestment fee covenants)</td><td>Fees recorded on or after March 16, 2010 may not exceed .5% of the property's value unless the property is part of a "large master planned development" (at least 500 acres or 500 units, with a commitment to fund, build or maintain certain things). A separate notice of the covenant must also be recorded.</td></tr>
+<tr><td>Tax increases and hearings</td><td>Utah Code 59-2-919 (Truth in Taxation)</td><td>An entity that wants more property tax revenue than last year, apart from new growth, must mail notice and hold a public hearing before raising its rate.</td></tr>
+<tr><td>Nordic Village PIDs</td><td>Utah Code Title 17D, Chapter 4 (Public Infrastructure District Act)</td><td>Lets a county create a district that borrows for infrastructure and repays it with a property tax or assessment on property inside the district.</td></tr>
+<tr><td>Summit Eden and Nordic Village project areas</td><td>Utah Code Title 17C (community reinvestment agencies)</td><td>Taxing entities can agree to send a share of new property tax in a project area to the agency for a set time.</td></tr>
+<tr><td>Tax increment reporting</td><td><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb206.html">S.B. 206 (2026)</a></td><td>A public authorization meeting, a "but for" analysis, a 40-year benefit comparison, and a Jan. 1, 2027 deadline to file every existing project area in one state database. The state's RDA report site notes this is the final year agencies report to it.</td></tr>
+<tr><td>Nordic Village public infrastructure districts</td><td><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb228.html">S.B. 228 (2019)</a>; <a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb17.html">H.B. 17 (2026)</a>; H.B. 507 (2026)</td><td>S.B. 228 created PIDs. H.B. 17 changed where PID boards may meet. H.B. 507 addressed PID dissolution and buyer disclosure.</td></tr>
+<tr><td>Coming in 2027</td><td>Open bill files, including "Public Infrastructure District Transparency Amendments" (Fillmore) and "Military Installation Development Authority Limitations" (Snider)</td><td>No bill text yet when last checked. We will add what each does once it is public.</td></tr>
+<tr><td>Road vacation</td><td>County road vacation by ordinance after a public hearing</td><td>The Dec. 15 County Commission hearing is that step for Summit Pass and Spring Park roads.</td></tr>
+</table></div>
+
+<h2 id="perspectives">What the public gains, what it gives up</h2>
+<p class="small">Added Dec. 7, 2026; reworked the same day so every call follows a written rule. Each cell is from a record on this page. Nothing here is our view of the project.</p>
+<div class="plain"><b class="lbl">How we decide Good, Bad, Mixed or Neutral</b>
+<p>The letter grades and this result are two different things. The letters grade the <i>process</i> (was it done in the open, by the law, with money accounted for). This result looks only at the <i>deal</i>: what the public ends up with compared with before. We ask three questions, in order, using only the records:</p>
+<ol class="steps">
+<li><b>What does the public give up?</b> Land, money, a written promise, or a public step such as a vote or a hearing. If a record shows it, it goes in the "gives up" column.</li>
+<li><b>What does the public gain?</b> Something new and in writing: land, money, a service, a promise with a date. If a record shows it, it goes in the "gains" column. Something the public already had and keeps is not a gain.</li>
+<li><b>Can the two be compared with the records' own numbers?</b>
+<ul>
+<li>Gains, nothing given up: <b>Good</b>.</li>
+<li>Something given up, nothing of stated value back: <b>Bad</b>.</li>
+<li>Both, and the records give numbers that show the public gets less than before (for example, 98 workforce units become 20 to 40 beds): <b>Bad</b>.</li>
+<li>Both, and the records give no numbers to compare (for example, a new 1,500-acre ski minimum against the loss of a promise of access to all recreation facilities): <b>Mixed</b>.</li>
+<li>Nothing changes for the public: <b>Neutral</b>.</li>
+</ul></li>
+</ol>
+<p>A result can change when new records give a number. If the county posts what the vacated road land is worth, or what the tax increment paid for, the result is checked again and the update is dated.</p></div>
+<div class="tablewrap"><table>
+<tr><th>Topic</th><th>What the public gains (record)</th><th>What the public gives up (record)</th><th>Result by the rule</th></tr>
+<tr><td><b>2013 special assessment bonds</b></td><td>Roads, water and sewer financed by bonds that owners in the area repay (2013 and 2025 financial reports).</td><td>A county pledge to refill the bond reserve from public sources if owners stop paying, until 2033 (2025 report, Note 9.D).</td><td><b>Mixed</b><br><span class="small">The public gained financed infrastructure and took on a backup risk. The record gives no dollar value for the risk.</span></td></tr>
+<tr><td><b>Summit Eden tax increment</b></td><td>None itemized. The state reports do not list what the money paid for.</td><td>$7,456,159 allocated to the project area through 2025, up to $77,722,014 by 2036, from county and school district shares (state RDA reports). Affordable housing funds: $0.</td><td><b>Bad</b><br><span class="small">Public money allocated with no itemized return in the records. Changes if spending is itemized.</span></td></tr>
+<tr><td><b>Making the roads private, and the road payment</b></td><td>Public trail access and utility easements are to remain (county petition).</td><td>12.753 acres of public road right-of-way become private, with no value stated. The county would pay Powder Mountain each year an amount equal to the prior year's overlay tax ($180,583 in 2024), and Powder Mountain asked for a county snowblower, free (petition; Nov. 30 work session).</td><td><b>Bad</b><br><span class="small">Public land and a yearly payment given up; no dollar value received is stated. Outcome pending Dec. 15.</span></td></tr>
+<tr><td><b>Public skiing</b></td><td>A written minimum of 1,500 acres of public ski terrain each season (draft §4.4.9).</td><td>The 2015 promise of public access to all recreation facilities is not restated. The developer has "sole discretion" over price, number of products and capacity; only one public product is required each season (draft §4.4.2).</td><td><b>Mixed</b><br><span class="small">A new written minimum, and the loss of the broader 2015 promise. Outcome pending.</span></td></tr>
+<tr><td><b>Housing and employee transit</b></td><td>A report and 20 to 40 employee beds before Phase 2; an SR 158 traffic study if the county asks (staff report; draft §6.4).</td><td>About 98 deed-restricted seasonal workforce units and the perpetual employee transit commitment are not restated (staff report, §1.6.2).</td><td><b>Bad</b><br><span class="small">By the records' own numbers: 98 units become 20 to 40 beds, and perpetual transit becomes a study on request.</span></td></tr>
+<tr><td><b>Emergency access and fire</b></td><td>A fire station by Dec. 31, 2028 (draft §2.4).</td><td>The Emergency Services Plan is not restated, and a second public road is no longer required; the county "may not deny an application solely for lack of secondary access" if fire rules are met (§1.6.2, §6.1).</td><td><b>Mixed</b><br><span class="small">A new fire station, and the loss of the second-road requirement and the Emergency Services Plan.</span></td></tr>
+<tr><td><b>Summer trails</b></td><td>15 miles of fee-free public trails by 2028, 35 by 2030, 30 trailhead parking spaces by 2030 and a yearly trails report (draft §4.4).</td><td>The developer may close or reroute trails for listed reasons (§4.4).</td><td><b>Good</b><br><span class="small">New written public trail miles with dates and a yearly report.</span></td></tr>
+<tr><td><b>The term, renewals and defaults</b></td><td>An end date: Dec. 31, 2046 (§1.7).</td><td>Automatic renewals to 2066 unless someone gives notice; density rights kept after the end. On default, land no longer reverts to old zoning; a 30-day cure period and permit suspension apply instead (§1.7–1.8, §10).</td><td><b>Mixed</b><br><span class="small">An end date, and the loss of the reversion remedy.</span></td></tr>
+<tr><td><b>Donations, the 1.5% fee, the bond reserve</b></td><td>Kept from 2015: $1.55 million in donations; the $720,000 developer reserve for the 2013 bonds.</td><td>Nothing new given up. Whether the first $200,000 in donations was paid is not found.</td><td><b>Neutral</b><br><span class="small">No change from 2015.</span></td></tr>
+<tr><td><b>Open space and night lighting</b></td><td>Kept: at least 60% open space; the 877-acre Wolf Creek easement counts toward it (§4.3).</td><td>Sundown night skiing exempt from dark-sky rules until 10:30 p.m. (§4.9).</td><td><b>Neutral</b><br><span class="small">Kept from earlier agreements and the 2021 easement.</span></td></tr>
+<tr><td><b>How the city boundary was set</b></td><td>Not a give or a gain in this deal.</td><td>Not a give or a gain in this deal.</td><td><b>Neutral</b><br><span class="small">The process followed the law as written.</span></td></tr>
+<tr><td><b>Dates and staff-level approvals</b></td><td>The Dec. 10 hearing was noticed and the packet posted.</td><td>2026 plan changes were approved at staff level as "slight and inconsequential"; the hearing date moved with no reason stated.</td><td><b>Bad</b><br><span class="small">A public step replaced by a staff decision.</span></td></tr>
+</table></div>
+<p><b>Tally:</b> 1 Good, 4 Mixed, 4 Bad, 3 Neutral.</p>
+
+<h3 id="betterworse">Better or worse over time, by the same rule</h3>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>What changed (record)</th><th>Result</th><th>Why, by the rule</th></tr>
+<tr><td>2013</td><td>Bonds for roads, water and sewer, repaid by area owners; county backup pledge</td><td><b>Mixed</b></td><td>Gain and a backup risk</td></tr><tr><td>2014–2015</td><td>2015 agreement: $1.55M donations, about 98 workforce units, employee transit, Emergency Services Plan, public access to all recreation facilities, second road</td><td><b>Good</b></td><td>Public commitments added</td></tr><tr><td>2017 on</td><td>Tax increment flows to the project area: $1,131,185 one year, $1,386,553 the next; spending not itemized</td><td><b>Bad</b></td><td>Public money allocated, no itemized return</td></tr><tr><td>2020</td><td>Overlay tax: owners up top pay for their road's snow removal; the comptroller said valley landowners had been "subsidizing these costs"</td><td><b>Good</b></td><td>Cost moved off the wider public</td></tr><tr><td>2023</td><td>License: Powder Mountain plows the county roads "at Powder Mountain's own" expense</td><td><b>Good</b></td><td>Cost moved off the public</td></tr><tr><td>2024</td><td>VAC 2024-01: end of Summit Pass Road to become private</td><td><b>Bad</b></td><td>Public road land given up</td></tr><tr><td>2026</td><td>Rewrite and road actions: commitments not restated, roads made private, yearly road payment proposed, staff-level approvals; new 1,500-acre minimum, trails, fire station</td><td><b>Bad</b></td><td>By count on this page: 6 items given up, 3 gained</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>By the same rule, the changes from 2015 through 2023 added public commitments or moved costs off the wider public. The 2024 and 2026 changes on this page mostly give up public commitments, public road land or a public step. The tax increment has sent public money to the project area every year since 2017 without itemized spending in the reports.</div>
+
+<h2 id="rubric">Grades</h2>
+<p>Graded on The Weber County Hive's five standing questions, from the point of view of the collective: everyone who pays for and lives with the result, not only the people nearest a project. Grades reflect what the public record shows, not the conduct of any person. Meeting a legal minimum earns a C, not a B.</p>
+<div class="plain"><b class="lbl">The scale</b>A C means the record meets what Utah law requires, the status quo. A B or A means it went beyond it, and the record shows it. D means something is vague or bundled, or a public check is weakened. F means something required is missing, or a check is removed with nothing in its place. "Not graded" means no record on this page bears on that test. Overall is the average of the graded tests, with a plus or minus showing where it falls between letters. "For the collective" uses the rule in <a href="#perspectives">What the public gains, what it gives up</a>.</div>
+<h3>All grades at a glance</h3>
+<div class="tablewrap"><table class="gtable">
+<tr><th>Topic</th><th>Power</th><th>Transparency</th><th>Money</th><th>Environment</th><th>Community</th><th>Overall</th><th>For the collective</th></tr>
+<tr><td><a href="#g-23832">2013 special assessment bonds</a></td><td><b>C</b></td><td><b>C</b></td><td><b>C</b></td><td><b>—</b></td><td><b>—</b></td><td><b>C</b></td><td><b>Mixed</b></td></tr>
+<tr><td><a href="#g-59713">Summit Eden tax increment</a></td><td><b>C</b></td><td><b>D</b></td><td><b>D</b></td><td><b>—</b></td><td><b>C</b></td><td><b>C−</b></td><td><b>Bad</b></td></tr>
+<tr><td><a href="#g-75684">Making the roads private, and the road payment</a></td><td><b>D</b></td><td><b>D</b></td><td><b>D</b></td><td><b>—</b></td><td><b>C</b></td><td><b>D+</b></td><td><b>Bad</b></td></tr>
+<tr><td><a href="#g-48887">Public skiing</a></td><td><b>D</b></td><td><b>C</b></td><td><b>D</b></td><td><b>—</b></td><td><b>D</b></td><td><b>D+</b></td><td><b>Mixed</b></td></tr>
+<tr><td><a href="#g-2190">Housing and employee transit</a></td><td><b>D</b></td><td><b>C</b></td><td><b>D</b></td><td><b>—</b></td><td><b>D</b></td><td><b>D+</b></td><td><b>Bad</b></td></tr>
+<tr><td><a href="#g-36597">Emergency access and fire</a></td><td><b>D</b></td><td><b>C</b></td><td><b>—</b></td><td><b>—</b></td><td><b>C</b></td><td><b>C−</b></td><td><b>Mixed</b></td></tr>
+<tr><td><a href="#g-31492">Summer trails</a></td><td><b>C</b></td><td><b>B</b></td><td><b>—</b></td><td><b>—</b></td><td><b>C</b></td><td><b>C+</b></td><td><b>Good</b></td></tr>
+<tr><td><a href="#g-50319">The term, renewals and defaults</a></td><td><b>D</b></td><td><b>D</b></td><td><b>—</b></td><td><b>—</b></td><td><b>D</b></td><td><b>D</b></td><td><b>Mixed</b></td></tr>
+<tr><td><a href="#g-66796">Donations, the 1.5% fee, the bond reserve</a></td><td><b>C</b></td><td><b>D</b></td><td><b>D</b></td><td><b>C</b></td><td><b>C</b></td><td><b>C−</b></td><td><b>Neutral</b></td></tr>
+<tr><td><a href="#g-95066">Open space and night lighting</a></td><td><b>C</b></td><td><b>C</b></td><td><b>—</b></td><td><b>B</b></td><td><b>C</b></td><td><b>C+</b></td><td><b>Neutral</b></td></tr>
+<tr><td><a href="#g-39574">How the city boundary was set</a></td><td><b>C</b></td><td><b>C</b></td><td><b>C</b></td><td><b>—</b></td><td><b>C</b></td><td><b>C</b></td><td><b>Neutral</b></td></tr>
+<tr><td><a href="#g-11893">Dates and staff-level approvals</a></td><td><b>D</b></td><td><b>D</b></td><td><b>—</b></td><td><b>—</b></td><td><b>C</b></td><td><b>D+</b></td><td><b>Bad</b></td></tr>
+</table></div>
+<p class="small">Tap a topic to see the reason for each grade.</p>
+<div class="gcard" id="g-23832"><h4>2013 special assessment bonds</h4><p class="gv"><b>For the collective: Mixed.</b> The public gained financed infrastructure and took on a backup risk. The record gives no dollar value for the risk.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">Approved by resolution in a public meeting, as the law requires (Res. 21-2013).</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">Amounts and the pledge are reported in the yearly financial report, as required.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">C</span><span class="w">Who repays and the county pledge are both stated.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g na">Not graded</span><span class="w">No record found of who spoke at the 2013 hearing.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-59713"><h4>Summit Eden tax increment</h4><p class="gv"><b>For the collective: Bad.</b> Public money allocated with no itemized return in the records. Changes if spending is itemized.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">The county and school district each voted to take part.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">D</span><span class="w">Totals are filed, but spending is bundled into one figure.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">D</span><span class="w">No itemized spending in the public reports.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Each taxing entity voted in a public meeting.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C−</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-75684"><h4>Making the roads private, and the road payment</h4><p class="gv"><b>For the collective: Bad.</b> Public land and a yearly payment given up; no dollar value received is stated. Outcome pending Dec. 15.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">A public check is weakened: a public road becomes private.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">D</span><span class="w">No land value stated; the road payment draft and Nov. 30 minutes are not posted.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">D</span><span class="w">The yearly payment is tied to a tax total, with no cost basis stated.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Noticed public hearing Dec. 15, as required.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">D+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-48887"><h4>Public skiing</h4><p class="gv"><b>For the collective: Mixed.</b> A new written minimum, and the loss of the broader 2015 promise. Outcome pending.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">A public check is weakened: the developer sets and can move the terrain.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">The terms are in the posted draft.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">D</span><span class="w">No price or capacity terms; one product required.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">D</span><span class="w">"Fee-based" is never defined or capped.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">D+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-2190"><h4>Housing and employee transit</h4><p class="gv"><b>For the collective: Bad.</b> By the records' own numbers: 98 units become 20 to 40 beds, and perpetual transit becomes a study on request.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">Two commitments removed, with smaller ones in their place.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">The staff report lists the changes.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">D</span><span class="w">Housing funds in the tax increment area are $0.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">D</span><span class="w">No record of why, or who asked.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">D+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-36597"><h4>Emergency access and fire</h4><p class="gv"><b>For the collective: Mixed.</b> A new fire station, and the loss of the second-road requirement and the Emergency Services Plan.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">A public check is weakened: the second-road requirement.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">In the posted draft.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g na">Not graded</span><span class="w">No money terms.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Noticed hearing.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C−</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-31492"><h4>Summer trails</h4><p class="gv"><b>For the collective: Good.</b> New written public trail miles with dates and a yearly report.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">Enforceable written terms.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">B</span><span class="w">A yearly public trails report goes beyond what the law requires.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g na">Not graded</span><span class="w">No money terms.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Noticed hearing.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-50319"><h4>The term, renewals and defaults</h4><p class="gv"><b>For the collective: Mixed.</b> An end date, and the loss of the reversion remedy.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">A public check is weakened: the reversion remedy.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">D</span><span class="w">Renewals are not written to come back for a hearing.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g na">Not graded</span><span class="w">No money terms.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">D</span><span class="w">No public step for renewals.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">D</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-66796"><h4>Donations, the 1.5% fee, the bond reserve</h4><p class="gv"><b>For the collective: Neutral.</b> No change from 2015.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">Written terms, enforceable by withholding permits.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">D</span><span class="w">Payments received are not in the records found.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">D</span><span class="w">No public accounting found.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g">C</span><span class="w">Donations are for open land.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Kept from the 2015 process.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C−</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-95066"><h4>Open space and night lighting</h4><p class="gv"><b>For the collective: Neutral.</b> Kept from earlier agreements and the 2021 easement.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">Written terms.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">In the posted draft.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g na">Not graded</span><span class="w">No money terms.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g">B</span><span class="w">A recorded conservation easement goes beyond what the law requires.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Noticed hearing.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-39574"><h4>How the city boundary was set</h4><p class="gv"><b>For the collective: Neutral.</b> The process followed the law as written.</p><div class="grow"><span class="c">Power</span><span class="g">C</span><span class="w">The law lets sponsors set the boundary; voters decided 2,927 to 1,597.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">C</span><span class="w">The study and hearing answers are public.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g">C</span><span class="w">The study disclosed its general-fund risk.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Hearings and an exclusion process were held.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">C</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="gcard" id="g-11893"><h4>Dates and staff-level approvals</h4><p class="gv"><b>For the collective: Bad.</b> A public step replaced by a staff decision.</p><div class="grow"><span class="c">Power</span><span class="g">D</span><span class="w">A public check is weakened: changes made without a public vote.</span></div><div class="grow"><span class="c">Transparency</span><span class="g">D</span><span class="w">No reason given for the date change.</span></div><div class="grow"><span class="c">Financial accountability</span><span class="g na">Not graded</span><span class="w">No money terms.</span></div><div class="grow"><span class="c">Environmental impact</span><span class="g na">Not graded</span><span class="w">No record on this page bears on this test.</span></div><div class="grow"><span class="c">Community impact</span><span class="g">C</span><span class="w">Noticed hearing for the rewrite.</span></div><div class="grow ov"><span class="c">Overall</span><span class="g">D+</span><span class="w">Average of the graded tests.</span></div></div>
+<div class="plain"><b class="lbl">How a grade can change</b>Grades use the records posted as of Dec. 7, 2026. A grade goes up if the county posts what is missing: the value of the road land, the road payment's cost basis, when donations were received and what they bought, or itemized tax increment spending. New records go in as new data, with the date.</div>
 <h2 id="s8">Auditor's check: transparency, money, environment</h2>
 <div class="tablewrap"><table>
 <tr><th>Test</th><th>Finding</th></tr>
 <tr><td>Transparency</td><td><span class="tag open">Needs a further look</span> The hearing was noticed and the packet posted. The date moved with no reason stated, and several 2026 plan changes were approved at staff level as "slight and inconsequential."</td></tr>
-<tr><td>Financial accountability</td><td><span class="tag open">Needs a further look</span> Donations, the buyer fee and the bond reserve are spelled out. The 2013 bond amounts, the Cache County fire terms and the value of the vacated roads are not in the packet.</td></tr>
+<tr><td>Financial accountability</td><td><span class="tag open">Needs a further look</span> Donations, the buyer fee and the bond reserve are spelled out. The 2013 bond amounts, the Cache County fire terms and the value of the vacated roads are not in the packet. <i>Update Dec. 7:</i> the 2013 bond limit ($17,935,000) and the overlay tax are now documented from county records (see <a href="#roadmoney">Who has paid for the roads</a>); the fire terms, road value and the 2013 tax increment outcome are still open.</td></tr>
 <tr><td>Environmental impact</td><td><span class="tag doc">Documented</span> 60% open space and the 877-acre Wolf Creek easement are in writing; dark-sky rules stay except Sundown night skiing.</td></tr>
+<tr><td>Tax increment (Summit Eden)</td><td><span class="tag doc">Documented</span> Yearly amounts, shares and totals are filed with the state. What the $7,456,159 has paid for is not in those reports. Affordable housing funds: $0.</td></tr>
+<tr><td>2013 bonds</td><td><span class="tag doc">Documented</span> $17,670,000 issued; $8,915,000 owed at end of 2025; county reserve pledge in place until the bonds are paid.</td></tr>
+<tr><td>City boundary</td><td><span class="tag doc">Documented</span> Set by the sponsors; the state study measured the effect on sales tax and named the general fund risk.</td></tr>
 <tr><td>Public process</td><td><span class="tag doc">Documented</span> Public hearing at the Planning Commission; the County Commission decides later; the road vacation has its own hearing.</td></tr>
+<tr><td>Tax increases, 2025–2026</td><td><span class="tag doc">Documented</span> Each increase was noticed with a hearing as Truth in Taxation requires. None needed a public vote. Projections on this page are our arithmetic.</td></tr>
+<tr><td>Nordic Village PIDs</td><td><span class="tag open">Needs a further look</span> The cap ($500 per $100,000) is reported; the current yearly rate and whether the protest period was waived are not yet found.</td></tr>
 </table></div>
 
 <h2 id="s9">Questions to ask, and who to ask</h2>
 <ul>
+<li><b>Weber County Commission:</b> When the three Nordic Village PIDs were created on Nov. 20, 2024, did the property owners waive the protest period, and was there a public hearing? What yearly PID rate is being charged now, compared with the $500 per $100,000 cap?</li>
+<li><b>Weber County Commission, Weber School District and Weber Fire District:</b> In the same years each raised its tax rate, part of its share of new property tax in the Powder Mountain and Nordic Village project areas went to those areas. How much revenue does each expect to send to the project areas over their full terms, and was that counted when setting the new rates?</li>
+<li><b>Weber County Planning Division:</b> Nordic Village's First Amendment was recorded Oct. 13, 2023 (Entry No. 3301522), but we could not find its text or a staff report for it online. What did it change, did it go to a Planning Commission or County Commission hearing, and does it let staff approve any changes without a commission vote? (The recorded copy is at the Weber County Recorder, Entry No. 3301522.)</li>
+<li><b>County Commission:</b> Nordic Village's agreement sends every amendment to both commissions, while Powder Mountain's lets staff approve "slight and inconsequential" changes. Why do the two resort agreements use different routes, and should the Powder Mountain rewrite keep the staff-level route?</li>
+<li><b>County Commission:</b> The Nordic Valley Way road vacation (VAC 2025-04, March 2025) and the Summit Pass and Spring Park vacation (Dec. 15, 2026) both skip the Planning Commission. Which code section sends road vacations straight to the County Commission, and should resort road vacations get a Planning Commission hearing too?</li>
+<li><b>Planning Commission and County Commission:</b> The draft gives the developer "sole discretion" over ski pass price, number and capacity, and requires only one public product a season. Should the agreement set a minimum number of public passes, a price limit, or a share of daily capacity for the public?</li>
+<li><b>Weber County Commission and Clerk/Auditor:</b> Why did the county pledge to refill the 2013 bonds' reserve, and what is the reserve's dollar amount? Has the reserve ever been drawn on?</li>
+<li><b>Weber County Clerk/Auditor and County Commission:</b> Under what conditions does Section 5.4(e) of the 2013 bond indenture release the $720,000 developer-funded reserve back to the developer? Has any of it been drawn or released, and how much is in it now?</li>
+<li><b>Weber County Commission and Planning Commission:</b> Most of the dated actions on this page fall in 2026. What set the 2026 schedule for the rewrite, the road vacation and the road deal, and why are they being decided in the same month?</li>
+<li><b>Weber County Clerk/Auditor and County Commission:</b> Have the first two donations, $100,000 at the first unit and $100,000 at the 100th unit, been paid? When were they received, and what were they spent on? (See <a href="#checkit">where to check it yourself</a>.)</li>
+<li><b>Weber County Commission:</b> Powder Mountain has plowed under a 2023 license "at Powder Mountain's own" expense. Under the draft road deal, how much of the overlay tax would go to the resort each year, and who checks the work?</li>
+<li><b>Weber County Commission and Planning Commission:</b> Which part of Utah Code 57-1-46 allows a 1.5% reinvestment fee here, when the usual cap is 0.5%? What does the master association spend the fee on?</li>
+<li><b>Planning Commission and County Commission:</b> Why set public ski terrain at 1,500 acres when about 5,000 acres are public today? Should hike-to and snowcat terrain count toward it? Should the county see the public terrain map more than once a season?</li>
+<li><b>Weber County Commission:</b> If owners up top pay the overlay tax for plowing, why would that money go to the resort, and who checks the work?</li>
+<li><b>Weber County Commission and Planning Commission:</b> The 2015 agreement says some recreation "may be fee-based." What does that allow, and is there any limit? Should the rewrite cap or define the public ski price?</li>
+<li><b>County Commission:</b> The agreement renews automatically every five years after 2046 unless someone gives written notice six months before. Who at the county will track those dates, and will renewals come back for a public hearing?</li>
+<li><b>Planning Commission:</b> The perpetual employee transit commitment is removed, and the replacement study is only at the county's request. What changed conditions justify removing it, and who will ask for the study?</li>
+<li><b>Weber County Commission:</b> The 98 workforce units in the 2015 commitments are not restated, and Powder Mountain's tax increment area shows $0 for affordable housing. Where will the 20 to 40 beds be, who will check them, and when?</li>
+<li><b>Weber County Redevelopment Agency:</b> Nordic Village's plan keeps 10% of the increment for housing. What housing will it build, where, and for whom, and what happens if that changes later?</li>
+<li><b>Huntsville Planning Commission and Town Council:</b> The June draft allowed 5 large events a year and shuttle drop-offs for a member-only site. Are those terms in the Dec. 10 ordinance, and were the financial terms residents asked about disclosed?</li>
+<li><b>Ogden Valley City sponsors:</b> The state said the boundary was the sponsors' decision. What led them to leave Powder Mountain and Snowbasin out and include Nordic Valley?</li>
+<li><b>Weber County Commission:</b> Voters approved incorporation on Nov. 5, 2024. Why were the Nordic Village PIDs (Nov. 20, 2024) and project area plan (Dec. 2024) adopted before the new city took office?</li>
+<li><b>Weber School District board:</b> Your share of new property tax at Powder Mountain was $901,678 last year and is authorized up to $45.8 million through 2036. What has the district received in return, and when did the board approve it?</li>
+<li><b>Weber County Redevelopment Agency:</b> What has the $7.46 million paid for so far? Why does the project report $0 in affordable housing funds?</li>
+<li><b>Weber County Commission:</b> With homes there valued at $2 million to $15 million each and lots selling faster than nearby subdivisions (state report), is the increment still needed through 2036? Can the agreement end early?</li>
+<li><b>County Commission and Weber School District:</b> With Powder Mountain's project area running to 2036 and Nordic Village's starting by 2029, how much of both entities' new tax from the two resort areas will be going to the projects each year?</li>
 <li><b>Weber County Planning Division</b> (Tammy Aydelotte, 801-399-8794): Why did the hearing move from Dec. 1 to Thursday, Dec. 10? Why does the rewrite use the same file number as the Earl's Village change?</li>
 <li><b>Weber County Commission</b> (801-399-8406): What is the value of the Summit Pass and Spring Park roads being made private, and who maintains them now?</li>
 <li><b>Commission and Planning Commission:</b> Why were the 98 workforce housing units and employee transit not restated? What replaces public access to all recreation facilities?</li>
@@ -253,6 +880,10 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 <h2 id="s10">People and groups in the record</h2>
 <ul>
 <li><b>Summit Mountain Holding Group</b>: the developer named in the agreement.</li>
+<li><b>Brandi Hammon</b>: one of six Ogden Valley incorporation sponsors; president of Powder Mountain since Nov. 2025, after serving as its chief revenue officer; founded Mountain Luxury Real Estate and Lodging (<a href="https://www.saminfo.com/faces-and-places/brandi-hammon-named-president-of-powder-mountain">SAM Magazine, Nov. 5, 2025</a>). Told Utah Business, "I was part of the incorporation process for Ogden Valley."</li>
+<li><b>Shanna Francis</b>: one of six incorporation sponsors; co-founded The Ogden Valley News in 1998; ran for Ogden Valley City mayor in 2025 and lost the general election to Janet Wampler.</li>
+<li><b>Jeannie Wendell</b>: one of six incorporation sponsors; co-founded The Ogden Valley News in 1998.</li>
+<li><b>Mark Ferrin, Richard Webb and Nick Dahlkamp</b>: the other incorporation sponsors (Ferrin primary sponsor; Dahlkamp project manager).</li>
 <li><b>Brooke Hontz</b>: agent for Summit Mountain Holding Group on ZDA2026-05; applicant on Huntsville's Powder Beach rezone.</li>
 <li><b>Tammy Aydelotte</b>: county planner presenting the staff report.</li>
 <li><b>Sean Wilkinson</b>: Weber County Community Development Director; signs the road vacation petition; proposed the new application fee structure on Oct. 26.</li>
@@ -270,9 +901,26 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 </ul>
 
 <p>Related Hive case files: <a href="weber-hive-powder-mountain-water.html">Powder Mountain water (E6863)</a> · <a href="weber-hive-then-vs-now.html">Then vs. Now</a> · <a href="weber-fire-district-growth.html">Weber Fire District growth</a> · <a href="westbridge-meadows.html">Westbridge Meadows (same Dec. 10 meeting)</a> · <a href="https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html">Who Decides, Part 3: MIDA</a> · <a href="https://webercountyhive.substack.com/">Read the Hive on Substack</a></p>
+<div class="key" id="pm-all-2" style="border-color:var(--blue)"><b>Everything Powder Mountain in Hive records.</b> Every page connects back here.
+<ul style="margin:6px 0 0">
+<li><a href="powder-mountain-rewritten-agreement.html">The rewritten development agreement (this page)</a> · <a href="powder-mountain-rewritten-agreement-plain.html">plain-words version</a></li>
+<li><a href="powder-mountain-rewritten-agreement.html#ski">Public skiing: today vs. the rewrite</a> · <a href="powder-mountain-rewritten-agreement.html#gives">What the county gives, what the developer gives</a></li>
+<li><a href="powder-mountain-rewritten-agreement.html#roadmoney">Who has paid for the roads (2013 bonds, overlay tax)</a> · <a href="powder-mountain-rewritten-agreement.html#publicmoney">Public money since 2013</a> · <a href="powder-mountain-rewritten-agreement.html#leads">Open leads</a></li>
+<li><a href="weber-hive-powder-mountain-water.html">Powder Mountain water rights (E6863)</a></li>
+<li><a href="weber-hive-then-vs-now.html">Then vs. Now: the second way off the mountain</a></li>
+<li><a href="weber-fire-district-growth.html">Weber Fire District growth: service to the Cache County side</a></li>
+<li><a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Powder Beach rezone, Huntsville (same agent, Dec. 10)</a></li>
+<li><a href="https://weber-county-hive.github.io/Unelected-Power/who-decides-part-3-mida.html">Who Decides, Part 3: MIDA</a></li>
+</ul></div>
 
 <details id="sources"><summary><b>Sources and how each was read</b></summary>
 <ul>
+<li>Weber County valuation notices for parcel 22-402-0006 (<a href="https://www.webercountyutah.gov/valnotice/2024/22-402-0006.pdf">2024</a>, <a href="https://www.webercountyutah.gov/valnotice/2025/22-402-0006.pdf">2025</a>, <a href="https://www.webercountyutah.gov/valnotice/2026/22-402-0006.pdf">2026</a>), read from the PDF text; county combined notices of proposed tax increases (<a href="https://www.webercountyutah.gov/Clerk_Auditor/documents/fy-combined-ad-2025.pdf">2025</a>, <a href="https://ogdenvalley.gov/wp-content/uploads/2026/07/WeberCountyCombinedAd2026.pdf">2026</a>), read through a tool that returns a summary of the text; Brian Head, Black Rock, KPCW and Salt Lake Tribune records for the comparison table — search excerpts</li>
+
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/H3-2-%20Development%20Agreement%20Nordic%20Area.pdf">Nordic Village zoning development agreement, Dec. 20, 2022 staff report and Attachment A (Section 14)</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/9.30.25%20CC%20Nordic%20DA_Final_%20c.pdf">ZDA2025-09 staff report</a>; <a href="https://www.utah.gov/pmn/sitemap/noticehistory/277019.html">County Commission agenda, Sept. 30, 2025</a>; <a href="https://webercountyutah.gov/commission/documents/minutes/min_03252025_2.pdf">County Commission minutes, March 25, 2025 (VAC 2025-04)</a>; <a href="https://webercountyutah.gov/planning/documents/uploads/2026%20AR%20April%2022%20Adm%20Review%20Minutes_Approved.pdf">Administrative review minutes, April 22, 2026</a> — read through a tool that returns a summary of the text</li>
+
+<li><a href="https://le.utah.gov/xcode/Title57/Chapter1/C57-1-S46_2026050620260506.pdf">Utah Code 57-1-46</a> (effective May 6, 2026) — read from the state code and a search excerpt; draft agreement §4.7 and §7, packet pp. 81–82 and 85–86 — read from OCR of the scanned packet</li>
+
 <li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Agenda.pdf">Weber County Planning Commission agenda, Dec. 10, 2026</a> — text extraction</li>
 <li><a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Packet_Scanned.pdf">Dec. 10 packet (scanned, 412 pages)</a>: staff report ZDA2026-05 pp. 65–70; draft amended and restated agreement pp. 73–102 — read by text recognition of the scanned pages</li>
 <li><a href="https://www.webercountyutah.gov/news/post.php?id=335">County notice, Nov. 25, 2026: Notice of Rescheduled Hearing (Powder Mountain)</a> — page text</li>
@@ -288,6 +936,26 @@ F["Dec. 15, 10 AM<br>County Commission:<br>make Summit Pass and<br>Spring Park r
 <li><a href="https://huntsvilleutah.gov/documents/270/Ordinance_2026.12.10.pdf">Huntsville Ordinance 2026-12-10</a> and Notice of Public Hearing (Nov. 30, 2026) — rendered pages</li>
 </ul>
 <p class="small">"Search summary" means the document was read through a tool that returns a summary of its text, not by viewing rendered pages.</p>
+<ul>
+<li>Dec. 10 packet: draft agreement definitions §4.4.2 (p. 78) and §4.4.9 Public Ski Terrain (pp. 80–81) — text recognition of the scanned pages, checked against the rendered pages, Dec. 6, 2026</li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_03262013.pdf">Commission minutes, March 26, 2013</a> (MOU with Summit Mountain Holding Group) — search excerpt</li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_05072013.pdf">Commission minutes, May 7, 2013</a> (Contract C2013-147, Bonneville Research) — summary of the text</li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_08202013.pdf">Commission minutes, Aug. 20, 2013</a> (Resolution 21-2013) — search excerpt</li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20Parameters%20Resolution%20(super)%20-%20Weber%20Co%20Summit%20Mountain%20Assessment%20Area%20Refunding%202020.docx">2020 refunding parameters resolution</a> — search excerpt</li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_09292020.pdf">Commission minutes, Sept. 29, 2020</a> (Resolution 32-2020) — summary of the text</li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/G3min1215%202020.docx">Commission minutes, Dec. 15, 2020</a> (Resolution 44-2020) and <a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20%20Rpt%20800%202021%20Tax%20Rates.pdf">2021 Form PT-800</a> — search excerpts</li>
+<li><a href="https://webercountyutah.gov/commission/documents/uploads/H4%20%20Form%20693%20Tax%20Rate%20Summary%20for%20Commission.pdf">Tax rate summary, June 11, 2024</a> — search excerpt</li>
+<li>Commission work session, Nov. 30, 2026 (road maintenance agreement) — from a published meeting summary; minutes not yet posted</li>
+<li><a href="https://www.webercountyutah.gov/Transparency/CAFR/Weber%20County%20UT%20CAFR%202012.pdf">Weber County financial report 2012</a> (MOU) and <a href="https://www.webercountyutah.gov/Transparency/CAFR/Weber%20County%20CAFR%202013%20FINAL%20Secured.pdf">2013</a> (bond issue) — search excerpts</li>
+<li><a href="https://www.webercountyutah.gov/Transparency/CAFR/2025-weber-county-final.pdf">Weber County Annual Comprehensive Financial Report 2025</a>, Note 9.D special assessment bonds and MD&amp;A — summary of the text</li>
+<li><a href="https://www3.co.weber.ut.us/min_pdf/min_11242020.pdf">Commission minutes, Nov. 24, 2020</a> (Resolution 41-2020) — search excerpt</li>
+<li><a href="https://webercountyutah.gov/commission/documents/uploads/H2%20%20PH%20Summit.pdf">Staff report VAC 2024-01, Nov. 19, 2024</a> and <a href="https://www.webercountyutah.gov/commission/documents/uploads/G9License%20for%20Summit--snow%20removal%20(20231208).pdf">snow removal license, Dec. 2023</a> — search excerpts</li>
+<li><a href="https://goedcommunity.utah.gov/RDA/s/rda-project-area-yearly-audit/a39Pl00000GSj7RIAT/2025-summit-eden">Utah GOED RDA yearly reports: Summit Eden Powder Mountain Community Development Project, 2024 and 2025, with Weber County and Weber School District entity reports</a> — read on the rendered public pages</li>
+<li><a href="https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-Incorporation-Feasibility-Study-FINAL.pdf">Ogden Valley incorporation feasibility study (LRB, Dec. 2023)</a> pp. 5, 13, 21, 25, 26, 33 and <a href="https://ltgovernor.utah.gov/wp-content/uploads/Ogden-Valley-First-Public-Hearing-Answers.pdf">first public hearing answers</a> — summaries of the text</li>
+<li>KSL incorporation coverage, 2024; SAM Magazine (Nov. 5, 2025) and Utah Business (Nov. 4, 2025) on Brandi Hammon; sponsors' overview on mountainluxury.com — search excerpts</li>
+<li><a href="https://ogden-valley.blogspot.com/2013/04/">Ogden Valley Utah Forum, April 2013</a>, quoting the Standard-Examiner on the 2013 rezone — search excerpt</li>
+<li>News, for context only: Salt Lake Tribune (2013, Bonneville Research); Standard-Examiner (Oct. 23, 2013; June 1, 2015); KPCW (June 13, 2024); Salt Lake Tribune (2025); TownLift (Aug. 2026); SnowBrains (2026)</li>
+</ul>
 </details>
 
 </main>
