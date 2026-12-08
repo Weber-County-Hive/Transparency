@@ -571,3 +571,13 @@ var HBX = {
   var showTop = function () { top.style.display = window.scrollY > 900 ? "block" : "none"; };
   window.addEventListener("scroll", showTop, { passive: true }); showTop();
 })();
+
+
+// Metricool website stats (Weber County Hive brand). Added Dec. 7, 2026.
+(function () {
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://tracker.metricool.com/resources/be.js';
+  s.onload = function () { if (window.beTracker) window.beTracker.t({ hash: '468d312dc854525649103ce740208b0a' }); };
+  document.head.appendChild(s);
+})();
