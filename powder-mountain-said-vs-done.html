@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Powder Mountain Since 2013: What Was Said, What Changed, What the Public Gave</title>
+<meta name="description" content="Powder Mountain since 2013: owner statements next to what changed, public ski acres, the roads, the snow tax and snowblower, the fire station, and what the public gave and got.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<style>
+  :root{
+    --navy:#1b2a4a; --blue:#1f5fbf; --light:#eef3fb; --line:#cfd9ea;
+    --ink:#1b2a4a; --muted:#4a5a78; --ok:#1e7a46; --okbg:#e7f5ec; --open:#8a5a00; --openbg:#fff4dc;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6}
+  header.top{background:var(--navy);color:#fff;padding:18px 16px}
+  header.top .brand{font-family:Arial,Helvetica,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  header.top h1{margin:6px 0 4px;font-size:34px;line-height:1.2}
+  header.top .sub{font-size:19px;opacity:.95}
+  .dates{font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:10px;opacity:.85}
+  main{max-width:900px;margin:0 auto;padding:0 16px 40px}
+  h2{font-size:28px;margin:44px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--blue)}
+  h3{font-size:22px;margin:26px 0 8px}
+  a{color:var(--blue)}
+  .plain{background:var(--light);border-left:6px solid var(--blue);padding:14px 16px;margin:14px 0;border-radius:4px}
+  .plain b.lbl{display:block;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);margin-bottom:4px}
+  .key{border:2px solid var(--navy);padding:14px 16px;border-radius:6px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  tr:nth-child(even) td{background:#f7f9fd}
+  .tablewrap{overflow-x:auto}
+  .tag{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;padding:2px 8px;border-radius:10px;white-space:nowrap}
+  .tag.doc{background:var(--okbg);color:var(--ok)}
+  .tag.open{background:var(--openbg);color:var(--open)}
+  .pending{background:var(--openbg);border:1px dashed var(--open);padding:12px 14px;border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+  .counter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .counter div{flex:1 1 150px;background:var(--light);border:1px solid var(--line);border-radius:6px;padding:10px;text-align:center;font-family:Arial,Helvetica,sans-serif}
+  .counter b{display:block;font-size:30px;color:var(--navy)}
+  .counter span{font-size:14px;color:var(--muted)}
+  #map{height:420px;border:2px solid var(--navy);border-radius:6px;margin:12px 0}
+  .mermaid{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px;margin:14px 0;text-align:center}
+  .checker{border:2px solid var(--blue);border-radius:8px;padding:16px;margin:16px 0;background:#fbfdff}
+  .checker label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;margin:12px 0 4px}
+  .checker select{width:100%;font-size:18px;padding:8px;border:1px solid var(--line);border-radius:4px}
+  .checker button{margin-top:14px;font-size:19px;padding:10px 18px;background:var(--blue);color:#fff;border:0;border-radius:6px;cursor:pointer}
+  #result{margin-top:14px;font-size:19px}
+  details{border:1px solid var(--line);border-radius:6px;margin:12px 0;padding:8px 14px}
+  summary{cursor:pointer;font-weight:bold;font-size:20px}
+  .gloss dt{font-weight:bold;margin-top:12px}
+  .gloss dd{margin:2px 0 0 0}
+  .small{font-size:16px;color:var(--muted)}
+  footer{background:var(--navy);color:#fff;padding:18px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;text-align:center}
+  footer a{color:#cfe0ff}
+  ol.steps li{margin-bottom:10px}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.hs-toc a{font:600 15px Arial,sans-serif;background:#eef3fb;border:1px solid #cfd9ea;border-radius:6px;padding:6px 10px;text-decoration:none;color:#1b2a4a}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+
+.bars{margin:14px 0}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.bar .bl{flex:0 0 42%}
+.bar .bv{display:block;background:var(--blue);color:#fff;font-weight:bold;padding:6px 10px;border-radius:4px;min-width:48px}
+#waitout{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.wbar{height:30px;background:var(--blue);border-radius:4px;margin:4px 0 10px}
+.wbar.v{background:#7a8aa6}
+@media(max-width:600px){.bar .bl{flex-basis:50%}}
+table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
+
+.gcard{border:1px solid var(--line);background:#fff;padding:16px;margin:0 0 16px;border-radius:6px}
+.gcard h4{font-size:20px;margin:0 0 6px;color:var(--navy)}
+.gcard .gv{font-size:16px;margin:0 0 8px;color:var(--navy)}
+.grow{display:grid;grid-template-columns:170px 64px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px dashed var(--line)}
+.grow .c{font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);padding-top:5px}
+.grow .g{font-weight:700;font-size:28px;line-height:1;color:var(--navy);text-align:center}
+.grow .g.na{font-size:14px;font-weight:400;color:var(--muted);padding-top:6px}
+.grow .w{font-size:17px;color:var(--ink);line-height:1.55}
+.grow.ov{border-top:2px solid var(--navy)}
+table.gtable td,table.gtable th{text-align:center;vertical-align:middle}
+table.gtable td:first-child,table.gtable th:first-child{text-align:left}
+table.gtable td b{font-size:20px}
+@media (max-width:640px){.grow{grid-template-columns:1fr 56px}.grow .w{grid-column:1 / -1}}
+
+.mbars{border:1px solid var(--line);border-radius:6px;padding:16px;background:#fff;font-family:Arial,Helvetica,sans-serif}
+.mb-title{font-size:19px;font-weight:bold;color:var(--navy);margin:0 0 12px}
+.mb-row{margin:0 0 14px}
+.mb-lab{font-size:17px;color:var(--navy);margin:0 0 4px}
+.mb-line{display:flex;align-items:center;gap:10px}
+.mb-bar{display:block;height:30px;border-radius:4px;min-width:5px}
+.mb-lab b{font-size:18px}
+.mb-val{font-size:18px;font-weight:bold;color:var(--navy);white-space:nowrap}
+
+.slider{margin:12px 0 18px}
+.sl-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px;font-family:Arial,Helvetica,sans-serif}
+.sl-hint{font-size:15px;color:var(--muted);text-align:center}
+.sl-btn{font-size:22px;line-height:1;padding:8px 16px;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:6px;cursor:pointer}
+.sl-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch}
+.sl-card{flex:0 0 min(85%,360px);scroll-snap-align:start;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:6px;background:#fff;padding:14px 16px;font-size:17px;line-height:1.5}
+.sl-n{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:var(--muted);margin:0 0 6px;letter-spacing:.04em}
+.sl-all summary{font-family:Arial,Helvetica,sans-serif;font-size:15px;cursor:pointer;color:var(--blue)}
+
+.flowsteps{margin:14px 0 18px;font-family:Arial,Helvetica,sans-serif}
+.fs-step{border:2px solid var(--navy);border-radius:8px;padding:12px 14px;background:#fff}
+.fs-k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:bold}
+.fs-t{font-size:20px;font-weight:bold;color:var(--navy);margin:2px 0 4px}
+.fs-d{font-size:17px;line-height:1.45;color:var(--ink)}
+.fs-arrow{text-align:center;font-size:28px;color:var(--blue);line-height:1.2}
+.piebox{display:flex;flex-wrap:wrap;gap:18px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:16px;background:#fff;margin:14px 0;font-family:Arial,Helvetica,sans-serif}
+.pie{width:200px;height:200px;border-radius:50%;flex:none}
+.pie-title{font-size:19px;font-weight:bold;color:var(--navy);width:100%}
+.pie-leg{flex:1;min-width:200px}
+.pie-leg div{display:flex;align-items:center;gap:10px;font-size:17px;margin:6px 0;color:var(--ink)}
+.pie-leg i{display:inline-block;width:18px;height:18px;border-radius:3px;flex:none}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style id="hive-fold">
+.ckey{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:Arial,sans-serif;font-size:16px;margin:10px 0 14px;color:var(--navy)}.ckey i{display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.mm{display:flex;flex-direction:column;gap:10px;margin:8px 0 14px}.mm-row{display:grid;grid-template-columns:1.1fr 30px 1.6fr 1.3fr;gap:10px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:12px;background:#fff;font-family:Arial,sans-serif;font-size:17px;line-height:1.35}
+.mm-who{font-weight:bold;color:var(--navy);border-left:6px solid;padding-left:10px}.mm-dot{display:none}.mm-arrow{font-size:26px;color:var(--navy);text-align:center}.mm-amt{font-weight:bold;color:var(--navy)}.mm-amt a{font-weight:normal;font-size:15px}
+.tl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:8px;background:#fff;padding:14px}.tl{min-width:720px;font-family:Arial,sans-serif}
+.tl-axis{position:relative;height:24px;margin-left:210px;border-bottom:2px solid var(--navy)}.tl-tick{position:absolute;transform:translateX(-50%);font-size:14px;color:var(--navy)}
+.tl-row{display:flex;align-items:center;margin-top:12px}.tl-lab{width:200px;flex:0 0 200px;padding-right:10px;font-size:15px;font-weight:bold;color:var(--navy)}.tl-track{position:relative;flex:1;height:34px;background:#f3f6fb;border-radius:4px}
+.tl-bar{position:absolute;top:0;height:34px;border-radius:4px;color:#fff;font-size:13px;font-weight:bold;line-height:34px;padding-left:8px;white-space:nowrap;overflow:hidden;box-sizing:border-box}
+.tl-mark{position:absolute;top:6px;width:14px;height:22px;margin-left:-7px;background:var(--navy);clip-path:polygon(50% 100%,0 0,100% 0)}.tl-list{font-size:16px;margin:10px 0 4px}
+summary.sec-sum{list-style:none;cursor:pointer}summary.sec-sum::-webkit-details-marker{display:none}summary.sec-sum h2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+summary.sec-sum h2::after{content:"▾";font-size:22px;color:var(--blue);flex:0 0 auto}details.sec:not([open])>summary.sec-sum h2::after{content:"▸ tap to open";font-size:14px;font-family:Arial,sans-serif;font-weight:normal}
+details.sec:not([open])>summary.sec-sum h2{margin-bottom:6px}
+.jump-sum{display:none;cursor:pointer;font-family:Arial,sans-serif;font-size:18px;font-weight:bold;color:#fff;background:var(--navy);padding:12px 16px;border-radius:8px;list-style:none}.jump-sum::-webkit-details-marker{display:none}
+.totop{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--navy);color:#fff!important;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;padding:10px 14px;border-radius:24px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25);display:none}
+@media (max-width:700px){.jump-sum{display:block}.mm-row{grid-template-columns:1fr}.mm-arrow{display:none}.mm-row{gap:6px}details.sec:not([open])>summary.sec-sum h2{margin-top:0;font-size:22px}details.sec:not([open]){padding-top:10px;padding-bottom:6px}}
+@media print{.totop,.jump-sum{display:none}}
+</style></head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · Case File · Weber County · TR 100.32</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+
+
+<header class="top">
+  <div class="brand">Transparency · Case File · Weber County</div>
+  <h1>Powder Mountain Since 2013: What Was Said, What Changed, What the Public Gave</h1>
+  <div class="sub">Owner statements next to what changed: public ski acres, lifts, passes and prices, the roads, the snow tax and the snowblower, the fire station, and what the public gave and got.</div>
+  <div class="dates">Call number TR 100.32 · Posted Dec. 13, 2026 · Data current as of Dec. 13, 2026</div>
+</header>
+<main>
+<div class="key" style="border-color:var(--blue)"><b>Connected pages.</b>
+<ul style="margin:6px 0 0">
+<li><a href="powder-mountain-rewritten-agreement.html">Powder Mountain's Rewritten Agreement</a>: the full case file (the money, the roads, the grades) · <a href="powder-mountain-rewritten-agreement-plain.html">plain words</a></li>
+<li><a href="https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html">The Boundary That Left Them Out</a>: why Powder Mountain and Snowbasin are outside Ogden Valley City</li>
+<li><a href="https://weber-county-hive.github.io/PIDS-Utah/mount-ogden-pid-ratchford.html">Snowbasin's $300 million districts</a> · <a href="https://weber-county-hive.github.io/PIDS-Utah/nordic-village-case-file.html">Nordic Village case file</a> · <a href="https://weber-county-hive.github.io/PIDS-Utah/how-pids-work.html">How PIDs work</a></li>
+<li><a href="weber-hive-powder-mountain-water.html">Wells at the Top: Powder Mountain's water</a> · <a href="weber-hive-then-vs-now.html">Then vs. Now: earlier plans and later approvals in Ogden Valley</a></li>
+<li><a href="weber-fire-district-growth.html">Paying for the Next Station: Weber Fire District growth</a> (<a href="weber-fire-district-growth-part-3.html">Part 3: PIDs and developers</a>)</li>
+<li><a href="weber-county-tax-increases-since-2019.html">Every Weber County property tax increase since 2019</a> · <a href="https://weber-county-hive.github.io/Taxation/ogden-valley-1-4-million-assumption.html">The $1.4 Million Assumption: Ogden Valley's budget</a></li>
+<li><a href="gage-froerer-debt-votes.html">Gage Froerer's debt votes</a></li>
+</ul>
+<b style="display:block;margin-top:10px">Bills and laws.</b>
+<ul style="margin:6px 0 0">
+<li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-sb228.html">S.B. 228 (2019), the Public Infrastructure District Act</a></li>
+<li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb17.html">H.B. 17 (2026), PID boards must meet inside their districts</a></li>
+<li><a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-hb507.html">H.B. 507 (2026), PID dissolution and buyer disclosure</a></li>
+<li><a href="https://le.utah.gov/~2026/bills/static/HB0422.html">H.B. 422 (2026), PID board conflict-of-interest disclosures</a>: filed as not passed, March 6, 2026</li>
+<li><a href="sb258-preliminary-municipalities.html">S.B. 258 (2024), preliminary municipalities</a></li>
+</ul>
+<b style="display:block;margin-top:10px">In the Hive Encyclopedia.</b>
+<ul style="margin:6px 0 0">
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-mountain">Powder Mountain</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#summit-mountain-holding-group">Summit Mountain Holding Group</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-haven-real-estate">Powder Haven Real Estate</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-mountain-water-district">Powder Mountain Water District</a></li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#brandi-hammon">Brandi Hammon</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jennifer-stickler">Jennifer Stickler</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#gage-froerer">Gage Froerer</a></li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#snowbasin">Snowbasin</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#mount-ogden-pids">Mount Ogden PIDs</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#davy-ratchford">Davy Ratchford</a></li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#weber-fire-district">Weber Fire District</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#weber-school-district">Weber School District</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ogden-valley-city">Ogden Valley City</a></li>
+</ul></div>
+<div class="key"><b>The short version.</b> Since Reed Hastings took over in 2023, Powder Mountain's public ski area has gone from all 8,464 acres to about 5,000. The rewrite would set a written floor of 1,500. Two public lifts became private three months after he said public lifts "will stay public," and the pass cap ended. The county is now weighing making two roads private, paying the resort the snow tax plus a county snowblower to plow, and an agreement that runs to 2066. The public side also gained new lifts, cheaper night skiing and a planned $40 million expansion. Every item below is from a record or quoted source.</div>
+<div id="coming-up" style="border:4px solid #1f5fbf;border-radius:10px;padding:18px 22px;margin:22px 0;background:#f2f6fc;font-size:1.15em;line-height:1.5;">
+<div style="font-size:1.45em;font-weight:bold;color:#1b2a4a;margin-bottom:8px;">Coming up: the public can attend</div>
+<p style="margin:6px 0;"><b>Mon., Dec. 14, 1 PM</b>: Weber County Commission work session. On the agenda: the rewritten Powder Mountain agreement and the Summit Pass road vacation. Commission Office, Room 365, 2380 Washington Blvd., Ogden. Open to the public; the notice says no public comment will be taken. <a href="https://www.utah.gov/pmn/sitemap/notice/1130653.html">Notice</a></p>
+<p style="margin:6px 0;"><b>Tue., Dec. 15, 10 AM</b>: <b>Public hearing</b> on making Summit Pass and Spring Park roads private (item H10). Commission Chambers, Weber Center, 2380 Washington Blvd., Ogden. In person only. Public comment is 3 minutes per person. <a href="https://www.utah.gov/pmn/sitemap/notice/1130675.html">Notice</a></p>
+<p style="margin:6px 0;"><b>January 2027</b>: The Planning Commission tabled the rewrite to its January meeting (date not posted yet). It has 44 days from Dec. 10 to make its recommendation.</p>
+<p style="margin:8px 0 0;font-size:.9em;">Can't go? Ask the Weber County Commission office how to send a written comment before the hearing. <a href="#ask">Questions to ask</a></p>
+</div>
+<div id="cache-side" style="border:4px solid #b23a3a;border-radius:10px;padding:20px 22px;margin:22px 0;background:#fff;font-size:1.15em;line-height:1.5;">
+<div style="font-size:1.5em;font-weight:bold;color:#1b2a4a;margin-bottom:8px;">About 3,000 public acres would have no written protection</div>
+<p style="margin:6px 0 14px;">The 1,500-acre floor in the rewrite covers <b>only the Weber County side</b> of Powder Mountain (KUER, Dec. 8, 2026). Most of the public terrain the resort advertises sits on the other side of the county line.</p>
+<div style="font-weight:bold;margin-bottom:6px;">The resort's about 5,000 public acres, split by county (our estimate)</div>
+<div style="display:flex;height:64px;border-radius:6px;overflow:hidden;font-weight:bold;color:#fff;font-size:.95em;text-align:center;">
+<div style="width:30%;background:#1b2a4a;display:flex;align-items:center;justify-content:center;padding:0 4px;">1,500 Weber<br>protected</div>
+<div style="width:10%;background:#5b6b8c;display:flex;align-items:center;justify-content:center;padding:0 4px;">~500</div>
+<div style="width:60%;background:#b23a3a;display:flex;align-items:center;justify-content:center;padding:0 4px;">~3,000 Cache County: nothing in writing</div>
+</div>
+<div style="font-size:.85em;color:#444;margin:6px 0 14px;">Navy: the written floor. Gray: the rest of the roughly 2,000 Weber-side acres open this season, which the floor would not protect. Red: our estimate of the Cache County share.</div>
+<ul style="margin:0 0 10px 1.1em;padding:0;">
+<li><b>Resort-wide:</b> the resort advertises about 5,000 public acres across Weber and Cache counties (KUER).</li>
+<li><b>Weber side open to the public:</b> about 1,700 acres last winter, with historically poor snow, and a little over 2,000 this season (KUER).</li>
+<li><b>Cache side:</b> by that arithmetic, roughly 3,000 public acres are in Cache County. That is our estimate, because the published figures are not all measured the same way.</li>
+<li><b>In writing for the Cache side:</b> nothing. The rewrite is a Weber County agreement, and its public-terrain floor stops at the county line.</li>
+<li><b>Even on the Weber side,</b> the floor is about 500 acres below what is open to the public this season.</li>
+<li>The main lodge and Hidden Lake Lounge are in Cache County (state feasibility study).</li>
+</ul>
+<p style="margin:10px 0 0;"><b>The resort's own words:</b> its current county agreement guarantees no public skiable acres (KUER). The CEO calls 1,500 the minimum it can keep providing "even in bad snow years."</p>
+<p style="margin:10px 0 0;"><a href="#ask">Questions for Weber and Cache counties</a></p>
+</div>
+<div id="map" style="height:360px;border-radius:8px;margin:18px 0;"></div>
+<p class="small">Map points are approximate.</p>
+<details class="sec" data-sec="tree" open><summary class="sec-sum"><h2 id="tree">Who owns what, and where the money goes</h2></summary>
+<p class="small">Each line is a tie in a public record, named under each box. Tap a name to open its Hive Encyclopedia card.</p>
+<style>
+.htree{font-size:1.08em;line-height:1.5;margin:16px 0 26px}
+.htree ul{list-style:none;margin:0;padding-left:26px;border-left:3px solid #a98f4f}
+.htree>ul{padding-left:0;border-left:none}
+.htree li{margin:10px 0;position:relative}
+.htree ul ul>li:before{content:"";position:absolute;left:-26px;top:22px;width:22px;border-top:3px solid #a98f4f}
+.htree .n{display:inline-block;background:#fff;border:2px solid #1b2a4a;border-radius:8px;padding:8px 12px;max-width:640px}
+.htree .n.top{background:#1b2a4a;color:#fff}.htree .n.top a{color:#f3e3b3}
+.htree .n.gap{border-style:dashed;border-color:#777;background:#f4f4f4}
+.htree .n b{font-size:1.05em}.htree .r{display:block;font-size:.82em;color:#555;margin-top:2px}
+.htree .n.top .r{color:#dbe7f0}
+</style><div class="htree"><ul><li><div class="n top"><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-mountain">Powder (Powder Mountain and Powder Haven)</a></b><br>The resort and its private community<span class="r">Utah Business, Nov. 2025</span></div><ul><li><div class="n "><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#reed-hastings">Reed Hastings</a></b><br>Majority owner since Sept. 2023; CEO and chairman<span class="r">Salt Lake Tribune; Deseret News</span></div></li><li><div class="n "><b>Greg Mauro</b><br>Co-owner as of April 2023 (original Summit-era investor)<span class="r">Deseret News, April 19, 2023</span></div></li><li><div class="n "><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#brandi-hammon">Brandi Hammon</a></b><br>President since Nov. 2025<span class="r">Utah Business</span></div></li><li><div class="n "><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#summit-mountain-holding-group">Summit Mountain Holding Group LLC</a></b><br>The developer in the county agreement. Manager: Powder Parent LLC. Also listed: Hammon (Manager) and Jennifer Mahon (Governing Person). 3923 N Wolf Creek Dr., Eden.<span class="r">Utah Division of Corporations, read Dec. 7, 2026</span></div><ul><li><div class="n "><b>Powder Brokerage LLC</b><br>Registered April 15, 2024; Hammon Manager, Mahon Governing Person<span class="r">State records</span></div><ul><li><div class="n "><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-haven-real-estate">Powder Haven Real Estate</a></b><br>Sells Powder Haven lots ("about 3 million bucks"); Hammon is broker<span class="r">State records; In Depth video</span></div></li></ul></li><li><div class="n "><b>Powder Haven Property Management</b><br>Same two names listed<span class="r">State records</span></div></li><li><div class="n "><b>Powder Haven Club</b><br>Same two names listed<span class="r">State records</span></div></li></ul></li></ul></li><li><div class="n top"><b>Where the money goes</b><br>Public and private streams<span class="r">Powder Mountain case file</span></div><ul><li><div class="n "><b>1.5% fee on every sale</b><br>Goes to the resort's private master association, not the county<span class="r">Draft agreement §7</span></div></li><li><div class="n "><b>Summit Eden tax growth</b><br>$7.46 million so far, from county and school shares, to the project area. $0 for housing.<span class="r">State RDA reports</span></div></li><li><div class="n "><b>Summit Road snow tax</b><br>$180,583 (2024), paid by owners up top. The draft road deal would pay it to the resort, plus a county snowblower.<span class="r">Res. 32-2020; Nov. 30, 2026 work session</span></div></li><li><div class="n "><b><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#powder-mountain-water-district">Powder Mountain Water and Sewer Improvement District</a></b><br>Board includes Commissioner Jim Harvey. The chair said multiple members own Powder Haven real estate. Operations moved to a private contractor.<span class="r">Standard-Examiner; Utah Public Notice</span></div></li></ul></li></ul></div>
+</details>
+<details class="sec" data-sec="acres" open><summary class="sec-sum"><h2 id="acres">Public ski acres, then and now</h2></summary>
+
+<div style="max-width:760px;"><div style="margin:10px 0;"><div style="font-size:1.05em;margin-bottom:4px;"><strong>2023: whole resort, all public</strong>: 8,464 acres</div><div style="background:#e8ecf3;border-radius:4px;"><div style="width:100%;background:#1b2a4a;height:28px;border-radius:4px;"></div></div></div><div style="margin:10px 0;"><div style="font-size:1.05em;margin-bottom:4px;"><strong>2024 on: public side</strong>: about 5,000 acres</div><div style="background:#e8ecf3;border-radius:4px;"><div style="width:59%;background:#1b2a4a;height:28px;border-radius:4px;"></div></div></div><div style="margin:10px 0;"><div style="font-size:1.05em;margin-bottom:4px;"><strong>2026–27: open to public, Weber side</strong>: a little over 2,000 acres</div><div style="background:#e8ecf3;border-radius:4px;"><div style="width:24%;background:#1b2a4a;height:28px;border-radius:4px;"></div></div></div><div style="margin:10px 0;"><div style="font-size:1.05em;margin-bottom:4px;"><strong>2025–26: open to public, Weber side</strong>: about 1,700 acres</div><div style="background:#e8ecf3;border-radius:4px;"><div style="width:20%;background:#1b2a4a;height:28px;border-radius:4px;"></div></div></div><div style="margin:10px 0;"><div style="font-size:1.05em;margin-bottom:4px;"><strong>Proposed written floor</strong>: 1,500 acres</div><div style="background:#e8ecf3;border-radius:4px;"><div style="width:18%;background:#b23a3a;height:28px;border-radius:4px;"></div></div></div></div>
+<p style="font-size:.95em;color:#555;">These are not all the same measure. The first two are resort-wide figures from published reports. The two "open" figures are the Weber County side in a given season, as reported by KUER. The floor is from the draft agreement, §4.4.9.</p>
+<div class="plain"><b class="lbl">The Cache County side</b>The 1,500-acre floor covers only the Weber County side. The resort has about 6,100 acres in Weber County (Salt Lake Tribune, Dec. 10, 2026). The resort says it has about 5,000 public acres across both counties, and recent seasons opened about 1,700 to 2,000 public acres on the Weber side (KUER). By that arithmetic, roughly 3,000 of the public acres sit in Cache County. That is our estimate from mixed measures. Powder Mountain's main lodge and Hidden Lake Lounge are in Cache County (state feasibility study). Nothing in the Weber County agreement promises any public skiing on the Cache County side.</div>
+
+</details>
+<details class="sec" data-sec="timeline" open><summary class="sec-sum"><h2 id="timeline">Every step since 2013, in order</h2></summary>
+
+<div class="tablewrap"><table>
+<tr><th>Date</th><th>What happened (source)</th></tr>
+<tr><td style="white-space:nowrap;font-weight:bold;">2013</td><td>Summit Group and investor Greg Mauro buy the resort for $40 million. Day tickets and season passes are capped.<br><span style="font-size:.85em;color:#555;">SLTrib, Sept. 2023</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Sept. 17, 2013</td><td>Weber County issues $17,670,000 in special assessment bonds for roads, water and sewer on the developer's land. Owners repay them.<br><span style="font-size:.85em;color:#555;">2013 county financial report</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Jan. 14, 2015</td><td>The development agreement promises all recreation facilities open to the public, some for a fee. It also lists about 98 workforce housing units, employee transit and a second public road.<br><span style="font-size:.85em;color:#555;">County staff report, Dec. 10 packet p. 67</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">2017</td><td>The Summit Eden project area starts receiving tax growth from county and school district shares, up to $77.7 million through 2036.<br><span style="font-size:.85em;color:#555;">State RDA reports</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Sept. 29, 2020</td><td>The county creates the Summit Road snow tax. Plowing up there costs "over $50,000/mile," against about $7,000 elsewhere in the valley.<br><span style="font-size:.85em;color:#555;">Commission minutes, Res. 32-2020</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">2022</td><td>An agreement amendment lets county staff approve "slight and inconsequential" changes without a vote.<br><span style="font-size:.85em;color:#555;">Dec. 10 staff report</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">April–Sept. 2023</td><td>Reed Hastings buys most of the Summit founders' stake, then becomes majority owner with $100 million. He says: "We're committed to this mountain having public access forever," and "the lifts that we have that are public will stay public." He says caps stay. The local residents' pass perk ends.<br><span style="font-size:.85em;color:#555;">SLTrib, Sept. 6, 2023</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Dec. 2023</td><td>His letter makes the Village and Mary's lifts, which were public, homeowner-only, plus a new private Raintree lift. Night skiing drops from $39 to $19. The county licenses the resort to plow county roads at its own expense.<br><span style="font-size:.85em;color:#555;">Hastings letter; county snow removal license</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Feb. 2024</td><td>The season-pass cap ends after more than 50 years. The pass rises from $1,259 to $1,499, and seniors 75 and older no longer ski free.<br><span style="font-size:.85em;color:#555;">SnowBrains; Local Freshies</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">March 29, 2024</td><td>A new letter promises 1,047 acres of new public terrain (DMI). The same letter buys the Davenport area for the private side.<br><span style="font-size:.85em;color:#555;">Powder Mountain blog</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">June 2024</td><td>Public skiable acres fall to about 5,000, from more than 8,000 the winter before. The snow tax reaches $180,583.<br><span style="font-size:.85em;color:#555;">KPCW; county tax rate summary</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Nov. 19, 2024</td><td>The county approves making the end of Summit Pass Road a private right-of-way (VAC 2024-01).<br><span style="font-size:.85em;color:#555;">County staff report</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">2024–25 season</td><td>Private lifts open, and paid parking starts. Day tickets aren't sold on February peak weekends, so only season passholders ski. The resort has left the Indy Pass.<br><span style="font-size:.85em;color:#555;">SLTrib; PeakRankings</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">2025–26 season</td><td>The private Davenport lift opens. The public DMI lift does not open.<br><span style="font-size:.85em;color:#555;">SnowBrains; Powder Mountain blog</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Feb. 10 and July 28, 2026</td><td>Weber Fire District agrees to serve the resort's Cache County side. No dollar terms are posted.<br><span style="font-size:.85em;color:#555;">WFD Res. 04-2026; county ordinance</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">March 2026</td><td>In his video interview, Hastings says: "ultimately we'll have 600 memberships… an entire ski area, multi-thousand acres, just for 600 families." Lots are "about 3 million bucks," with "a couple hundred million in costs and… about twice that in revenues." The same month, the resort announces a $40 million public expansion, with DMI set for 2026–27.<br><span style="font-size:.85em;color:#555;">In Depth with Graham Bensinger, YouTube; Utah Business</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">April 8 and 22, 2026</td><td>County staff approve plan changes and two subdivisions (39 lots) at the staff level, with no Planning Commission vote.<br><span style="font-size:.85em;color:#555;">Administrative review minutes</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">June 2026</td><td>The state report shows $1,386,553 to the Summit Eden project area that year. Housing set-aside: $0.<br><span style="font-size:.85em;color:#555;">State RDA report</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Sept. 2026</td><td>A developer-built fire station, about $6 million, is under way in the Timberline lot. Weber Fire District will run it.<br><span style="font-size:.85em;color:#555;">KSL; staff report</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Oct. 26, 2026</td><td>Commissioners discuss an easement on about 40 acres of county land at Wolf Creek Canyon, limited to avalanche control "while leaving room for future expansion."<br><span style="font-size:.85em;color:#555;">Commission work session minutes</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Nov. 30, 2026</td><td>Work session on a 10-year road deal, which would pay the resort from the snow tax. One county snowblower is discussed as part of the payment.<br><span style="font-size:.85em;color:#555;">Our Powder Mountain case file (minutes not yet posted)</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Dec. 4, 2026</td><td>The county petitions to make part of Summit Pass Road and all of Spring Park Road private. Hearing Dec. 15, 10 AM.<br><span style="font-size:.85em;color:#555;">County notice</span></td></tr><tr><td style="white-space:nowrap;font-weight:bold;">Dec. 8–10, 2026</td><td>Hammon on privatization: "Essentially, we're done." The rewrite sets a 1,500-acre public floor and drops the 98 units, transit, the second road and the 2015 "all recreation" promise. The Planning Commission sets it aside until after Jan. 1.<br><span style="font-size:.85em;color:#555;">KUER; Dec. 10 packet</span></td></tr>
+</table></div>
+
+</details>
+<details class="sec" data-sec="said" open><summary class="sec-sum"><h2 id="said">What was said, and what happened next</h2></summary>
+<p>Each row puts a public statement next to what happened after it. Every statement is quoted from the source named.</p>
+<div class="tablewrap"><table>
+<tr><th>When</th><th>What was said</th><th>What happened</th></tr>
+<tr><td>Sept. 2023</td><td>Hastings: "We're committed to this mountain having public access forever," and "the lifts that we have that are public will stay public." (Salt Lake Tribune)</td><td>Three months later, his Dec. 2023 letter made the Village and Mary's lifts, which serve beginner and intermediate terrain, homeowner-only starting the next season.</td></tr>
+<tr><td>Sept. 2023</td><td>He left open "privatizing some areas of the mountain that are not already lift-serviced." (Salt Lake Tribune)</td><td>Village and Mary's were already lift-served.</td></tr>
+<tr><td>Sept. 2023</td><td>Day tickets would stay capped at 1,500 a day, and season passes capped too. (Salt Lake Tribune)</td><td>Feb. 2024: the season pass cap ended, after more than 50 years.</td></tr>
+<tr><td>Sept. 2023</td><td>"Uncrowded… That is the core brand value." (Salt Lake Tribune)</td><td>Feb. 2025: on peak weekends, day tickets weren't sold and only season passholders could ski.</td></tr>
+<tr><td>Dec. 2023</td><td>"real estate sales help fund lifts and lodges for everyone" (Hastings letter)</td><td>Public side: new and upgraded lifts (Paradise, Timberline, Lightning Ridge access) and night skiing cut from $39 to $19.</td></tr>
+<tr><td>March 29, 2024</td><td>"we're adding more public terrain": 1,047 acres at DMI. The same letter: "we have contracted to buy the adjacent Davenport area… to expand the private terrain." (Powder Mountain blog)</td><td>The private Davenport lift opened for 2025–26. The public DMI lift did not open that season. It is now set for 2026–27, "as soon as conditions allow."</td></tr>
+<tr><td>About March 2026</td><td>"ultimately we'll have 600 memberships… an entire ski area, multi-thousand acres, just for 600 families" (1:40). "It'll be a couple hundred million in costs and… about twice that in revenues" (3:36). Lots are "about 3 million bucks" (4:25). Snow "only partially tracked 24 hours after the powder. So, that's the advantage of the private skiing" (8:17). (In Depth with Graham Bensinger video)</td><td>Same year, the state report shows $1,386,553 of county and school tax growth to the Summit Eden project area, with $0 set aside for housing.</td></tr>
+<tr><td>Dec. 8, 2026</td><td>Brandi Hammon, Powder's CEO and president: privatization is complete. "Essentially, we're done." On the rewrite: "We just didn't think it was a big deal." The resort says its current county agreement guarantees no public skiable acres. (KUER)</td><td>The county's own staff report says the 2015 agreement "does state that all recreation facilities will be available to the public, though some may be fee-based" (Dec. 10 packet, p. 67). The rewrite drops that line.</td></tr>
+</table></div>
+<p><a href="https://www.youtube.com/watch?v=hDuKloe2134" target="_blank" rel="noopener">Watch the interview on YouTube</a>. The times in parentheses are where each quote starts.</p>
+</details>
+<details class="sec" data-sec="public" open><summary class="sec-sum"><h2 id="public">What "public" means in the draft agreement</h2></summary>
+<p>From the draft agreement in the county's Dec. 10, 2026 packet, read from the scanned pages (draft pages 14–17, packet pages 78–81).</p>
+<div class="tablewrap"><table>
+<tr><th>Clause</th><th>Exact words</th><th>What it means</th></tr>
+<tr><td>§4.4.2(d) "Public Ski Product"</td><td>"Developer has sole discretion over pricing, product types, availability and terms of sale, including capacity limits, reservation requirements and blackout dates. However, at least one Public Ski Product must be offered for sale to the general public during each Ski Season."</td><td>"Public" means anyone who buys a ticket or pass at the price the developer sets. There's no price cap, no local, senior or youth rate, and no limit on blackout days. One product a season is enough.</td></tr>
+<tr><td>§4.4.2(e) "Ski Season"</td><td>"Developer decides when each Ski Season starts and ends."</td><td>The developer sets the calendar.</td></tr>
+<tr><td>§4.4.9(a) Minimum</td><td>"not less than one thousand five hundred (1,500) acres of Skiable Terrain"</td><td>About 30% of the roughly 5,000 public acres in published reports. "Skiable Terrain" can be reached "by lift, by hiking, or by snowcat."</td></tr>
+<tr><td>§4.4.9(b) Location</td><td>"Developer may, in its sole discretion, relocate, reconfigure, expand or reduce… Reasons may include snow, weather and climate conditions; terrain and lift availability; operational, safety and environmental needs; and resort economics… A change does not require an amendment."</td><td><b>"Resort economics" is not defined anywhere.</b> It appears once in the 412-page packet. "May include" means the list is examples, not limits. The county may ask for a map "no more than once per Ski Season."</td></tr>
+<tr><td>§4.4.9(c) Operations</td><td>"The length of each Ski Season and its operating days and hours are in the sole discretion of the Developer."</td><td>Passholder-only weekends, like February 2025, would not break the agreement.</td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>As written, 1,500 public acres could mean one high-priced pass, sold on the developer's chosen days, on terrain it can move for any reason, with no public vote. Published price history: the season pass went from $1,259 to about $1,700, and day tickets topped $200 on peak days.</div>
+</details>
+<details class="sec" data-sec="asks" open><summary class="sec-sum"><h2 id="asks">Each ask: what the resort side receives, what it gives, what the public gives up</h2></summary>
+
+<div class="tablewrap"><table>
+<tr><th>The ask</th><th>What the resort side receives</th><th>What it gives, in writing</th><th>What the public gives up</th></tr>
+<tr><td><strong>2013 county bonds</strong> for roads, water and sewer</td><td>$17,670,000 raised up front through county-issued bonds, for work on the developer's private land</td><td>Owners in the assessment area repay the bonds with interest; $8,915,000 was still owed at the end of 2025</td><td>A county pledge to refill the bond reserve if payments fall short, through 2033. No draw found so far.</td></tr>
+<tr><td><strong>Tax-growth project area</strong> (Summit Eden), 2017–2036</td><td>Up to <strong>$77,722,014</strong>; $7,456,159 received so far</td><td>Housing set-aside so far: <strong>$0</strong> (state report)</td><td>That money is allocated to the project instead of school and county budgets. In the latest year, that was $901,678 from the school district and $484,875 from the county.</td></tr>
+<tr><td><strong>2026 rewrite: term</strong></td><td>An end date of 2046, renewals to 2066, and density rights kept after it ends</td><td>No added payment tied to the longer term</td><td>Up to 40 years of terms set now, decided by the county only</td></tr>
+<tr><td><strong>2026 rewrite: housing</strong></td><td>Relief from about 98 deed-restricted workforce housing units</td><td>20 to 40 worker <em>beds</em> within 15 miles, before Phase 2</td><td><strong>Our estimate:</strong> about $39 million. That's 98 homes at the state's own $400,000 starter-home price point (Utah 2025 budget). Seasonal units may be smaller, so treat this as an upper marker.</td></tr>
+<tr><td><strong>2026 rewrite: transit and second road</strong></td><td>Relief from employee transit and a second public road</td><td>Not replaced in the draft</td><td>No second way off the mountain; cost not stated in the records</td></tr>
+<tr><td><strong>Making roads private</strong> (Summit Pass part, Spring Park all; hearing Dec. 15)</td><td>Two county roads become private roads, with access easements</td><td>The resort takes over plowing and upkeep</td><td>Public roads become private. The snow tax ($180,583 in 2024) would pass to the resort for the plowing.</td></tr>
+<tr><td><strong>Bond reserve deposits</strong></td><td>$720,000 released back to the developer later</td><td>$6,000 per permit, held as a cushion for the 2013 bonds</td><td>None, if the bonds are paid</td></tr>
+<tr><td><strong>Donations and the 1.5% fee</strong></td><td>A 1.5% fee on each sale goes to the resort's <em>private</em> association</td><td>Up to $1,550,000 in donations to the county, if all 2,800 units are built and sold</td><td><strong>Our estimate:</strong> if each of the 2,800 units sold once at $1.1 million, the average price of Powder Haven Real Estate's sales, the private fee would raise about <strong>$46 million</strong>. Public donations top out at $1.55 million.</td></tr>
+<tr><td><strong>Outside the city line</strong></td><td>No Ogden Valley City sales or property tax</td><td>—</td><td><strong>Our estimate:</strong> about $70,000 to $168,000 a year, or about $1.4 million to $3.4 million over 20 years, not adjusted for growth or inflation</td></tr>
+<tr><td><strong>Fire station</strong> (draft §2.4; due Dec. 31, 2028)</td><td>A station on the mountain that serves its homes and lodges</td><td>The developer builds it, about $6 million (KSL, Sept. 2026)</td><td>Running it every year falls to Weber Fire District's levy, which rose 23.58% for 2026. No yearly running cost is posted. The Sheriff gets desk space, and the developer owes "nothing further," so patrol comes from the county budget.</td></tr>
+<tr><td><strong>Road payment and the snowblower</strong> (Nov. 30, 2026 work session, not decided)</td><td>A 10-year road deal, with a possible 10-year renewal. The resort would be paid from the snow tax to plow, and one county snowblower was discussed as part of the payment.</td><td>Plowing and upkeep, which it already did at its own expense under a 2023 county license</td><td>The yearly snow tax ($180,583 in 2024) moves from the county to the resort, plus county equipment of unstated value. Minutes are not posted yet.</td></tr>
+<tr><td><strong>What the public gets in return</strong></td><td colspan="3">Free public trails (15 miles by 2028, 35 by 2030), 30 trailhead parking spaces, a fire station dedicated to the public by 2028 (cost not stated), and up to $1.55 million in donations</td></tr>
+</table></div>
+
+
+</details>
+<details class="sec" data-sec="fee" open><summary class="sec-sum"><h2 id="fee">The 1.5% sale fee and the road payment, explained</h2></summary>
+<h3>Why a sale fee to a "master association," not HOA dues?</h3>
+<p>They are different charges, and owners can pay both. HOA dues are paid every year by every owner. This is a <b>reinvestment fee</b>: 1.5% of the price, charged each time a property sells, recorded Jan. 27, 2014 and amended Oct. 1, 2014 (county entries 2672941 and 2704954). It goes to the resort's private master association, which sits over the whole resort area, not to the county. Powder Haven members also pay annual membership fees, reported at about $28,000 a year. The records do not say why the fee was set up this way. How much it has collected is not public.</p>
+<h3>What other properties pay</h3>
+<p>Utah Code 57-1-46 caps these fees at 0.5% of value for covenants recorded on or after March 16, 2010, "unless the burdened property is part of a large master planned development." That means at least 500 acres or 500 units, with a commitment to fund, build or maintain certain things. Powder Mountain's fee is three times the usual cap. The draft agreement does not say which part of the law it relies on.</p>
+<div class="tablewrap"><table>
+<tr><th>Sale</th><th>Powder's 1.5%</th><th>The usual 0.5% cap</th></tr>
+<tr><td>One lot at about $3 million (Hastings: lots are "about 3 million bucks")</td><td><b>$45,000</b></td><td>$15,000</td></tr>
+<tr><td>The 40 lots sold last summer</td><td><b>about $1.8 million</b></td><td>$600,000</td></tr>
+<tr><td>600 memberships at about $3 million each (his stated goal)</td><td><b>about $27 million</b></td><td>$9 million</td></tr>
+</table></div>
+<p class="small">Our arithmetic. This assumes the covenant covers those lots; every resale adds another 1.5%.</p>
+<h3>Why would the county pay more than the road tax collects?</h3>
+<ul>
+<li>Since Dec. 2023, Powder Mountain has plowed those county roads "at Powder Mountain's own" expense, under a county license.</li>
+<li>At the Nov. 30, 2026 work session, commissioners discussed a 10-year road deal, with a possible 10-year renewal. It would pay the resort the Summit Road snow tax ($180,583 in 2024), plus one county snowblower. That is the whole tax plus county equipment.</li>
+<li>The county is also asking to make those roads private (hearing Dec. 15). Owners up top would keep paying the snow tax, and it would pay for plowing roads the resort side would then own.</li>
+</ul>
+<div class="plain"><b class="lbl">In plain words</b>The resort would go from plowing for free to being paid the full snow tax and a county snowblower to plow roads that become private. The records do not explain why. The Nov. 30 minutes are not posted, and no cost basis for the payment is stated.</div>
+</details>
+<details class="sec" data-sec="decides" open><summary class="sec-sum"><h2 id="decides">Who decides changes from here</h2></summary>
+<div style="display:grid;gap:12px;max-width:760px;margin:10px 0 20px;font-size:1.12em;line-height:1.45">
+<div style="border:2px solid #1b2a4a;border-radius:8px;padding:12px 16px;background:#fff"><b>1. Powder Mountain asks for a change.</b></div>
+<div style="border:2px solid #b23a3a;border-radius:8px;padding:12px 16px;background:#fff5f5"><b>2a. If county staff call it "slight and inconsequential":</b> staff approve it. No public vote. (Used April 8 and 22, 2026.)</div>
+<div style="border:2px solid #1b2a4a;border-radius:8px;padding:12px 16px;background:#fff"><b>2b. Otherwise:</b> the Planning Commission holds a hearing and recommends.</div>
+<div style="border:2px solid #1b2a4a;border-radius:8px;padding:12px 16px;background:#fff"><b>3. The County Commission decides.</b> Making roads private goes here directly, skipping step 2b.</div>
+<div style="border:2px dashed #777;border-radius:8px;padding:12px 16px;background:#f4f4f4"><b>Ogden Valley City Council:</b> no vote at any step, because the resort is outside the city. Residents can only comment.</div>
+</div><ol>
+<li><b>Terrain can shrink to the floor with no hearing.</b> That could be up to about 3,500 public acres (§4.4.9(b)).</li>
+<li><b>Staff can approve "slight and inconsequential" changes</b> with no Planning Commission vote, under the 2022 amendment. Staff did this on April 8 and 22, 2026.</li>
+<li><b>The deal renews by itself to 2066,</b> unless the county sends written notice by June 30 of 2046, 2051, 2056 or 2061. The developer keeps its 2,800 units of density after it ends.</li>
+<li><b>Roads go private through the County Commission alone.</b> That's the route set for Summit Pass and Spring Park on Dec. 15. Nordic Valley Way took the same route in 2025.</li>
+<li><b>Every future change is a county-only deal.</b> The resort is outside Ogden Valley City, so the city council has no vote. See <a href="https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html">The Boundary That Left Them Out</a>.</li>
+</ol>
+<div class="plain"><b class="lbl">What readers can ask for</b>The rewrite was set aside until after Jan. 1, 2027. Things to ask the county to write in:
+<ul>
+<li>a public-terrain floor near today's acres, which can't be lowered without a public hearing</li>
+<li>a definition of "resort economics," or remove it</li>
+<li>at least one affordable or local pass, with a price limit tied to inflation</li>
+<li>a limit on passholder-only days</li>
+<li>the 2015 "all recreation facilities" promise restated</li>
+<li>a renewal that needs a county vote, not automatic rollover</li>
+</ul></div>
+</details>
+<details class="sec" data-sec="whopays" open><summary class="sec-sum"><h2 id="whopays">A mostly private mountain: who pays for what</h2></summary>
+<p>Owners up top pay their own costs on several items. On others, the cost falls on taxpayers across the county, the fire district or the valley.</p>
+<div class="tablewrap"><table>
+<tr><th>Cost</th><th>Who pays</th><th>Record</th></tr>
+<tr><td>2013 bonds for roads, water and sewer</td><td><b>Owners in the assessment area</b> repay them. If they fall short, a county pledge to refill the reserve reaches all county taxpayers, through 2033. No draw found.</td><td>County financial reports</td></tr>
+<tr><td>Plowing the roads up top</td><td><b>Owners up top</b>, through the Summit Road snow tax ($180,583 in 2024). Under the draft road deal, that tax would go to the resort, plus a county snowblower.</td><td>Res. 32-2020; Nov. 30, 2026 work session</td></tr>
+<tr><td>The Summit Eden tax growth</td><td><b>Every county and school district taxpayer's budgets.</b> $7,456,159 so far has gone to the project area instead of county and school budgets, including $901,678 from the school district in the latest year. Owners up top pay the full rate; the agreed share is moved.</td><td>State RDA reports</td></tr>
+<tr><td>Running the new fire station</td><td><b>Every Weber Fire District taxpayer</b>, through its district-wide levy, which rose 23.58% for 2026. The developer builds the station (about $6 million). No yearly running cost is posted.</td><td>Draft §2.4; KSL</td></tr>
+<tr><td>Sheriff patrol on the mountain</td><td><b>The county budget.</b> The developer owes the Sheriff "nothing further" beyond desk space.</td><td>Draft §2.4; 2026 county budget</td></tr>
+<tr><td>Two roads made private</td><td><b>The public</b> gives up county roads. No land value is stated.</td><td>Dec. 4, 2026 county petition</td></tr>
+<tr><td>Workforce housing, transit, second road</td><td><b>Valley residents</b> carry the housing and traffic pressure if the 98 units, employee transit and second road are dropped.</td><td>Dec. 10 staff report</td></tr>
+<tr><td>City services in Ogden Valley</td><td><b>Ogden Valley City residents.</b> The resort is outside the city, so the city gets none of its sales or property tax. The council voted a conditional 512.6% increase.</td><td><a href="https://weber-county-hive.github.io/PIDS-Utah/ogden-valley-boundary-exclusion.html">The Boundary That Left Them Out</a></td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The private side pays for some things itself: the 2013 bonds, the snow tax, the fire station building and the trails. The ongoing public costs fall on everyone else. That means county and school budgets during the tax-growth years, fire district taxpayers for running the station, the county for patrol, and valley residents for housing and traffic. The records don't show what the tax growth has paid for.</div>
+</details>
+<div class="key"><h4>The other side of the ledger</h4><p>Under Hastings, the public side gained new and upgraded lifts (Paradise, Timberline and new Lightning Ridge access), cheaper night skiing, public art and a $40 million public expansion announced in March 2026. The developer is building the fire station and the public trails. The stated plan is for private sales to pay for public skiing. The records above show what was given and what was kept, so readers can weigh both.</p></div>
+
+<details class="sec" data-sec="commish" open><summary class="sec-sum"><h2 id="commissioners">The commissioners' own filings</h2></summary>
+<div class="callout-new" style="border-left:6px solid #1b2a4a;background:#f3f6fb;padding:18px 22px;margin:26px 0;font-size:1.05em;line-height:1.6;">
+<h4 style="margin:0 0 10px;font-size:1.2em;">Added Dec. 13, 2026: The commissioners' own filings</h4>
+<p style="margin:0 0 8px;">These records come from the Weber County Clerk's election site. We read them from the scanned pages; several are handwritten. Each line names its filing.</p>
+<p style="margin:10px 0 4px;"><strong>Jim Harvey: 2024 campaign reports (County Commission, Seat C)</strong></p>
+<ul style="margin:0 0 10px 20px;">
+<li><b>Reed Hastings</b>, Santa Cruz, Calif.: <b>$9,000</b>, dated 7/25 (Oct. 8, 2024 pre-election report). Hastings is Powder Mountain's majority owner.</li>
+<li><b>Wolf Creek Prop.</b>, Eden: $5,000, dated 9/16 (same report)</li>
+<li>Northern Wasatch Association of Realtors: $5,000 (same report), plus $2,500 from its RPAC account (Jan. 26, 2024)</li>
+<li>Gage Froerer Campaign Fund: $500 (Jan. 2, 2024)</li>
+<li>Bruce Nilson $5,000 and John E. Lindquist $5,000 (Oct. 29, 2024 report)</li>
+</ul>
+<p style="margin:0 0 8px;">The handwritten itemized amounts on the Oct. 8 page add to slightly more than the $24,300 total written on that report. We list each amount as written.</p>
+<p style="margin:10px 0 4px;"><strong>Jim Harvey: 2026 conflict-of-interest form (filed Jan. 13, 2026)</strong></p>
+<ul style="margin:0 0 10px 20px;">
+<li>Item 5A asks for any organization where he "currently serves, or served in the preceding year, on the board of directors or in any other type of paid leadership capacity." His answer: <b>"none."</b></li>
+<li>District notices list him as a trustee of the <b>Powder Mountain Water and Sewer Improvement District</b> from 2025 through 2026.</li>
+<li>Item 3A, income of $5,000 or more: "none."</li>
+</ul>
+<p style="margin:10px 0 4px;"><strong>Gage Froerer: 2026 conflict-of-interest form (filed Jan. 13, 2026)</strong></p>
+<ul style="margin:0 0 10px 20px;">
+<li>Lists board seats on the <b>Weber Basin Water</b> district and the <b>Central Weber Sewer</b> district.</li>
+<li>Does not list the Military Installation Development Authority (MIDA) board, where our records show he votes.</li>
+<li>Real property that may be a conflict: "None to my knowledge."</li>
+</ul>
+<p style="margin:10px 0 4px;"><strong>Sharon Bolos: 2026 conflict-of-interest form (filed Dec. 30, 2025)</strong></p>
+<ul style="margin:0 0 10px 20px;">
+<li>Lists Weber County, Precision Care, P.C. and Shabby 2 Sheek as employers.</li>
+<li>Lists the Weber-Morgan Health Department and Weber Human Services boards.</li>
+<li>No resort or water ties found. Her 2026 campaign reports are not yet read.</li>
+</ul>
+<p style="margin:10px 0 4px;"><strong>Also in the 2024 filings</strong></p>
+<ul style="margin:0 0 10px 20px;">
+<li>Brandi Hammon gave <b>$1,000 to Steven Van Wagoner</b>, Harvey's Democratic opponent for Seat C, on June 13, 2024 (Van Wagoner's Oct. 8, 2024 report).</li>
+</ul>
+<p style="margin:0;"><em>These are disclosed contributions and the officials' own forms. None of them shows a rule was broken. Readers can ask the commissioners and the county clerk how the forms' board question applies to special-district seats.</em></p>
+<p style="margin:8px 0 0;font-size:.9em;">Sources:
+<a href="https://www.weberelections.gov/_files/ugd/92078f_26b6bacda10b40a783772f7304a35400.pdf">2024 county campaign reports (combined; Harvey, Van Wagoner and others)</a> ·
+<a href="https://www.weberelections.gov/_files/ugd/92078f_4bdbc57df60e47bc9022ca62af8b3673.pdf">Harvey 2026 conflict-of-interest form</a> ·
+<a href="https://www.weberelections.gov/_files/ugd/92078f_49af4c3df19a4e0f921845e92a1eeaa2.pdf">Froerer 2026 form</a> ·
+<a href="https://www.weberelections.gov/_files/ugd/92078f_f1ef16f926aa4745a34bc9e997cd369d.pdf">Bolos 2026 form</a> ·
+<a href="https://www.utah.gov/pmn/sitemap/publicbody/4785.html">Powder Mountain Water and Sewer Improvement District board listing</a></p>
+</div>
+</details>
+<details class="sec" data-sec="ask" open><summary class="sec-sum"><h2 id="ask">Questions to ask, and to whom</h2></summary>
+<p>Each body below decides part of this. Public comment is open at every listed meeting. Questions are best asked on the record, out loud or in a written comment, so the answer becomes part of the minutes.</p>
+<div class="tablewrap"><table>
+<tr><th>Ask</th><th>How to reach them</th><th>Questions</th></tr>
+<tr><td><b>Weber County Commission</b><br>(Commissioners; also the board of the county's redevelopment agency)</td><td>Work session (watch only) <b>Monday, Dec. 14, 1 PM</b>, Room 365. Road hearing <b>Tuesday, Dec. 15, 10 AM</b>, Commission Chambers, Weber Center, 2380 Washington Blvd., Ogden. Public comment at any regular meeting; agendas on the Utah Public Notice Website.</td><td>
+<ol><li>What are Summit Pass and Spring Park roads worth as public land, and what does the county get for making them private?</li>
+<li>Over 10 years, plus a 10-year renewal, what would the road payment and the county snowblower cost the public?</li>
+<li>Why does a road vacation go straight to the Commission, with no Planning Commission review?</li>
+<li>Commissioner Harvey sits on the Powder Mountain water district board and reported $9,000 from Reed Hastings in 2024. Will he take part in the Powder Mountain road and agreement votes? Will his 2026 disclosure form be updated to list the water board?</li>
+<li>What has the $7.46 million in Summit Eden tax growth paid for, item by item? Why is the housing set-aside $0?</li>
+<li>Will the county send a written notice so the agreement can't renew by itself to 2066?</li></ol></td></tr>
+<tr><td><b>Weber County Planning Commission</b></td><td>When the rewrite (ZDA2026-05) returns after Jan. 1, 2027. Watch county planning agendas.</td><td>
+<ol><li>Why set public terrain at 1,500 acres when about 5,000 are public today?</li>
+<li>The floor covers only the Weber County side. What protects the roughly 3,000 public acres in Cache County? Will the county ask for a floor covering the whole resort?</li>
+<li>About 2,000 acres are open to the public on the Weber side this season. Why set the floor about 500 acres lower?</li>
+<li>What limits "resort economics" as a reason to shrink public terrain? Will it be defined or removed?</li>
+<li>Why drop the 2015 promise that all recreation facilities are open to the public?</li>
+<li>Will any cut to public access require a public hearing instead of a staff "slight and inconsequential" approval?</li>
+<li>Will there be a price limit, or a local or affordable pass?</li>
+<li>Why replace about 98 workforce housing units with 20 to 40 beds, and drop employee transit and a second public road?</li></ol></td></tr>
+<tr><td><b>Weber Fire District board</b></td><td>Public comment at board meetings; agendas on the Utah Public Notice Website.</td><td>
+<ol><li>What will it cost each year to staff and run the Powder Mountain station, and who pays?</li>
+<li>What does Cache County pay for fire service on its side of the resort?</li></ol></td></tr>
+<tr><td><b>Cache County Council</b></td><td>Public comment at council meetings; agendas on the Utah Public Notice Website and cachecounty.gov.</td><td>
+<ol><li>Does Cache County have any written agreement that keeps public skiing on its side of Powder Mountain?</li>
+<li>About 3,000 of the resort's advertised public acres appear to be in Cache County. Has the county been asked to weigh in on Weber County's rewrite?</li>
+<li>Will Cache County seek its own public-access terms before more of the mountain goes private?</li></ol></td></tr>
+<tr><td><b>Weber School District board</b></td><td>Public comment at board meetings.</td><td>
+<ol><li>The district sent $901,678 of its tax growth to the Summit Eden project area in the latest year, and raised its rate 20.94% in 2025. Did the board weigh one against the other?</li>
+<li>Does the district get any report on what that money pays for?</li></ol></td></tr>
+<tr><td><b>Ogden Valley City Council</b></td><td>Public comment at council meetings.</td><td>
+<ol><li>Will the city file comments with the county on the Powder Mountain rewrite and the road vacations, since its residents use the roads and the resort?</li>
+<li>Has the city asked the county for a say in decisions on resorts just outside its line?</li></ol></td></tr>
+<tr><td><b>Your state representative and senator</b></td><td>2027 session starts Jan. 19, 2027. Find yours at le.utah.gov.</td><td>
+<ol><li>Will you bring back conflict-of-interest disclosure for appointed PID boards? H.B. 422 failed in 2026.</li>
+<li>Should a road serving a public resort be made private without a Planning Commission review?</li>
+<li>Should tax-growth project areas have to report what they spend, line by line?</li></ol></td></tr>
+</table></div>
+<div class="plain"><b class="lbl">In plain words</b>The county decides almost all of this. The Dec. 15 road hearing is the next chance to speak. The rewrite comes back after Jan. 1.</div>
+</details>
+<details class="sec" data-sec="sources"><summary class="sec-sum"><h2 id="sources">Sources</h2></summary><ul>
+<li>Weber County Planning Commission packet, Dec. 10, 2026 (staff report p. 67; draft agreement §2.4, §4.4.2, §4.4.9, pp. 78–81, read from the scanned pages): <a href="https://www.webercountyutah.gov/planning/documents/uploads/2026-WCPC%20December%2010_Packet_Scanned.pdf">packet</a></li>
+<li><a href="powder-mountain-rewritten-agreement.html">Our Powder Mountain case file</a>: 2013 bonds, Summit Eden state reports, snow tax, the Nov. 30 work session, the road petition, the fire station and the Sheriff</li>
+<li><a href="https://www.youtube.com/watch?v=hDuKloe2134">In Depth with Graham Bensinger: Reed Hastings interview</a> (about March 2026)</li>
+<li><a href="https://sltrib.com/sports/2023/09/06/powder-mountains-pivot-point-reed">Salt Lake Tribune, Sept. 6, 2023</a>; <a href="https://snowbrains.com/powder-mountain-ut-owner-reed-hastings-reveals-20m-in-changes-and-semi-private-model-coming-to-ski-area-next-summer/">Hastings letter, Dec. 2023</a>; <a href="https://powdermountain.com/blog/advanced-terrain-expansion">Hastings letter, March 29, 2024</a></li>
+<li><a href="https://www.kpcw.org/ski-resorts/2024-06-13/new-lifts-private-terrain-coming-to-powder-mountain">KPCW, June 13, 2024</a>; <a href="https://snowbrains.com/powder-mountain-ut-lifts-cap-on-season-passes/">SnowBrains, Feb. 2024</a>; <a href="https://localfreshies.com/powder-mountain-news/">Local Freshies</a>; <a href="https://www.peakrankings.com/content/is-powder-mountain-actively-destroying-itself">PeakRankings</a>; <a href="https://www.iloveski.org/en/2025/08/04/powder-mountain-welcome-to-the-most-controversial-resort-in-the-united-states/">I Love Ski, Aug. 2025</a></li>
+<li><a href="https://www.kuer.org/sports-recreation/2026-12-08/powder-mountain-resort-developement-proposal-skier-access-worries">KUER, Dec. 8, 2026</a>; <a href="https://www.utahbusiness.com/press-releases/2026/03/10/powder-mountain-announces-40-million-public-terrain-infrastructure-expansion/">Utah Business, March 10, 2026</a>; <a href="https://snowbrains.com/powder-mountain-ut-to-open-2025-26-season-with-night-skiing-december-12/">SnowBrains, 2025</a>; <a href="https://townlift.com/2026/08/more-acres-fewer-people-is-powder-havens-approach-to-skiing/">TownLift, Aug. 2026</a></li>
+<li><a href="https://budget.utah.gov/from-the-ground-up">Utah Governor's Office of Planning and Budget</a> ($400,000 starter-home price point used for the housing estimate)</li>
+<li><a href="https://homes.com/real-estate-agents/brandi-hammon/j9gsv37">Homes.com: Powder Haven Real Estate</a> ($1.1 million average price used for the fee estimate)</li>
+</ul></details>
+</main>
+
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=4"></script>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});
+var map=L.map('map',{scrollWheelZoom:false}).setView([41.32,-111.86],10);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+[[41.3626,-111.7600,'Powder Mountain resort (approximate): outside Ogden Valley City'],
+ [41.3700,-111.7800,'Summit Pass and Spring Park roads (approximate): proposed to become private'],
+ [41.2216,-111.9706,'Weber Center, 2380 Washington Blvd.: Dec. 15 County Commission road hearing, 10 AM'],
+ [41.3150,-111.8100,'Eden, Ogden Valley City (approximate)']
+].forEach(function(m){L.marker([m[0],m[1]]).addTo(map).bindPopup(m[2]);});
+</script>
+<script>(function(){document.querySelectorAll('.slider').forEach(function(sl){var t=sl.querySelector('.sl-track');sl.querySelectorAll('.sl-btn').forEach(function(b){b.addEventListener('click',function(){var c=t.querySelector('.sl-card');var w=c?c.getBoundingClientRect().width+14:300;t.scrollBy({left:w*(+b.dataset.d),behavior:'smooth'});});});});})();</script>
+<a href="#" class="totop" id="totop">▲ Top</a>
+<script>(function(){
+var mq=window.matchMedia('(max-width:700px)'),always=[],keep=['acres','timeline'];
+function openFor(el){while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement;}}
+function goHash(){if(!location.hash||location.hash.length<2)return;var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t){openFor(t);setTimeout(function(){t.scrollIntoView();},60);}}
+function apply(){document.querySelectorAll('details.sec').forEach(function(d){var id=d.getAttribute('data-sec');d.open=always.indexOf(id)>-1?false:(!mq.matches||keep.indexOf(id)>-1);});var j=document.querySelector('details.jump');if(j)j.open=!mq.matches;goHash();}
+function ready(n){var p=document.querySelector('.mermaid:not([data-processed])');if(p&&n<40){setTimeout(function(){ready(n+1)},150);return;}apply();}
+window.addEventListener('load',function(){setTimeout(function(){ready(0)},300);});
+window.addEventListener('hashchange',goHash);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="#"]');if(!a)return;var h=a.getAttribute('href'),i=h.indexOf('#'),p=h.slice(0,i);if(p&&p.indexOf('powder-mountain-said-vs-done.html')<0)return;var id=h.slice(i+1);if(!id){return;}var t=document.getElementById(id);if(t){openFor(t);var j=a.closest('details.jump');if(j&&mq.matches)j.open=false;}});
+document.addEventListener('toggle',function(e){if(e.target.open)window.dispatchEvent(new Event('resize'));},true);
+window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true;});});
+var tt=document.getElementById('totop');window.addEventListener('scroll',function(){tt.style.display=window.scrollY>900?'block':'none';},{passive:true});
+tt.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+})();</script>
+</body>
+</html>

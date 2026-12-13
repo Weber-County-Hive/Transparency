@@ -153,6 +153,11 @@ var HBX = {
       "name": "Westbridge Meadows, in Plain Words"
     },
     {
+      "callNumber": "TR 100.32",
+      "slug": "powder-mountain-said-vs-done",
+      "name": "Powder Mountain Since 2013: What Was Said, What Changed"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"
