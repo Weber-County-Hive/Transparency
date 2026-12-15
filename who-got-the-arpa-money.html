@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Got the ARPA Money | The Weber County Hive</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root{
+  --paper:#FFFFFF; --paper-2:#F2F5FA; --ink:#14213D; --ink-soft:#3E4C66;
+  --band:#0F1F3D; --band-2:#1E3A8A;
+  --rust:#1D4ED8; --rust-dark:#0F1F3D;
+  --amber:#1D4ED8; --amber-bg:#E6ECF7;
+  --line:#D5DCE8;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',sans-serif;line-height:1.65;font-size:19px;}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px;}
+a{color:var(--rust);}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--ink);}
+
+.topbar{background:var(--ink);color:var(--amber-bg);padding:10px 0;font-family:'IBM Plex Mono',monospace;font-size:12px;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;}
+.topbar a{color:var(--amber-bg);text-decoration:none;opacity:.85;}
+.topbar a:hover{opacity:1;text-decoration:underline;}
+
+header.band{background:linear-gradient(135deg,var(--band),var(--band-2));color:#f0ece0;padding:38px 0 32px;border-bottom:5px solid var(--amber);}
+.kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#93C5FD;margin-bottom:10px;}
+h1.title{font-size:clamp(28px,5vw,42px);color:#fff;line-height:1.18;font-weight:700;}
+.dek{margin-top:14px;font-size:19px;color:#E6ECF7;max-width:660px;}
+.caselabel{display:inline-block;margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;color:#0F1F3D;background:#93C5FD;padding:5px 14px;border-radius:20px;}
+
+.section{padding:36px 0;border-bottom:1px solid var(--line);}
+.section h2{font-size:25px;margin-bottom:14px;}
+.section .lead{font-size:17px;color:var(--ink-soft);margin-bottom:16px;}
+.section p{margin:0 0 14px;}
+
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0;}
+.stat{background:var(--paper-2);border:1px solid var(--line);border-top:3px solid var(--amber);padding:16px 18px;}
+.stat .num{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--amber);line-height:1.15;}
+.stat .label{margin-top:6px;font-size:12.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.03em;}
+
+table.ledger{width:100%;border-collapse:collapse;margin:16px 0;font-size:17px;}
+table.ledger th{background:var(--band);color:#f0ece0;text-align:left;padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;}
+table.ledger td{padding:9px 12px;border-bottom:1px solid var(--line);}
+table.ledger tr:nth-child(even) td{background:var(--paper-2);}
+table.ledger td.amt{text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--rust-dark);font-weight:600;}
+
+.chain{background:#fff;border:1px solid var(--line);padding:22px 24px;margin:16px 0;}
+.chain-step{display:flex;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line);}
+.chain-step:last-child{border-bottom:none;}
+.chain-step .role{font-family:'IBM Plex Mono',monospace;color:var(--amber);font-size:12px;font-weight:600;flex-shrink:0;width:110px;}
+.chain-step .txt strong{color:var(--rust-dark);}
+
+.callout{background:var(--paper-2);border-left:4px solid var(--amber);padding:16px 20px;margin:16px 0;font-size:18px;}
+.callout strong{color:var(--rust-dark);}
+.flag{background:#fff;border:1px dashed var(--ink-soft);padding:13px 18px;margin:14px 0;font-size:14px;color:var(--ink-soft);}
+.flag .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;}
+
+.full-sources{border:1px solid var(--line);background:#fff;margin:26px 0 0;}
+.full-sources summary{cursor:pointer;list-style:none;padding:15px 22px;background:var(--paper-2);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--rust-dark);}
+.full-sources summary::-webkit-details-marker{display:none;}
+.full-sources-body{padding:18px 24px 24px;font-size:16px;}
+.full-sources-body a{color:var(--rust);}
+.full-sources-body h4{font-family:'Playfair Display',serif;font-size:14px;margin:16px 0 6px;padding-top:10px;border-top:1px solid var(--line);}
+.full-sources-body p{margin:0;color:var(--ink-soft);}
+
+footer{padding:28px 0 48px;color:var(--ink-soft);font-size:15px;}
+.section{max-width:860px;margin:0 auto;padding-left:24px;padding-right:24px;}
+.stat .label{font-size:14px !important;}
+@media(max-width:640px){table.ledger{font-size:15px;}.chain-step{flex-wrap:wrap;}.chain-step .role{width:100%;}}
+
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+
+html{font-size:112.5%}
+.hs-short{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:18px 22px;margin:0 0 24px}
+.hs-short ul{margin:0;padding-left:22px}
+.hs-short li{margin-bottom:8px;max-width:68ch}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.hs-toc a{font-family:Arial,sans-serif;font-size:.85rem;padding:8px 13px;border:1px solid #D5DCE8;background:#FFFFFF;color:#14213D;text-decoration:none;border-radius:999px}
+.hs-toc a:hover{border-color:#1D4ED8}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+.hs-pages{background:#FFFFFF;border:1px solid #D5DCE8;margin:0 0 24px}
+.hs-pages summary{cursor:pointer;padding:13px 18px;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#14213D;font-weight:bold}
+.hs-pages ol{margin:0;padding:4px 18px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 18px}
+.hs-pages li{font-size:.95rem;line-height:1.35}
+.hs-pages li.cur{font-weight:bold}
+.hs-pages li.cur a{color:#14213D;text-decoration:none}
+.hs-pages small{display:block;font-size:.8rem;color:#3E4C66;font-weight:normal}
+.hs-parts{background:#F2F5FA;border:2px solid #1D4ED8;border-radius:6px;padding:14px 16px;margin:0 0 24px;font-family:Arial,sans-serif}
+.hs-parts .lab{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;font-weight:bold;color:#14213D;margin:0 0 8px}
+.hs-parts ol{margin:0 0 10px;padding-left:24px;font-size:1rem;line-height:1.45}
+.hs-parts li.cur{font-weight:bold}
+.hs-parts li.cur a{color:#14213D;text-decoration:none}
+.hs-parts .nav{display:flex;flex-wrap:wrap;gap:10px}
+.hs-parts .nav a{display:inline-block;background:#1D4ED8;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:5px;font-size:1rem}
+.hs-flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.hs-flip{text-align:left;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;cursor:pointer;font:inherit;color:#14213D;min-height:96px}
+.hs-flip .ft{font-weight:bold;font-size:1.05rem}
+.hs-flip .fh{font-family:Arial,sans-serif;font-size:.78rem;color:#3E4C66;margin-top:6px}
+.hs-flip .fd{display:none;margin-top:8px;font-size:.95rem}
+.hs-flip[aria-expanded="true"] .fd{display:block}
+.hs-flip[aria-expanded="true"] .fh{display:none}
+.hs-qa{display:grid;gap:10px}
+.hs-qa div{background:#FFFFFF;border-left:4px solid #1D4ED8;padding:12px 16px}
+.hs-qa b{display:block;font-family:Arial,sans-serif;font-size:.88rem;color:#1D4ED8;margin-bottom:4px}
+.hs-counter{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.hs-counter div{background:#0F1F3D;color:#FFFFFF;padding:14px;text-align:center}
+.hs-counter .n{font-family:Arial,sans-serif;font-size:1.7rem;font-weight:bold}
+.hs-counter .l{font-size:.82rem}
+.hs-updates{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin-top:14px}
+.hs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.hs-cards a{display:block;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;text-decoration:none;color:#14213D}
+.hs-cards a b{display:block;margin-bottom:4px}
+.hs-cards a span{font-size:.9rem;color:#3E4C66}
+.hs-upd{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hs-upd li{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:12px 16px}
+.hs-upd .d{display:block;font-family:Arial,sans-serif;font-weight:bold;font-size:.85rem;color:#1D4ED8;margin-bottom:4px}
+.hs-upd .s{display:block;font-size:.85rem;color:#3E4C66;margin-top:4px}
+.hs-bars{display:grid;grid-template-columns:minmax(110px,36%) 1fr;gap:12px 12px;align-items:center;font-family:Arial,sans-serif;font-size:1rem}
+.hs-bars .lab{text-align:right}
+.hs-bars .tr{display:flex;align-items:center}
+.hs-bars .fl{height:34px;background:#1D4ED8;border-radius:0 4px 4px 0;flex-shrink:0}
+.hs-bars .fl.alt{background:#0F1F3D}
+.hs-bars .v{margin-left:8px;font-weight:bold}
+.hs-fig{background:#FFFFFF;border:1px solid #D5DCE8;padding:18px 20px;margin:0 0 24px}
+.hs-fig h3{margin:0 0 4px;font-size:1.15rem}
+.hs-fig .sub{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin:0 0 14px}
+.hs-date{font-family:Arial,sans-serif;font-size:.9rem;margin-top:14px;opacity:.95}
+.mermaid{display:flex;justify-content:center;margin:12px 0}
+.mermaid svg{max-width:100% !important;height:auto}
+@media(max-width:640px){.hs-bars{grid-template-columns:minmax(90px,40%) 1fr;font-size:.9rem}}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media(max-width:600px){.hb-bar img{width:38px;height:38px}.hb-line-top{font-size:11.5px}}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hb-foot .hb-name{font-size:16px}
+.hb-foot .hb-sub{font-size:12.5px}
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hb-bar img[src="hive-bee.png"]{border-radius:50%}
+.hexagon img{width:100%;height:100%;display:block;border-radius:50%}
+.bm-bee{width:26px;height:26px;vertical-align:middle;margin-right:8px;display:inline-block;border-radius:50%}
+li a,td a,p a{overflow-wrap:anywhere}
+@media(max-width:700px){.mermaid,.hs-fig{overflow-x:auto;max-width:100%}table.ledger{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
+.hs-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0}.hs-table th{background:#0F1F3D;color:#fff;text-align:left;padding:8px}.hs-table td{border-bottom:1px solid #d6deea;padding:8px;vertical-align:top}.small{font-size:.85rem}.flag{font-weight:600;color:#8a5a00;background:#fff6dc;padding:2px 6px;border-radius:4px}
+.ab-row{display:flex;align-items:center;gap:10px;margin:6px 0;font-family:Arial,sans-serif}.ab-lab{width:38%;font-size:1rem}.ab-line{flex:1;display:flex;align-items:center;gap:8px}.ab-bar{display:inline-block;height:22px;border-radius:3px}.ab-val{font-weight:700;font-size:1rem;color:#0F1F3D;white-space:nowrap}.dn-wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.dn-leg{list-style:none;padding:0;font-family:Arial,sans-serif;font-size:1.02rem;flex:1;min-width:260px}.dn-leg li{margin:8px 0}.dl-sw{display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:8px;vertical-align:middle}.tl{list-style:none;padding-left:0;border-left:4px solid #1f5fbf;margin-left:8px}.tl li{position:relative;padding:6px 0 10px 18px;font-family:Arial,sans-serif}.tl li:before{content:"";position:absolute;left:-10px;top:12px;width:14px;height:14px;border-radius:50%;background:#0F1F3D}.tl-d{display:block;font-weight:700;color:#0F1F3D}.tl-t{display:block;font-size:1.02rem}@media(max-width:640px){.ab-row{flex-direction:column;align-items:flex-start}.ab-lab{width:100%}.ab-line{width:100%}}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · TR 200.19</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+<header class="band"><div class="wrap">
+<div class="kicker">Transparency · Case File</div>
+<h1 class="title">Who Got Weber County's Pandemic Relief Money</h1>
+<p class="dek">Weber County received $50,543,325 in federal ARPA relief money. Its weekly payment records show where the project money went, check by check. The largest payments went to water and sewer systems in the upper Ogden Valley, including $4,173,354 to a private company run by developers John Lewis and Shane Dunleavy.</p>
+<span class="caselabel">Weber County</span>
+<p class="hs-date">CASE 2026-ARPA-01 · Posted Dec. 15, 2026 · Updated Dec. 15, 2026 (Froerer ties, cities, private recipients, PCC PID payment)</p>
+</div></header>
+<div class="wrap">
+<nav class="hs-toc" aria-label="On this page"><b style="width:100%;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;">On this page</b><a href="#short">The short version</a><a href="#glance">Money at a glance</a><a href="#map">Map</a><a href="#who">Every payee</a><a href="#osprey">Osprey Ranch, LLC</a><a href="#housing">The Housing Authority project</a><a href="#treasury">What the county told the Treasury</a><a href="#cities">Why projects, not cities</a><a href="#how">How projects were picked</a><a href="#private">Why private companies got money</a><a href="#votes">Who voted</a><a href="#froerer">Gage Froerer and the recipients</a><a href="#pcc">What is the PCC PID?</a><a href="#names">Names that show up more than once</a><a href="#bonavista">Bona Vista's board</a><a href="#schools">School taxes</a><a href="#missing">What we haven't found</a><a href="#ask">Questions to ask</a><a href="#connected">Connected Hive work</a><a href="#sources">Sources</a></nav>
+
+<section class="section" id="short"><h2>The short version</h2>
+<ul>
+<li>Congress let local governments spend ARPA relief money on water and sewer systems. Weber County's commissioners picked the projects.</li>
+<li>The county's weekly warrant reports (January 2023 through December 2026) list <b>85 payments marked "ARPA" totaling $19,139,557.29</b> to 17 payees (this includes two December 2022 payments and $1,277,475.60 of state money passed through the county). That doesn't include the $2,059,841.88 paid to Meadowbrook Apartments, LLLP for the Housing Authority's project, which the reports list as "Grants - Building Improvements."</li>
+<li>Four upper Ogden Valley water and sewer payees received about $12.75 million of that (our math): Wolf Creek Water and Sewer, Osprey Ranch, LLC, the Powder Mountain district and Liberty Pipeline.</li>
+<li>Osprey Ranch, LLC is the developer LLC named as the subrecipient for the Eden sewer money. State business records list Lewis Group Holdings (John Lewis) as its manager and Edenview, Co. (Shane Dunleavy) as its member.</li>
+</ul>
+<div class="callout"><strong>In the county's own words.</strong> The Aug. 7, 2023 work session minutes say: "The projects for John Lewis were funded at $4,173, 354.00 and for Wolf Creek Water and Sewer at $3,826,646.00." In its reports to the U.S. Treasury, the county lists the same $4,173,354 as "Eden Service Area Sewer Development."</div>
+</section>
+
+<section class="section" id="glance"><h2>The money at a glance</h2>
+<h3>Where the $50.5 million was assigned</h3><div class="mermaid">
+flowchart LR
+  T["U.S. Treasury<br/>$50,543,325 to Weber County"] --> C["Weber County Commission<br/>picks the uses"]
+  C --> U["Upper valley sewer and water<br/>$12.8M"]
+  C --> O["Other water systems<br/>$4.7M"]
+  C --> J["Children's Justice Center<br/>$4.0M"]
+  C --> H["Housing Authority<br/>$1.0M"]
+  C --> L["Little Mountain (West Weber)<br/>$0.55M"]
+  C --> N["Nonprofits and food banks<br/>$0.36M"]
+  C --> X["Revenue replacement<br/>('government services')<br/>$32.0M obligated"]
+  X --> X1["Named projects paid from it:<br/>Osprey Ranch $4.17M,<br/>Little Mountain $0.55M,<br/>United Way $0.08M"]
+  X --> X2["No project named<br/>about $27.2M"]
+  U --> U1["Wolf Creek $4.32M"]
+  U --> U2["Powder Mountain district $4.2M"]
+  U --> U3["Osprey Ranch, LLC $4.17M"]
+  U --> U4["Liberty Pipeline $0.1M"]
+  S["State of Utah ARPA<br/>(passed through the county)"] -.-> H2["Meadowbrook / Housing Authority<br/>$1.9M"]
+  S -.-> P["West Weber sewer: up to $5M<br/>PCC PID paid $1.28M so far"]
+</div>
+<p class="small">County amounts are the awards in the county's 2025 report to the Treasury (food banks, $50,000, added Nov. 2025). The county's Q1 2026 filing with the Treasury puts $32,016,975.66 under revenue replacement for "government services." The county's own 2025 report says Osprey Ranch, Little Mountain and United Way were paid from those revenue-recovery funds; the rest, about $27.2 million, is not tied to a named project (our arithmetic). Dashed lines are state money, not part of the county's $50.5 million.</p>
+<h3>The same money as shares</h3><div class="dn-wrap"><svg viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Donut chart of Weber County's $50.5 million ARPA award by use"><path d="M160.0,40.0 A120,120 0 0 1 280.0,162.4" stroke="#b8901c" stroke-width="56" fill="none"><title>Upper valley sewer and water (Powder Mountain, Wolf Creek, Osprey Ranch, Liberty): $12,798,000</title></path><path d="M280.0,162.4 A120,120 0 0 1 259.0,227.8" stroke="#1f5fbf" stroke-width="56" fill="none"><title>Other water (Bona Vista, Uintah City, Weber Basin, Taylor West Weber, Green Hills, Cole Canyon): $4,669,347</title></path><path d="M259.0,227.8 A120,120 0 0 1 214.7,266.8" stroke="#0F1F3D" stroke-width="56" fill="none"><title>Children's Justice Center: $4,000,000</title></path><path d="M214.7,266.8 A120,120 0 0 1 201.0,272.8" stroke="#6f7fa3" stroke-width="56" fill="none"><title>Housing Authority (county share): $1,000,000</title></path><path d="M201.0,272.8 A120,120 0 0 1 193.2,275.3" stroke="#3b82c4" stroke-width="56" fill="none"><title>Little Mountain Service Area (West Weber): $550,000</title></path><path d="M193.2,275.3 A120,120 0 0 1 188.8,276.5" stroke="#94a3b8" stroke-width="56" fill="none"><title>Nonprofits (Youth Impact, United Way, Ogden Nature Center): $307,356</title></path><path d="M188.8,276.5 A120,120 0 1 1 160.0,40.0" stroke="#d6deea" stroke-width="56" fill="none"><title>Revenue replacement with no named project ("government services"): $27,218,622</title></path><text x="160" y="152" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#0F1F3D">$50.5M</text><text x="160" y="180" text-anchor="middle" font-family="Arial" font-size="15" fill="#4a5a78">county ARPA award</text></svg><ul class="dn-leg"><li><span class="dl-sw" style="background:#b8901c"></span><b>$12.8M</b> (25%) — Upper valley sewer and water (Powder Mountain, Wolf Creek, Osprey Ranch, Liberty)</li><li><span class="dl-sw" style="background:#1f5fbf"></span><b>$4.7M</b> (9%) — Other water (Bona Vista, Uintah City, Weber Basin, Taylor West Weber, Green Hills, Cole Canyon)</li><li><span class="dl-sw" style="background:#0F1F3D"></span><b>$4.0M</b> (8%) — Children's Justice Center</li><li><span class="dl-sw" style="background:#6f7fa3"></span><b>$1.0M</b> (2%) — Housing Authority (county share)</li><li><span class="dl-sw" style="background:#3b82c4"></span><b>$0.6M</b> (1%) — Little Mountain Service Area (West Weber)</li><li><span class="dl-sw" style="background:#94a3b8"></span><b>$0.3M</b> (1%) — Nonprofits (Youth Impact, United Way, Ogden Nature Center)</li><li><span class="dl-sw" style="background:#d6deea"></span><b>$27.2M</b> (54%) — Revenue replacement with no named project ("government services")</li></ul></div>
+<h3>Paid so far, by payee (ARPA-labeled warrants)</h3><p class="small">Gold: the four upper-valley sewer and water payees. Blue: everyone else.</p><div class="ab-chart"><div class="ab-row"><div class="ab-lab">Wolf Creek Water And Sewer Improvement District</div><div class="ab-line"><span class="ab-bar" style="width:100.0%;background:#b8901c"></span><span class="ab-val">$4,324,646</span></div></div><div class="ab-row"><div class="ab-lab">Osprey Ranch LLC</div><div class="ab-line"><span class="ab-bar" style="width:96.5%;background:#b8901c"></span><span class="ab-val">$4,173,354</span></div></div><div class="ab-row"><div class="ab-lab">Powder Mountain Water & Sewer Improvement District</div><div class="ab-line"><span class="ab-bar" style="width:96.0%;background:#b8901c"></span><span class="ab-val">$4,150,324</span></div></div><div class="ab-row"><div class="ab-lab">Uintah City</div><div class="ab-line"><span class="ab-bar" style="width:40.5%;background:#1f5fbf"></span><span class="ab-val">$1,750,000</span></div></div><div class="ab-row"><div class="ab-lab">Bona Vista Water</div><div class="ab-line"><span class="ab-bar" style="width:34.7%;background:#1f5fbf"></span><span class="ab-val">$1,500,000</span></div></div><div class="ab-row"><div class="ab-lab">Promontory Commerce Center Public Infrastructure District</div><div class="ab-line"><span class="ab-bar" style="width:29.5%;background:#1f5fbf"></span><span class="ab-val">$1,277,476</span></div></div><div class="ab-row"><div class="ab-lab">Weber Basin Water Conservancy District</div><div class="ab-line"><span class="ab-bar" style="width:19.0%;background:#1f5fbf"></span><span class="ab-val">$823,000</span></div></div><div class="ab-row"><div class="ab-lab">Taylor West Weber Water Improvement District</div><div class="ab-line"><span class="ab-bar" style="width:8.1%;background:#1f5fbf"></span><span class="ab-val">$350,000</span></div></div><div class="ab-row"><div class="ab-lab">Green Hills Water And Sewer District</div><div class="ab-line"><span class="ab-bar" style="width:5.2%;background:#1f5fbf"></span><span class="ab-val">$226,500</span></div></div><div class="ab-row"><div class="ab-lab">Little Mountain Service Area</div><div class="ab-line"><span class="ab-bar" style="width:4.8%;background:#1f5fbf"></span><span class="ab-val">$205,521</span></div></div><div class="ab-row"><div class="ab-lab">Youth Impact</div><div class="ab-line"><span class="ab-bar" style="width:2.3%;background:#1f5fbf"></span><span class="ab-val">$100,000</span></div></div><div class="ab-row"><div class="ab-lab">Liberty Pipeline Company</div><div class="ab-line"><span class="ab-bar" style="width:2.3%;background:#b8901c"></span><span class="ab-val">$100,000</span></div></div><div class="ab-row"><div class="ab-lab">United Way Of Northern Utah</div><div class="ab-line"><span class="ab-bar" style="width:1.7%;background:#1f5fbf"></span><span class="ab-val">$75,000</span></div></div><div class="ab-row"><div class="ab-lab">Ogden Nature Center</div><div class="ab-line"><span class="ab-bar" style="width:0.7%;background:#1f5fbf"></span><span class="ab-val">$32,356</span></div></div><div class="ab-row"><div class="ab-lab">Catholic Community Services Utah</div><div class="ab-line"><span class="ab-bar" style="width:0.6%;background:#1f5fbf"></span><span class="ab-val">$25,000</span></div></div><div class="ab-row"><div class="ab-lab">Tri-City Exchange</div><div class="ab-line"><span class="ab-bar" style="width:0.6%;background:#1f5fbf"></span><span class="ab-val">$25,000</span></div></div><div class="ab-row"><div class="ab-lab">Intermountain Testing Services Inc</div><div class="ab-line"><span class="ab-bar" style="width:0.6%;background:#1f5fbf"></span><span class="ab-val">$1,380</span></div></div></div>
+</section>
+
+<section class="section" id="map"><h2>Where the money went</h2>
+<div id="arpamap" style="height:460px;border:1px solid #d6deea;border-radius:8px"></div>
+<p class="small">Approximate locations, for orientation only. Gold: upper-valley sewer and water. Blue: other recipients. Green Hills Water and Sewer is not shown because its project location is not in the records we read.</p>
+</section>
+
+<section class="section" id="who"><h2>Every ARPA-labeled payment in the county's warrant reports</h2>
+<p>Each row adds up the payments marked "ARPA" to one payee. The last column is the award listed in the county's 2025 report to the Treasury.</p>
+<div style="overflow-x:auto"><table class="hs-table"><tr><th>Payee</th><th>Paid (ARPA)</th><th>Payments</th><th>Dates</th><th>Award in county report</th></tr><tr><td>Wolf Creek Water And Sewer Improvement District</td><td style="text-align:right">$4,324,646.00</td><td style="text-align:center">7</td><td>2023-01-13 to 2025-01-31</td><td>$4,324,646</td></tr><tr><td>Osprey Ranch LLC</td><td style="text-align:right">$4,173,354.00</td><td style="text-align:center">5</td><td>2023-12-21 to 2024-06-14</td><td>$4,173,354 ("Eden Service Area Sewer Development")</td></tr><tr><td>Powder Mountain Water & Sewer Improvement District</td><td style="text-align:right">$4,150,324.49</td><td style="text-align:center">26</td><td>2023-09-08 to 2026-06-18</td><td>$4,200,000</td></tr><tr><td>Uintah City</td><td style="text-align:right">$1,750,000.00</td><td style="text-align:center">4</td><td>2023-01-20 to 2023-05-12</td><td>$1,750,000</td></tr><tr><td>Bona Vista Water</td><td style="text-align:right">$1,500,000.00</td><td style="text-align:center">4</td><td>2022-12-29 to 2025-06-27</td><td>$1,500,000</td></tr><tr><td>Weber Basin Water Conservancy District</td><td style="text-align:right">$823,000.00</td><td style="text-align:center">1</td><td>2025-05-30 to 2025-05-30</td><td>$823,000</td></tr><tr><td>Taylor West Weber Water Improvement District</td><td style="text-align:right">$350,000.00</td><td style="text-align:center">2</td><td>2023-04-14 to 2023-06-09</td><td>$350,000</td></tr><tr><td>Green Hills Water And Sewer District</td><td style="text-align:right">$226,500.00</td><td style="text-align:center">12</td><td>2023-08-18 to 2024-10-04</td><td>$226,500</td></tr><tr><td>Little Mountain Service Area</td><td style="text-align:right">$205,520.80</td><td style="text-align:center">10</td><td>2024-12-27 to 2026-09-04</td><td>$550,000 (two projects)</td></tr><tr><td>Youth Impact</td><td style="text-align:right">$100,000.00</td><td style="text-align:center">2</td><td>2023-03-03 to 2024-05-10</td><td>$200,000</td></tr><tr><td>Liberty Pipeline Company</td><td style="text-align:right">$100,000.00</td><td style="text-align:center">4</td><td>2023-05-12 to 2025-04-18</td><td>$100,000</td></tr><tr><td>United Way Of Northern Utah</td><td style="text-align:right">$75,000.00</td><td style="text-align:center">1</td><td>2024-11-15 to 2024-11-15</td><td>$75,000</td></tr><tr><td>Catholic Community Services Utah</td><td style="text-align:right">$25,000.00</td><td style="text-align:center">1</td><td>2025-11-21 to 2025-11-21</td><td>—</td></tr><tr><td>Tri-City Exchange</td><td style="text-align:right">$25,000.00</td><td style="text-align:center">1</td><td>2025-11-21 to 2025-11-21</td><td>—</td></tr><tr><td>Ogden Nature Center</td><td style="text-align:right">$32,356.00</td><td style="text-align:center">3</td><td>2022-12-22 to 2023-08-18</td><td>$32,356</td></tr><tr><td>Intermountain Testing Services Inc</td><td style="text-align:right">$1,380.40</td><td style="text-align:center">1</td><td>2024-06-07 to 2024-06-07</td><td>—</td></tr>
+<tr><td>Promontory Commerce Center Public Infrastructure District</td><td style="text-align:right">$1,277,475.60</td><td style="text-align:center">1</td><td>2026-05-15</td><td>Leftover state ARPA lagoon money passed through the county (June 25, 2024 agreement)</td></tr>
+<tr><td><b>Total</b></td><td style="text-align:right"><b>$19,139,557.29</b></td><td style="text-align:center"><b>85</b></td><td></td><td></td></tr></table></div>
+<p class="small">This table is the checks we traced, not the county's full federal spending. It includes state money passed through the county (the PCC PID payment). It does not include spending the county reported to the Treasury that isn't marked "ARPA" in the warrants, such as the Children's Justice Center ($4,000,000) and North Fork Park–Cole Canyon ($19,847.34). Also not in this table: Meadowbrook Apartments, LLLP, $2,059,841.88 (see below), and the Children's Justice Center building ($4,000,000 award), whose construction payments to Wadman Corporation are not marked "ARPA" in the reports.</p>
+</section>
+
+<section class="section" id="osprey"><h2>Osprey Ranch, LLC: $4,173,354</h2>
+<p>Osprey Ranch is a subdivision of large lots near Pineview Reservoir in Eden. The county approved Phase 1 (31 lots) on Oct. 25, 2022. At that meeting, John Lewis, listed in the minutes as "(Osprey Ranch LLC)," said the project "lays groundwork for sewage access not just in this subdivision but also in the valley." Chair Scott Jenkins said: "We received millions of ARPA funds and are dispersing to different agencies in the county to start sewage effort in the valley."</p>
+<div style="overflow-x:auto"><table class="hs-table"><tr><th>Report date</th><th>Warrant</th><th>Pay request</th><th>Amount</th></tr><tr><td>2023-12-21</td><td>9769</td><td>PR 1 - Aqua Engineering - ARPA Funds $2,506,625.99 Grants - Special Projects</td><td style="text-align:right">$2,506,625.99</td></tr><tr><td>2024-03-08</td><td>101298</td><td>PR2 - Gardner Engineering - ARPA Funds $525,626.90 Grants - Special Projects</td><td style="text-align:right">$525,626.90</td></tr><tr><td>2024-04-05</td><td>101555</td><td>PR3 - Geneva Rock - ARPA Funds $572,107.50 Grants - Special Projects</td><td style="text-align:right">$572,107.50</td></tr><tr><td>2024-04-19</td><td>101635</td><td>PR3 - Aqua Engineering - ARPA Funds $151,656.33 Grants - Special Projects</td><td style="text-align:right">$151,656.33</td></tr><tr><td>2024-06-14</td><td>102225</td><td>PR3 #1 - Thom Summers - ARPA Funds $417,337.28 Grants - Special Projects</td><td style="text-align:right">$417,337.28</td></tr><tr><td colspan="3"><b>Total</b></td><td style="text-align:right"><b>$4,173,354.00</b></td></tr></table></div>
+<ul>
+<li><b>What the county told the Treasury:</b> its 2025 report says the Osprey system "was oversized by 500% to accommodate all the septic systems in the Nordic Valley Area. – up to 750 more users," lists homes taken off septic and new homes put on sewer as its measures, and says the project "is being funded with County ARPA Revenue Recovery funds."</li>
+<li><b>What it paid for:</b> the Nov. 28, 2023 agreement covers the "Brown Sewer Lift Station, Osprey Lift Station, and associated transmission lines." The county's 2024 Treasury report describes "the transmission lines that take the sewage from the Brown Lift station back to the plant" (the Wolf Creek sewer plant).</li>
+<li><b>Who approved it:</b> it passed Nov. 28, 2023 on the consent agenda: "Commissioner Harvey – aye; Commissioner Bolos – aye; Chair Froerer – aye."</li>
+<li><b>Before that:</b> in a March 6, 2023 work session, staff said the Osprey Ranch cost "will be about 3 million to cover the upsizing costs," and that the development "is asking for compensation to upsize or update any of the County's connections."</li>
+<li><b>One contractor is a Clyde company:</b> pay request PR3 names Geneva Rock ($572,107.50). Geneva Rock Products is a subsidiary of Clyde Companies, whose GWC Capital is the 45% partner with John Lewis (5%) in Nordic Village Venture LLC.</li>
+<li><b>Back taxes:</b> as of Oct. 28, 2026, Weber County listed 15 Osprey Ranch lots as owing $550,079 in property taxes, with interest; 14 belong to Osprey Ranch, LLC and one to Lewis Group Holdings (<a href="https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html">Follow the Deed, Case 06</a>).</li>
+</ul>
+</section>
+
+<section class="section" id="housing"><h2>The Housing Authority project: $2,059,841.88 paid so far</h2>
+<p>The Housing Authority's 9th and Wall project (now Meadowbrook Apartments) was awarded $1 million in county ARPA money and $1.9 million in state ARPA money passed through the county. The 2023 amendment routes the money through the Friends of the Weber Housing Authority as a loan to Meadowbrook Apartments, LLLP. The warrant reports show two payments to "MEADOWBROOK APARTMENTS LLLP - ON BEHALF/FRIENDS OF THE WEBER HOUSING AUTHORITY": <b>$997,156.77</b> (July 19, 2024) and <b>$1,062,685.11</b> (Oct. 4, 2024), both charged to "Grants - Building Improvements." State business records show Meadowbrook Apartments, LLLP was filed April 20, 2022 (entity 12812605-0280). Details: <a href="weber-housing-authority.html">Weber Housing Authority</a>.</p>
+</section>
+
+<section class="section" id="treasury"><h2>What the county reported to the Treasury</h2>
+<p>Weber County's quarterly filing with the U.S. Treasury, for the period ending March 31, 2026 (recipient RCP-037925, 17 project rows):</p>
+<ul>
+<li><b>$49,931,606.46 spent</b> of the $50,543,325 award, leaving $611,718.54 at that date (our arithmetic from the 17 rows). All $50,543,325 is listed as obligated.</li>
+<li><b>$31,488,254.15 of the spending is "revenue replacement,"</b> about 63%, in three rows: $13,075,648 (2020), $10,509,109 (2021) and $7,903,497.15 (2022). The filing describes each one only as funding "government services."</li>
+<li>The county answered <b>"No"</b> to claiming the $10 million standard allowance, so it used Treasury's formula to calculate lost revenue.</li>
+<li><b>Osprey Ranch has no row of its own.</b> Neither do Little Mountain or United Way. The county's 2025 narrative report says those projects were funded with "County ARPA Revenue Recovery funds." That means the $4,173,354 to Osprey Ranch, LLC appears in the federal filing inside "government services," not as sewer infrastructure.</li>
+<li>The Powder Mountain row shows $4,117,002.97 spent through March 31, 2026. Add the $33,321.52 county warrant of June 18, 2026 and it equals the $4,150,324.49 in the warrant table.</li>
+</ul>
+<p class="small">Source: <a href="https://home.treasury.gov/system/files/136/April-2026-Reporting-Data-through-March-31-2026.xlsx">U.S. Treasury, SLFRF reporting data through March 31, 2026</a> (Recipients and Projects tabs, Weber County rows, read by spreadsheet). Treasury's deadlines were Dec. 31, 2024 to obligate and Dec. 31, 2026 to spend.</p>
+</section>
+
+<section class="section" id="cities"><h2>Why projects, not cities</h2>
+<ul>
+<li><b>Cities got their own ARPA money.</b> Treasury paid cities separately. The county's minutes show the county asking cities to give part of their own ARPA money to the new Children's Justice Center: Ogden City about $640,000, Plain City and Morgan County $40,000 each (Sept. 26, 2023 and Jan. 2, 2024 minutes).</li>
+<li><b>The county ran an application contest.</b> Its 2022 report to the Treasury says the county "elected to receive community input in the form of applications." On Aug. 9, 2022, staff told the commission "30 applications were received."</li>
+<li><b>The county set its own priority.</b> Its April 28, 2022 policy says it intended to spend its first round "on infrastructure and other brick and mortar projects that would not otherwise receive funding through existing sources."</li>
+<li><b>What a commissioner said vs. what the rule allowed.</b> On Dec. 13, 2022, Commissioner Froerer said: "The Treasury Department directed funds be used for water, sewer, and broadband." Treasury's final rule allowed water, sewer and broadband, and it also allowed other uses, including up to $10 million for regular government services under a "revenue loss" option.</li>
+<li><b>Unincorporated areas had no city of their own.</b> When the money was awarded, Eden, Liberty, Powder Mountain and West Weber had no municipal ARPA allocation, so the county's money (and state pass-through money) was the route for them. Ogden Valley City, seated in January 2026, now covers part of the upper valley; Powder Mountain is outside it.</li>
+<li><b>One city got county money directly:</b> Uintah City, $1,750,000, for a water tank (Aug. 9, 2022 approval).</li>
+</ul>
+</section>
+
+<section class="section" id="how"><h2>How projects were picked</h2>
+<p>Three county employees ranked the applications; the county's 2022 policy gives the Commission "sole authority" to choose. The 2025 Treasury report says the commissioners "selected projects for funding they felt would have the greatest impact on the County." At the Aug. 7, 2023 work session, staff said they "wasn't able to justify" ARPA money for the Cobabe Ranch gravity line because it "is for future development." Cobabe Ranch and the Old Eden Town/Eden Park Brown Lift Station were not funded. John Lewis attended that session and said his group is committed to helping Wolf Creek get land to expand and to raising $10 to $15 million for the next capacity build.</p>
+</section>
+
+<section class="section" id="private"><h2>Why private companies got money</h2>
+<p>Three recipients aren't ordinary public districts: Osprey Ranch, LLC, the developer LLC named as the sewer subrecipient; Meadowbrook Apartments, LLLP; and the Promontory Commerce Center PID, which was created for a developer's land. Here is what the records say about why.</p>
+<ul>
+<li><b>The law lets a county hand money to "subrecipients."</b> The county's ARPA agreements we read (for example, Powder Mountain's and Little Mountain's) say the county may give funds "to subrecipients, which carry out eligible uses on behalf of the County." The agreements don't limit subrecipients to governments.</li>
+<li><b>Osprey Ranch: paying a developer to build bigger.</b> On March 6, 2023, staff said the development "is asking for compensation to upsize or update any of the County's connections," about "3 million to cover the upsizing costs." In Oct. 2022, John Lewis said the project "lays groundwork for sewage access not just in this subdivision but also in the valley."</li>
+<li><b>The county has done this before, differently.</b> In 2021 it signed a "Sewer Pioneering Agreement" with Heritage Land Development, LLC for an oversized lift station in Taylor ($704,449.68). In that deal, the county agreed to take ownership and maintenance of the lift station. No ownership clause has been found yet for the Osprey Ranch lines.</li>
+<li><b>Another developer was turned down.</b> At the Aug. 7, 2023 work session, staff said they couldn't justify ARPA money for the Cobabe Ranch gravity line because it "is for future development."</li>
+<li><b>Meadowbrook:</b> the Nov. 21, 2023 amendment says "the ARPA funds needs to flow through a non-profit entity then on to the project." The nonprofit is the Friends of the Weber Housing Authority.</li>
+<li><b>Promontory Commerce Center PID:</b> on June 25, 2024, Stephanie Russell said leftover state lagoon money "will be sent to this program with the County acting as pass-through," for the PID's lift station.</li>
+</ul>
+</section>
+
+<section class="section" id="pcc"><h2>What is the Promontory Commerce Center PID?</h2>
+<div class="callout"><strong>In short:</strong> a special district the county created for one industrial development in West Weber. It can borrow for roads, sewer and other infrastructure, and the land inside it repays the debt through charges on that land.</div>
+<ul>
+<li><b>The project:</b> Stephanie Russell described it to the Weber School District board as an industrial project on 355 acres. It also has a tax increment area (CRA) that the school district joined.</li>
+<li><b>The land (Hive research, Sept. 2026):</b> the main owner is PCC Land LLC, managed by GBP PCC LLC, which Daniel Stephens and Christian Gardner manage. Stephens also manages BlackPine LLC. GBP PCC was formed Sept. 7, 2023, five days before the county's first project-area resolution (Resolution 39-2023).</li>
+<li><b>Its debt:</b> on March 3, 2026, the county approved a district bond of about $25.9 million (Resolution 10-2026). Russell said the district would carry it alone through assessments, calling it "part of the match money required" for the sewer project.</li>
+<li><b>Its ARPA money:</b> leftover state ARPA money (from the Legislature's $5 million "West Weber Site Sewer Infrastructure" grant) passed through the county for its lift station: $1,277,475.60, warrant report of May 15, 2026. Froerer moved that agreement on June 25, 2024.</li>
+<li><b>The sewer:</b> the county held a ribbon cutting in April 2026 for a regional lift station built for up to 6 million gallons a day, which grew out of fixing the Little Mountain Service Area's lagoons.</li>
+<li><b>Annexation:</b> on Aug. 12, 2025, the commission expanded the area that can join the district (Hive research, Sept. 2026).</li>
+</ul>
+<p class="small">Items marked "Hive research, Sept. 2026" come from our earlier state and county records checks and will be re-checked before any post.</p>
+</section>
+
+<section class="section" id="names"><h2>Names that show up more than once</h2>
+<ul>
+<li><b>John Lewis and Shane Dunleavy:</b> Osprey Ranch, LLC ($4,173,354). Lewis owns 5% of Nordic Village Venture LLC. Dunleavy's Wolf Creek Resort Holdings sued the Wolf Creek district (May 2025), which received $4,324,646.</li>
+<li><b>Clyde Companies:</b> Geneva Rock, on an Osprey Ranch pay request ($572,107.50). Its GWC Capital holds 45% of Nordic Village Venture LLC.</li>
+<li><b>Gage Froerer:</b> chaired the Nov. 28, 2023 meeting that approved the Osprey Ranch and Wolf Creek agreements, and voted on the Housing Authority's ARPA agreements, while he and his wife sit on the Housing Authority's board.</li>
+<li><b>James Harvey:</b> moved the Osprey Ranch agreement, and sits on the Powder Mountain water and sewer district board, which received $4,150,324.49.</li>
+<li><b>Sage Development:</b> named on five Little Mountain Service Area pay requests ($42,463.50; pay request PR 5 appears twice, Oct. 24, 2025 and March 27, 2026, at $6,922.50 each). The county's Little Mountain ARPA agreement lists the district's contact as "Stephanie Russell," at srussell@sagedevelopmentgroup.com. Russell is Weber County's economic development director and Little Mountain's manager. <span class="flag">The state business record for Sage Development Group (checked in Sept. 2026) is being re-checked.</span></li>
+<li><b>Bowen Collins &amp; Associates:</b> named on seven Powder Mountain district pay requests ($1,124,775.07). The county hired the same firm in June 2026 to study piping Ogden Valley sewage to the Central Weber sewer plant.</li><li><b>Kier Construction Company:</b> named on the United Way payment ($75,000). A Kier company, Kier Development, LLC, was a manager of Nordic Valley Land Associates with Froerer's J&amp;G Investment Partnership.</li>
+<li><b>Doug Hamblin's Navy Meadows (West Weber):</b> on Aug. 3, 2026, staff proposed $483,000 in leftover ARPA money for a sewer line along 2550 South to serve it. No decision was recorded.</li>
+</ul>
+</section>
+
+<section class="section" id="votes"><h2>Who voted</h2>
+<p>For the unincorporated areas (Eden, Liberty, Powder Mountain, West Weber), the county commission was the local government, and every ARPA award went through it. Every vote below was unanimous among the commissioners present, and the minutes record no recusal at any of these votes. (Froerer's March 11, 2024 recusal on the 12th Street waterline came at a work session, before the vote; see below.)</p>
+<div style="overflow-x:auto"><table class="hs-table"><tr><th>Date</th><th>What</th><th>Motion</th><th>Vote</th></tr><tr><td>April 5, 2022</td><td>Weber Housing Authority, $1.9M state ARPA (9th and Wall)</td><td>Froerer moved, Harvey seconded</td><td>Froerer, Harvey, Jenkins (chair): aye</td></tr><tr><td>Aug. 9, 2022</td><td>Bona Vista, Green Hills, Liberty Pipeline, Ogden Nature Center, Taylor West Weber, Uintah City, Weber Basin, Weber Housing Authority, Youth Impact (one vote)</td><td>Harvey moved, Froerer seconded</td><td>Froerer, Harvey, Jenkins (chair): aye</td></tr><tr><td>Dec. 13, 2022</td><td>Wolf Creek, first agreement (well and reuse pond, $2.6M)</td><td>Froerer moved, Harvey seconded</td><td>Froerer, Harvey, Jenkins (chair): aye</td></tr><tr><td>Aug. 22, 2023</td><td>Youth Impact amendment (consent)</td><td>Bolos moved, Harvey seconded</td><td>Harvey, Bolos, Froerer (chair): aye</td></tr><tr><td>Sept. 26, 2023</td><td>Little Mountain Service Area, two agreements ($250K and $300K)</td><td>Harvey moved, Bolos seconded</td><td>Harvey, Bolos, Froerer (chair): aye</td></tr><tr><td>Nov. 21, 2023</td><td>Housing Authority amendment (money through the Friends nonprofit)</td><td>Bolos moved, Harvey seconded</td><td>Harvey, Bolos, Froerer (chair): aye</td></tr><tr><td>Nov. 28, 2023</td><td>Osprey Ranch, LLC and two Wolf Creek agreements (consent)</td><td>Harvey moved, Bolos seconded</td><td>Harvey, Bolos, Froerer (chair): aye</td></tr><tr><td>June 25, 2024</td><td>Promontory Commerce Center PID pass-through</td><td>Froerer moved, Bolos seconded</td><td>Bolos, Froerer: aye; Harvey (chair) excused</td></tr><tr><td>Oct. 15, 2024</td><td>United Way of Northern Utah (consent)</td><td>Bolos moved, Froerer seconded</td><td>Harvey (chair), Bolos, Froerer: aye</td></tr><tr><td>July 1, 2025</td><td>Little Mountain amended agreement (consent)</td><td>Froerer moved, Harvey seconded</td><td>Bolos (chair), Froerer, Harvey: aye</td></tr><tr><td>Nov. 18, 2025</td><td>Food banks, up to $50K leftover ARPA</td><td>Froerer moved, Harvey seconded</td><td>Bolos (chair), Froerer, Harvey: aye</td></tr></table></div>
+<p class="small">Commissioners: Scott Jenkins (through 2022), Gage Froerer, Jim Harvey, and Sharon Bolos (from 2023). The vote on the Powder Mountain district's Dec. 2022 agreement has not been found in the minutes yet. Weber Basin's ARPA agreement was in the Aug. 9, 2022 group; the commission later approved the 12th Street project agreements with Weber Basin on May 28 and June 25, 2024 (Froerer moved both).</p>
+</section>
+
+<section class="section" id="froerer"><h2>Gage Froerer and the recipients</h2>
+<p>Gage Froerer has been a Weber County commissioner since 2019 and chaired the commission in 2023. Below are the records that connect him to ARPA recipients. "No recusal recorded" means the county minutes for that vote list him voting, with no recusal or disclosure written in. We found two recusals. On Aug. 16, 2022, he recused from the Nordic Valley street plan, saying he had "a very small share in a Trust that has an adjoining piece of property." On March 11, 2024, at a work session on the 12th Street waterline agreement with Weber Basin, the minutes say: "As Commissioner Froerer serves on the Weber Basin Board, he was concerned about a conflict of interest and recused himself." The deputy county attorney said most commissioners had recused in the past, but he would check, "as in some cases Utah State Statute doesn't require it." Then, on May 28, 2024, Froerer moved the 12th Street agreement at the commission meeting. (Recusal searches were done by searching the text of the county's posted PDF minutes for "recus," "conflict," "disclos" and "abstain.")</p>
+<div style="overflow-x:auto"><table class="hs-table"><tr><th>Recipient</th><th>His tie in the records</th><th>His vote</th></tr>
+<tr><td>Little Mountain Service Area ($205,520.80 county ARPA)</td><td>Listed as an LMSA trustee in county appointment resolutions from Jan. 31, 2023 (term to Dec. 31, 2024) and on the board roster in March 2026. LMSA's manager is Stephanie Russell; the ARPA agreement lists her contact as srussell@sagedevelopmentgroup.com, and Sage Development is named on five LMSA pay requests.</td><td>Sept. 26, 2023: aye on both LMSA ARPA agreements, as chair. July 1, 2025: moved the amended agreement (consent). No recusal recorded.</td></tr>
+<tr><td>Promontory Commerce Center PID ($1,277,475.60)</td><td>On June 25, 2024 he moved to appoint Pat Burns to the LMSA board, then moved the ARPA pass-through agreement with the PID, at the same meeting.</td><td>Moved it June 25, 2024. Aye Dec. 9, 2025 on the PID's excavation contract. No recusal recorded.</td></tr>
+<tr><td>Weber Basin Water Conservancy District ($823,000, "12th Street Waterline")</td><td>A Weber Basin trustee: the March 11, 2024 work session minutes say he "serves on the Weber Basin Board"; he is also listed in Weber Basin's 2024 annual summary and on his Jan. 12, 2026 Weber Basin disclosure.</td><td>Aug. 9, 2022: seconded the group of ARPA agreements that included Weber Basin (when he joined Weber Basin's board is not yet confirmed). March 11, 2024 work session: recused from the 12th Street discussion over his Weber Basin seat. May 28 and June 25, 2024: moved the 12th Street agreements with Weber Basin at commission meetings; no recusal recorded at those votes.</td></tr>
+<tr><td>Weber Housing Authority / Meadowbrook ($2,059,841.88 seen paid)</td><td>Listed as a Housing Authority trustee; his wife Gloria is a trustee and a director of the Friends of the Weber Housing Authority, the nonprofit the money flows through. Earlier Hive research found $19,623 in Housing Authority payments to Froerer-linked companies (RESCOM, Froerer Real Estate), 2023–2025.</td><td>April 5, 2022: moved the $1.9M state ARPA contract. Nov. 21, 2023: aye on the amendment routing money through the Friends nonprofit, as chair. No recusal recorded.</td></tr>
+<tr><td>Osprey Ranch, LLC ($4,173,354)</td><td>Osprey Ranch is run by John Lewis and Shane Dunleavy. Dunleavy gave Utah Forward PAC $5,000 and his company Rincon Financial gave $10,000 in 2022 ($15,000 together); the PAC paid Froerer's campaign $5,000 on July 11, 2022 and $5,000 on May 4, 2023. Lewis holds 5% of Nordic Village Venture LLC, which received land from Nordic Valley Land Associates, co-managed by Froerer's J&amp;G Investment Partnership, for $0 in recorded consideration (Jan. 27, 2023). Pay request PR 3 names Geneva Rock, a Clyde company; Clyde's GWC Capital holds 45% of Nordic Village Venture.</td><td>Nov. 28, 2023: aye as chair (consent agenda). No recusal recorded.</td></tr>
+<tr><td>Wolf Creek Water and Sewer ($4,324,646)</td><td>Same sewer system as the Osprey Ranch lines; Lewis spoke for its expansion at the Aug. 7, 2023 work session.</td><td>Dec. 13, 2022: moved the first Wolf Creek agreement. Nov. 28, 2023: aye on two more, as chair.</td></tr>
+<tr><td>United Way of Northern Utah ($75,000; contractor Kier Construction Company)</td><td>Kier Development, LLC co-managed Nordic Valley Land Associates with Froerer's J&amp;G Investment Partnership. The Kier Corporation and Kier Girls LLC gave to Utah Forward PAC in 2022. State business records (Hive research, Sept. 2026) show Bonnie Kier-Herrick, Kier Development's manager, was also registered agent of Nordic Valley Land Associates from 2006 to 2026, and that Kier Dynasty, LLC (formed May 26, 2023) lists her and Stephen J. Kier and Scott J. Kier of Kier Construction as managers together. The Ogden-based contractor does business as "KIER Construction"; its Ogden-Weber Chamber profile says Steve Kier became president of KIER Construction Corporation in 1986, when he and his brother Scott started the company. Those are the same Stephen J. and Scott J. Kier listed as Kier Dynasty managers. The company describes itself as a commercial general contractor for multi-family, municipal, school and affordable-housing projects. <span class="flag">Weber County's Nov. 15, 2024 warrant report lists a $75,000 ARPA payment to United Way of Northern Utah and names "Kier Construction Company" in the description. The Hive has yet to review Pay Request No. 1 and the supporting invoice to verify the contractor's legal name.</span> (The state's 2024 officer list for Kier Construction Corporation names no Kier family member.)</td><td>Oct. 15, 2024: seconded the consent items that included it.</td></tr>
+<tr><td>Central Weber Sewer (not an ARPA payee)</td><td>A trustee since Resolution 03-2023 (Jan. 10, 2023). The proposed $483,000 in leftover ARPA for the 2550 South line would serve Navy Meadows, which is annexing into Central Weber, and the county's Ogden Valley sewer study looks at piping valley sewage to Central Weber's plant.</td><td>—</td></tr>
+<tr><td>Food banks (Catholic Community Services, Tri-City Exchange, $25,000 each)</td><td>He proposed giving leftover ARPA money to food banks during the SNAP delay. No other tie found.</td><td>Moved Resolution 46-2025, Nov. 18, 2025.</td></tr>
+</table></div>
+<h3>Timeline</h3><ol class="tl"><li><span class="tl-d">Jan. 2019</span><span class="tl-t">Joins the Weber County Commission.</span></li><li><span class="tl-d">April 5, 2022</span><span class="tl-t">Moves the $1.9 million state ARPA contract for the Housing Authority's 9th and Wall project.</span></li><li><span class="tl-d">April 19 and May 3, 2022</span><span class="tl-t">Shane Dunleavy ($5,000) and his Rincon Financial ($10,000) give to Utah Forward PAC.</span></li><li><span class="tl-d">July 11, 2022</span><span class="tl-t">Utah Forward PAC pays the Froerer campaign $5,000.</span></li><li><span class="tl-d">Aug. 9, 2022</span><span class="tl-t">Seconds nine ARPA awards in one vote, including Weber Basin and the Housing Authority.</span></li><li><span class="tl-d">Aug. 16, 2022</span><span class="tl-t">Recuses from the Nordic Valley street plan.</span></li><li><span class="tl-d">Dec. 13, 2022</span><span class="tl-t">Moves Wolf Creek's first ARPA agreement.</span></li><li><span class="tl-d">Jan. 10, 2023</span><span class="tl-t">Appointed to the Central Weber Sewer board (Resolution 03-2023).</span></li><li><span class="tl-d">Jan. 27, 2023</span><span class="tl-t">Nordic Valley Land Associates deeds land to Nordic Village Venture, $0 recorded consideration.</span></li><li><span class="tl-d">Jan. 31, 2023</span><span class="tl-t">Listed as a Little Mountain Service Area trustee (term to Dec. 31, 2024).</span></li><li><span class="tl-d">May 4, 2023</span><span class="tl-t">Utah Forward PAC pays the Froerer campaign $5,000.</span></li><li><span class="tl-d">Sept. 26, 2023</span><span class="tl-t">As chair, votes aye on both Little Mountain ARPA agreements.</span></li><li><span class="tl-d">Nov. 21, 2023</span><span class="tl-t">Votes aye on the Housing Authority amendment routing money through the Friends nonprofit.</span></li><li><span class="tl-d">Nov. 28, 2023</span><span class="tl-t">Votes aye (consent) on Osprey Ranch and two Wolf Creek agreements.</span></li><li><span class="tl-d">Dec. 2023 to June 2024</span><span class="tl-t">Osprey Ranch, LLC is paid $4,173,354.</span></li><li><span class="tl-d">March 11, 2024</span><span class="tl-t">Recuses at a work session on the 12th Street waterline, over his Weber Basin seat.</span></li><li><span class="tl-d">May 28, 2024</span><span class="tl-t">Moves the 12th Street agreement with Weber Basin.</span></li><li><span class="tl-d">June 25, 2024</span><span class="tl-t">Moves Pat Burns onto the Little Mountain board, then the PCC PID ARPA pass-through.</span></li><li><span class="tl-d">May 30, 2025</span><span class="tl-t">Weber Basin is paid $823,000 in ARPA money for the 12th Street waterline.</span></li><li><span class="tl-d">May 15, 2026</span><span class="tl-t">The PCC PID is paid $1,277,475.60.</span></li></ol><h3>His board seats and the money</h3><div class="mermaid">
+flowchart LR
+  G(("Gage Froerer<br/>County Commissioner"))
+  G --- LM["Little Mountain Service Area<br/>trustee"]
+  G --- WB["Weber Basin Water<br/>trustee"]
+  G --- CW["Central Weber Sewer<br/>trustee"]
+  G --- HA["Weber Housing Authority<br/>trustee"]
+  G --- NV["Nordic Valley Land Associates<br/>co-managed by his J&G"]
+  LM --> LMa["County ARPA $205,521 paid"]
+  LM --> PCC["PCC PID state pass-through $1.28M"]
+  WB --> WBa["ARPA $823,000"]
+  HA --> HAa["Meadowbrook $2.06M paid"]
+  CW --> CWa["Navy Meadows line proposal<br/>Ogden Valley sewer study"]
+  NV --> NVa["Nordic Village Venture<br/>(Lewis 5%, Clyde 45%)"]
+</div><p><b>Bona Vista Water:</b> Froerer is not on its board. Its board has one representative from each of the four cities it serves plus one from the unincorporated area. Its 2026 minutes list Ronald Stratford (chair) and Mayors David Bolos (vice chair), Les Syme, Phil Meyer and Roger Shuman; its 2025 board included Mayors Jon Beesley (Plain City) and Michelle Tait (Harrisville). Mayor David Bolos of Farr West is the brother of Commissioner Sharon Bolos's husband, Konstantinos (Gus) Bolos, which makes him her brother-in-law (Hive research, June 2026; her disclosure names Gus as her spouse). He took the oath as a Bona Vista trustee in January 2026 and became vice chair. Timing: Bona Vista's ARPA award was approved Aug. 9, 2022, before Sharon Bolos joined the commission, and its last ARPA payment was June 27, 2025, before David Bolos joined Bona Vista's board.</p>
+<p><b>No tie found</b> in the records we checked (commission minutes 2022–2025, his disclosure forms, appointment resolutions, Hive research) for: Uintah City, Taylor West Weber Water, Green Hills Water and Sewer, Liberty Pipeline, Youth Impact, Ogden Nature Center, Intermountain Testing, and the Powder Mountain district (Commissioner Harvey, not Froerer, sits on that board).</p>
+<p><b>What his disclosure forms list.</b> His Jan. 2026 county form lists only Weber Basin and Central Weber Sewer as board seats. It does not list Little Mountain Service Area, the Housing Authority, or MIDA. His Jan. 12, 2026 Weber Basin form also lists only those two and answers "No" to any other possible conflict.</p>
+<p class="small">Also noted: a Bryce Froerer sits on the Ogden Valley Planning Commission and voted aye on Sept. 23, 2025 for an Osprey Ranch Phase 2 lift station (to be owned by Wolf Creek). Whether he is related to Gage Froerer is not confirmed in these records.</p>
+</section>
+
+<section class="section" id="bonavista"><h2>Bona Vista's board in 2026: who gets water</h2>
+<p>Bona Vista Water decides which land is annexed into its district and gets water service. Its 2026 minutes show these votes, all unanimous:</p>
+<ul>
+<li><b>Jan. 26, 2026:</b> Resolution 01-2026, requiring landowners seeking annexation to "provide sufficient incremental water supply" (Mayor Meyer moved, Mayor David Bolos seconded). The same day, the board annexed land owned by Brent Bailey for EK Bailey's future headquarters.</li>
+<li><b>April 27, 2026:</b> Mayor Bolos moved to approve Patrick Burns's petition to annex a 1.6-acre parcel on 2700 North; the minutes say Burns "acknowledged the requirement to provide water shares." Pat Burns is the developer Commissioner Froerer moved onto the Little Mountain Service Area board in June 2024. The board also postponed a Pleasant View request for a 50/50 tax increment split for 15 years for the Rise plant, asking for a jobs commitment.</li>
+<li><b>Aug. 31, 2026:</b> ColeWest pitched its Pleasant Plains development in Plain City, "approximately 3,500 residential units over an estimated 25-year buildout," saying it has more than 3,000 acre-feet of water rights. The district's counsel said it was premature without a written application. No vote.</li>
+</ul>
+<p class="small">The minutes list "Chris Crockett, legal counsel." Weber County's lead civil attorney is Christopher Crockett; <span class="flag">A records review reports a professional profile naming Christopher K. Crockett as both the county's chief civil deputy and Bona Vista's counsel; we have not yet seen that profile ourselves.</span> Sources: Bona Vista Water Improvement District minutes, Jan. 26, April 27 and Aug. 31, 2026 (Utah Public Notice Website).</p>
+</section>
+
+<section class="section" id="schools"><h2>School taxes: a different money stream</h2>
+<div class="callout"><strong>The ARPA money was federal. None of it came from school taxes.</strong> Tax increment deals are different: in a project area, part of the new property tax that would go to Weber School District, the county, fire and water goes to the project instead. Weber taxing entities sent <b>$52,388,037</b> to project areas from 2021 to 2024 (Weber County CRA reports). In the Powder Mountain (Summit Eden) area, Weber School District's 50% share was <b>$901,678</b> in 2025 (county financial report, Note 5).</div>
+<ul>
+<li><b>Who chooses:</b> the county's Community Reinvestment Agency (the county commissioners) creates the project area. Then each taxing entity's own board votes on whether to give up a share through an interlocal agreement. For Nordic Village, Weber School District, Weber County, Weber Fire and Weber Basin all signed for 15 years.</li>
+<li><b>The school board's vote:</b> on Dec. 4, 2024, after a subcommittee review and a study session, the Weber School District board approved 50% of its increment in the Nordic Village area for 15 years. Jan Burrell moved, Kelly Larson seconded, and the vote was unanimous (Paul Widdison, Jon Ritchie, Doug Hurst, Janis Christensen, Bruce Jardine, Jan Burrell, Kelly Larson).</li>
+<li><b>The reasons given:</b> the minutes say Stephanie Russell of Weber County presented the deal as bringing jobs, capital investment, public infrastructure "providing a solution to water and sewer issues," free skiing for children under 12, and student internships. The minutes also record her saying "Nordic Valley has always been a family business." Mediapart has reported that the resort has been owned since 2014 through the French company Sorep (see our <a href="https://weber-county-hive.github.io/PIDS-Utah/nordic-village-case-file.html">Nordic Village case file</a>).</li>
+<li><b>Eight months later:</b> on Aug. 6, 2025, the same board raised its own rate 20.94%, citing state funding, state-mandated safety upgrades and service levels. Nordic Village's increment has not started flowing yet, so it was not a cause of that increase. What these deals do is hold back growth that would normally help keep rates down.</li>
+</ul>
+</section>
+
+<section class="section" id="missing"><h2>What we haven't found</h2>
+<ul>
+<li><b>United Way and Kier.</b> Records to request, all tied to warrant 103662: United Way's Pay Request No. 1, its supporting contractor invoice, and proof of payment to the contractor.</li>
+<li><b>Which county costs the $27.2 million covered.</b> The county reported $31.49 million spent as revenue replacement for "government services" (see above). Beyond the three named projects, which county budgets that money paid for is not in the records we have.</li>
+<li><b>The $25 million building.</b> In its Nov. 2022 budget, the county listed $25 million in ARPA infrastructure projects next to "$25 million set aside to acquire a new building for county operations." Whether revenue-replacement money paid for that building is not shown in these records.</li>
+<li><b>Cole Canyon Water Company:</b> the 2025 Treasury report lists $19,847.34 for a disinfection system on the county's side of Cole Canyon's water at North Fork Park. No warrant line marked ARPA was found for it.</li>
+<li><b>Updated Dec. 15:</b> the county's 2022 warrant reports are posted under a different web address. The Dec. 22 and Dec. 29, 2022 reports show two ARPA payments now in the table: Ogden Nature Center, $11,347.28 (warrant 6953), and Bona Vista Water, $291,685.49 (warrant 6970). With them, both payees' totals match their awards exactly. A reader's search of all 51 posted 2022 reports found no other ARPA-labeled payments; we confirmed the two above. That search also found warrant 6695 (Nov. 18, 2022): $1,763,965 to John Lewis, "Osprey Ranch Phase 1 Release #1," coded "Treasurers Suspense - Trust / Escrow Disbursement." We confirmed it. It is not ARPA money and is not in the totals.</li>
+<li><b>Found Dec. 15:</b> BlackPine's June 2023 development agreement says the county allocated $5,000,000 of ARPA money to West Weber sewer projects, including a lift station on BlackPine's property. The May 15, 2026 warrant report shows $1,277,475.60 to "PROMONTORY COMMERCE CENTER PUBLIC INFRASTRUCTURE - ARPA" (warrant 527). The rest of the state's $5 million has not been found in the county's reports.</li>
+<li>The remaining $840,158.12 of the Housing Authority's $2.9 million.</li>
+<li>Why the Powder Mountain award grew from $2,400,000 (2022 agreement) to $4,200,000, and Wolf Creek's from $3,826,646 (2023 minutes) to $4,324,646.</li>
+</ul>
+</section>
+
+<section class="section" id="ask"><h2>Questions to ask, and whom to ask</h2>
+<div class="hs-qa"><div><b>Weber County Commission</b>Which ARPA applications were turned down, and how did each rank?</div><div><b>Weber County Commission</b>Why did the county's reports to the Treasury list the Osprey Ranch money as "Eden Service Area Sewer Development" rather than naming the company?</div><div><b>Weber County Commission</b>Who owns the Brown and Osprey lift stations and lines now, and were they deeded to the Wolf Creek district?</div><div><b>Weber County Clerk/Auditor</b>Warrants 493642 (Oct. 24, 2025) and 495850 (March 27, 2026) each list Little Mountain PR 5, Sage Development, $6,922.50. Did both clear, or was one voided or reissued?</div><div><b>Wolf Creek Water and Sewer</b>How many homes have come off septic, and how many new homes connected, through the Osprey and Brown lift stations, compared with the "up to 750 more users" the county reported?</div><div><b>Weber County Commission</b>The county's lawyer said in 2024 that "in some cases Utah State Statute doesn't require" a recusal. Which rule applied to each vote listed on this page?</div><div><b>Weber County Commission</b>Was any conflict disclosure entered before the Nov. 21 and Nov. 28, 2023 ARPA votes?</div></div>
+</section>
+
+<section class="section" id="connected"><h2>Connected Hive work</h2>
+<ul><li><a href="weber-housing-authority.html">Weber Housing Authority</a> — the Meadowbrook routing and Froerer board seats</li><li><a href="powder-mountain-rewritten-agreement.html">Powder Mountain</a> — the $4.2 million to its water and sewer district</li><li><a href="https://weber-county-hive.github.io/followthedeed/weber-hive-osprey-ranch.html">Follow the Deed, Case 06: Osprey Ranch</a></li><li><a href="https://weber-county-hive.github.io/Unelected-Power/laura-warburton.html">Laura Warburton</a> — her planning commission votes on the Osprey Ranch lift station</li></ul>
+</section>
+
+<section class="section" id="sources"><h2>Sources</h2>
+<details><summary>Show sources</summary><ul>
+<li>Weber County Clerk/Auditor, weekly warrant reports, Jan. 2023–Dec. 2026 (204 reports read by text extraction; ARPA lines found by searching each report for "ARPA").</li>
+<li><a href="https://members.ogdenweberchamber.com/list/member/kier-construction-1226">Ogden-Weber Chamber, KIER Construction member profile</a></li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/work_session/min_pdf/min_08072023.pdf">Work session minutes, Aug. 7, 2023</a>; <a href="https://www.webercountyutah.gov/commission/documents/work_session/min_pdf/min_03062023.pdf">March 6, 2023</a>; <a href="https://www.webercountyutah.gov/commission/documents/work_session/min_pdf/min_08032026.pdf">Aug. 3, 2026</a></li>
+<li><a href="https://webercountyutah.gov/commission/documents/minutes/min_10252022.pdf">Commission minutes, Oct. 25, 2022</a>; <a href="https://webercountyutah.gov/commission/documents/minutes/min_11282023.pdf">Nov. 28, 2023</a>; <a href="https://webercountyutah.gov/commission/documents/minutes/min_11212023.pdf">Nov. 21, 2023</a></li>
+<li><a href="https://www.webercountyutah.gov/Transparency/arpa/weber-county-ut-arpa-performance-plan-2025.pdf">Weber County ARPA report to the Treasury, 2025</a>; <a href="https://www.webercountyutah.gov/Transparency/arpa/weber-county-ut-arpa-performance-plan-2024.pdf">2024</a></li>
+<li><a href="https://www.webercountyutah.gov/commission/documents/uploads/I4%2013%20Jun%202023%20Black%20Pine%20-%20Weber%20County%20-%20Development%20Agreement%20-%20Execution%20Version%20(3).pdf">BlackPine development agreement, June 13, 2023</a></li>
+<li>Utah Division of Corporations: Meadowbrook Apartments, LLLP (12812605-0280); Osprey Ranch, LLC (per Follow the Deed, Case 06).</li>
+<li><a href="https://home.treasury.gov/system/files/136/WeberCounty_2022RecoveryPlan_SLT-4103.pdf">Weber County 2022 Recovery Plan, U.S. Treasury</a>; <a href="https://www.webercountyutah.gov/commission/documents/uploads/G6%20SLFRF%20(ARPA)%20Application%20Evaluation%20Policy%204-28-2022.docx">county ARPA policy, April 28, 2022</a>; Treasury SLFRF final rule (revenue loss standard allowance)</li>
+<li>Commission minutes, 2022–2025 (every meeting with an ARPA item), including April 5, 2022; Aug. 9 and 16, 2022; Dec. 13, 2022; Sept. 26, 2023; May 28 and June 25, 2024; July 1, Nov. 18 and Dec. 9, 2025</li>
+<li>County appointment resolutions: Central Weber Sewer (Jan. 2023), Little Mountain Service Area (Jan., Feb., March 2023; June 2024); <a href="https://www.webercountyutah.gov/commission/documents/uploads/G1%20Little%20Mountain%20ARPA%20550000%20Lagoon%20and%20Infiltration%20Mitigation.docx">LMSA ARPA agreement</a>; <a href="https://www.weberbasin.gov/Docs/Gage_Froerer_01-12-26.pdf">Froerer Weber Basin disclosure, Jan. 12, 2026</a>; Weber Basin 2024 Summary of Operations; 1800 South Sewer Pioneering Agreement (2021); Ogden Valley Planning Commission minutes, Sept. 23, 2025; Utah Forward PAC reports, 2022–2023</li>
+<li>Clyde Companies' subsidiaries, including Geneva Rock Products and GWC Capital (company profile and 1997 SEC filing).</li>
+</ul></details>
+</section>
+<p class="hs-date">We report public records. You decide.</p>
+</div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>try{mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{fontFamily:"Arial, sans-serif",fontSize:'22px',primaryColor:'#F2F5FA',primaryTextColor:'#0F1F3D',primaryBorderColor:'#1D4ED8',lineColor:'#1E3A8A',edgeLabelBackground:'#FFFFFF'},flowchart:{curve:'basis',padding:18,useMaxWidth:true}});}catch(e){}</script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script>try{var m=L.map("arpamap",{scrollWheelZoom:false}).setView([41.27,-111.98],10);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"&copy; OpenStreetMap"}).addTo(m);[["Powder Mountain Water and Sewer district", 41.377, -111.78, 1], ["Wolf Creek Water and Sewer (Eden)", 41.312, -111.826, 1], ["Osprey Ranch / Brown lift station area (Eden)", 41.297, -111.838, 1], ["Liberty Pipeline (Liberty)", 41.333, -111.864, 1], ["Uintah City water tank", 41.144, -111.924, 0], ["Bona Vista Water (Farr West)", 41.297, -112.027, 0], ["Taylor West Weber Water", 41.226, -112.08, 0], ["Little Mountain Service Area lagoon", 41.275, -112.2, 0], ["Promontory Commerce Center PID (West Weber, approx.)", 41.245, -112.115, 0], ["Meadowbrook Apartments (9th and Wall, Ogden)", 41.233, -111.977, 0], ["Weber Basin 12th Street waterline (approx.)", 41.236, -112.06, 0], ["Youth Impact (2305 Grant Ave, Ogden)", 41.226, -111.972, 0], ["Ogden Nature Center", 41.237, -111.997, 0]].forEach(function(p){L.circleMarker([p[1],p[2]],{radius:10,color:"#0F1F3D",weight:2,fillColor:p[3]?"#b8901c":"#1f5fbf",fillOpacity:.9}).addTo(m).bindTooltip(p[0]);});}catch(e){}</script>
+</body></html>
