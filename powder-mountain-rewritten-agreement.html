@@ -174,7 +174,7 @@ table.gtable td b{font-size:20px}
 summary.sec-sum{list-style:none;cursor:pointer}summary.sec-sum::-webkit-details-marker{display:none}summary.sec-sum h2{display:flex;justify-content:space-between;align-items:center;gap:10px}
 summary.sec-sum h2::after{content:"▾";font-size:22px;color:var(--blue);flex:0 0 auto}details.sec:not([open])>summary.sec-sum h2::after{content:"▸ tap to open";font-size:14px;font-family:Arial,sans-serif;font-weight:normal}
 details.sec:not([open])>summary.sec-sum h2{margin-bottom:6px}
-.jump-sum{display:none;cursor:pointer;font-family:Arial,sans-serif;font-size:18px;font-weight:bold;color:#fff;background:var(--navy);padding:12px 16px;border-radius:8px;list-style:none}.jump-sum::-webkit-details-marker{display:none}
+.jump-sum{display:block;cursor:pointer;font-family:Arial,sans-serif;font-size:18px;font-weight:bold;color:#fff;background:var(--navy);padding:12px 16px;border-radius:8px;list-style:none}.jump-sum::-webkit-details-marker{display:none}
 .totop{position:fixed;right:14px;bottom:14px;z-index:50;background:var(--navy);color:#fff!important;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;padding:10px 14px;border-radius:24px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25);display:none}
 @media (max-width:700px){.jump-sum{display:block}.mm-row{grid-template-columns:1fr}.mm-arrow{display:none}.mm-row{gap:6px}details.sec:not([open])>summary.sec-sum h2{margin-top:0;font-size:22px}details.sec:not([open]){padding-top:10px;padding-bottom:6px}}
 @media print{.totop,.jump-sum{display:none}}
