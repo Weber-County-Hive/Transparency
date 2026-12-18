@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Checks What the Government Does With Your Data? (Part 3) | The Weber County Hive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Serif+4:ital,wght@0,400;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FFFFFF;
+    --paper-card:#F2F5FA;
+    --paper-card-2:#F2F5FA;
+    --ink:#14213D;
+    --ink-dim:#3E4C66;
+    --ink-dimmer:#3E4C66;
+    --rust:#1D4ED8;
+    --amber:#1D4ED8;
+    --border:#D5DCE8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'Source Serif 4', serif;line-height:1.65;font-size:19px;}
+  a{color:var(--rust);}
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px;}
+
+  header{
+    background:linear-gradient(160deg, #16294D 0%, #0F1F3D 100%);
+    padding:64px 24px 50px;
+    border-bottom:4px solid var(--amber);
+  }
+  .header-inner{max-width:780px;margin:0 auto;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px; letter-spacing:3px;
+    color:#93C5FD; text-transform:uppercase;
+    margin-bottom:12px;
+  }
+  h1{
+    font-family:'Playfair Display', serif;
+    font-weight:800;
+    font-size:clamp(2rem, 5vw, 3rem);
+    color:#FFFFFF;
+    line-height:1.12;
+    max-width:660px;
+  }
+  .dek{
+    font-family:'Inter',sans-serif;
+    font-size:19px;
+    color:#E6ECF7;
+    margin-top:18px;
+    max-width:620px;
+    line-height:1.5;
+  }
+
+  section{padding:10px 0 40px;}
+  h2{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:24px;
+    border-bottom:2px solid var(--amber);
+    padding-bottom:10px;
+    margin-bottom:18px;
+    color:var(--ink);
+  }
+  p{margin-bottom:15px;}
+  ul{margin:0 0 15px 22px;}
+  li{margin-bottom:8px;}
+
+  .qa{
+    background:var(--paper-card);
+    border:1px solid var(--border);
+    margin:0 0 14px;
+  }
+  .qa summary{
+    list-style:none;
+    cursor:pointer;
+    padding:14px 44px 14px 20px;
+    position:relative;
+    font-family:'Inter',sans-serif;
+  }
+  .qa summary::-webkit-details-marker{display:none;}
+  .qa summary::after{
+    content:"+";
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    font-family:'IBM Plex Mono',monospace;
+    font-size:18px;
+    color:var(--rust);
+  }
+  .qa[open] summary::after{content:"–";}
+  .qa .date{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    letter-spacing:.05em;
+    text-transform:uppercase;
+    color:var(--ink-dimmer);
+    display:block;
+    margin-bottom:4px;
+  }
+  .qa .q-text{font-size:17px;color:var(--ink-dim);}
+  .qa .q-text strong{color:var(--ink);font-weight:600;}
+  .qa .qa-body{border-top:1px solid var(--border);padding:16px 20px 18px;}
+  .qa blockquote{
+    font-style:italic;
+    color:var(--ink);
+    padding:0 0 14px;
+    margin:0;
+  }
+  .qa .note{
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    color:var(--ink-dimmer);
+  }
+
+  details.diagram{border:1px solid var(--border);background:var(--paper-card);margin:16px 0;}
+  details.diagram summary{
+    list-style:none;
+    cursor:pointer;
+    padding:12px 44px 12px 16px;
+    position:relative;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:14px;
+    letter-spacing:.03em;
+    color:var(--rust);
+  }
+  details.diagram summary::-webkit-details-marker{display:none;}
+  details.diagram summary::after{
+    content:"+";
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+    font-family:'IBM Plex Mono',monospace;
+    font-size:16px;
+    color:var(--rust);
+  }
+  details.diagram[open] summary::after{content:"–";}
+  details.diagram[open] summary{border-bottom:1px solid var(--border);}
+  details.diagram svg{display:block;padding:12px 16px 16px;margin:0 !important;}
+
+  details.sources-toggle summary{
+    list-style:none;
+    cursor:pointer;
+    position:relative;
+    padding-right:36px;
+    border-bottom:2px solid var(--amber);
+    padding-bottom:10px;
+    margin-bottom:18px;
+  }
+  details.sources-toggle summary::-webkit-details-marker{display:none;}
+  details.sources-toggle summary::after{
+    content:"+";
+    position:absolute;
+    right:6px;
+    top:0;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:20px;
+    color:var(--rust);
+  }
+  details.sources-toggle[open] summary::after{content:"–";}
+  details.sources-toggle[open] summary{margin-bottom:14px;}
+
+  .questions-box{
+    background:#0F1F3D;
+    padding:26px 28px 22px;
+    margin:22px 0;
+    border-left:6px solid var(--rust);
+  }
+  .questions-label{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:#93C5FD;
+    margin-bottom:16px;
+  }
+  .questions-list{margin:0;padding:0;counter-reset:q;list-style:none;}
+  .questions-list li{
+    position:relative;
+    padding-left:38px;
+    margin-bottom:16px;
+    font-family:'Source Serif 4',serif;
+    font-size:19px;
+    color:#E6ECF7;
+    counter-increment:q;
+  }
+  .questions-list li:last-child{margin-bottom:0;}
+  .questions-list li::before{
+    content:counter(q);
+    position:absolute;
+    left:0;
+    top:0;
+    font-family:'Playfair Display',serif;
+    font-weight:800;
+    font-size:19px;
+    color:#93C5FD;
+  }
+
+  .callout{
+    background:var(--paper-card-2);
+    border:1px solid var(--border);
+    padding:18px 22px;
+    margin:20px 0;
+    font-family:'Inter',sans-serif;
+    font-size:17px;
+    color:var(--ink-dim);
+  }
+  .callout strong{color:var(--ink);}
+
+  footer{background:#0F1F3D;color:#E6ECF7;padding:36px 0 46px;margin-top:20px;}
+  footer .sub{color:#C7D2E6;font-size:14px;margin-top:6px;}
+  footer a{color:#93C5FD;}
+
+  @media(max-width:600px){
+    header{padding:44px 16px 34px;}
+    .wrap{padding:0 16px;}
+    .questions-box{padding:20px 18px 18px;}
+  }
+  .hs-partline{font-family:'Inter',sans-serif;font-size:21px;font-weight:600;color:#93C5FD;margin:12px 0 0;}
+  .hs-note{font-family:'Inter',sans-serif;font-size:17px;background:#F2F5FA;border-left:4px solid #1D4ED8;padding:12px 16px;margin:14px 0;color:#14213D;}
+  .hs-note b{color:#1D4ED8;}
+  .hs-src-added li{font-size:17px;margin-bottom:8px;}
+  header .hs-date{color:#E6ECF7;}
+  header + .wrap{padding-top:28px;}
+
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+
+html{font-size:112.5%}
+.hs-short{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:18px 22px;margin:0 0 24px}
+.hs-short ul{margin:0;padding-left:22px}
+.hs-short li{margin-bottom:8px;max-width:68ch}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.hs-toc a{font-family:Arial,sans-serif;font-size:.85rem;padding:8px 13px;border:1px solid #D5DCE8;background:#FFFFFF;color:#14213D;text-decoration:none;border-radius:999px}
+.hs-toc a:hover{border-color:#1D4ED8}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+.hs-pages{background:#FFFFFF;border:1px solid #D5DCE8;margin:0 0 24px}
+.hs-pages summary{cursor:pointer;padding:13px 18px;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#14213D;font-weight:bold}
+.hs-pages ol{margin:0;padding:4px 18px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 18px}
+.hs-pages li{font-size:.95rem;line-height:1.35}
+.hs-pages li.cur{font-weight:bold}
+.hs-pages li.cur a{color:#14213D;text-decoration:none}
+.hs-pages small{display:block;font-size:.8rem;color:#3E4C66;font-weight:normal}
+.hs-parts{background:#F2F5FA;border:2px solid #1D4ED8;border-radius:6px;padding:14px 16px;margin:0 0 24px;font-family:Arial,sans-serif}
+.hs-parts .lab{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;font-weight:bold;color:#14213D;margin:0 0 8px}
+.hs-parts ol{margin:0 0 10px;padding-left:24px;font-size:1rem;line-height:1.45}
+.hs-parts li.cur{font-weight:bold}
+.hs-parts li.cur a{color:#14213D;text-decoration:none}
+.hs-parts .nav{display:flex;flex-wrap:wrap;gap:10px}
+.hs-parts .nav a{display:inline-block;background:#1D4ED8;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:5px;font-size:1rem}
+.hs-flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.hs-flip{text-align:left;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;cursor:pointer;font:inherit;color:#14213D;min-height:96px}
+.hs-flip .ft{font-weight:bold;font-size:1.05rem}
+.hs-flip .fh{font-family:Arial,sans-serif;font-size:.78rem;color:#3E4C66;margin-top:6px}
+.hs-flip .fd{display:none;margin-top:8px;font-size:.95rem}
+.hs-flip[aria-expanded="true"] .fd{display:block}
+.hs-flip[aria-expanded="true"] .fh{display:none}
+.hs-qa{display:grid;gap:10px}
+.hs-qa div{background:#FFFFFF;border-left:4px solid #1D4ED8;padding:12px 16px}
+.hs-qa b{display:block;font-family:Arial,sans-serif;font-size:.88rem;color:#1D4ED8;margin-bottom:4px}
+.hs-counter{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.hs-counter div{background:#0F1F3D;color:#FFFFFF;padding:14px;text-align:center}
+.hs-counter .n{font-family:Arial,sans-serif;font-size:1.7rem;font-weight:bold}
+.hs-counter .l{font-size:.82rem}
+.hs-updates{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin-top:14px}
+.hs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.hs-cards a{display:block;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;text-decoration:none;color:#14213D}
+.hs-cards a b{display:block;margin-bottom:4px}
+.hs-cards a span{font-size:.9rem;color:#3E4C66}
+.hs-upd{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hs-upd li{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:12px 16px}
+.hs-upd .d{display:block;font-family:Arial,sans-serif;font-weight:bold;font-size:.85rem;color:#1D4ED8;margin-bottom:4px}
+.hs-upd .s{display:block;font-size:.85rem;color:#3E4C66;margin-top:4px}
+.hs-bars{display:grid;grid-template-columns:minmax(110px,36%) 1fr;gap:12px 12px;align-items:center;font-family:Arial,sans-serif;font-size:1rem}
+.hs-bars .lab{text-align:right}
+.hs-bars .tr{display:flex;align-items:center}
+.hs-bars .fl{height:34px;background:#1D4ED8;border-radius:0 4px 4px 0;flex-shrink:0}
+.hs-bars .fl.alt{background:#0F1F3D}
+.hs-bars .v{margin-left:8px;font-weight:bold}
+.hs-fig{background:#FFFFFF;border:1px solid #D5DCE8;padding:18px 20px;margin:0 0 24px}
+.hs-fig h3{margin:0 0 4px;font-size:1.15rem}
+.hs-fig .sub{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin:0 0 14px}
+.hs-date{font-family:Arial,sans-serif;font-size:.9rem;margin-top:14px;opacity:.95}
+.mermaid{display:flex;justify-content:center;margin:12px 0}
+.mermaid svg{max-width:100% !important;height:auto}
+@media(max-width:640px){.hs-bars{grid-template-columns:minmax(90px,40%) 1fr;font-size:.9rem}}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media(max-width:600px){.hb-bar img{width:38px;height:38px}.hb-line-top{font-size:11.5px}}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hb-foot .hb-name{font-size:16px}
+.hb-foot .hb-sub{font-size:12.5px}
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hb-bar img[src="hive-bee.png"]{border-radius:50%}
+.hexagon img{width:100%;height:100%;display:block;border-radius:50%}
+.bm-bee{width:26px;height:26px;vertical-align:middle;margin-right:8px;display:inline-block;border-radius:50%}
+li a,td a,p a{overflow-wrap:anywhere}
+@media(max-width:700px){.mermaid,.hs-fig{overflow-x:auto;max-width:100%}table.ledger{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
+.jump-sum{display:block;cursor:pointer;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px;list-style:none;margin:18px 0 6px}.jump-sum::-webkit-details-marker{display:none}details.jump[open] .hs-toc{margin-top:10px}</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · TR 300.39</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+<header>
+  <div class="header-inner">
+    <div class="eyebrow">Office of Data Privacy · Enforcement Record</div>
+    <h1>Who Checks What the Government Does With Your Data?</h1>
+    <p class="hs-partline">Part 3 of 3: Who checks, and can they sell it?</p>
+    <p class="hs-date">CASE 2026-ODP-01 · Posted Dec. 17, 2026</p>
+  </div>
+</header>
+
+<div class="wrap">
+<style>
+.p3 table{width:100%;border-collapse:collapse;font-size:18px;line-height:1.5;margin:14px 0}
+.p3 th{background:#0F1F3D;color:#fff;text-align:left;padding:10px 12px;font-size:16px}
+.p3 td{border-bottom:1px solid #d9dee5;padding:10px 12px;vertical-align:top}
+.p3 td:first-child{font-weight:700;width:24%}
+@media (max-width:640px){.p3 thead{display:none}.p3 table,.p3 tbody,.p3 tr,.p3 td{display:block;width:100%;box-sizing:border-box}.p3 tr{border:1px solid #d9dee5;border-radius:8px;margin:0 0 12px;padding:8px 12px}.p3 td{border:0;padding:3px 0;width:100% !important}}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+.role{border:1px solid #d9dee5;border-top:5px solid #1D4ED8;border-radius:8px;padding:14px 16px;background:#fff;font-size:17px;line-height:1.5}
+.role h3{margin:0 0 4px;font-size:21px} .role .who{font-weight:700;color:#0F1F3D;margin-bottom:8px}
+.role .can,.role .cant{margin:6px 0} .role .can::before{content:"Can: ";font-weight:700;color:#166534} .role .cant::before{content:"Can't or doesn't: ";font-weight:700;color:#5b6573}
+.tl{list-style:none;padding:0;margin:16px 0;border-left:4px solid #1D4ED8}
+.tl li{padding:10px 0 14px 18px;font-size:18px;line-height:1.5;position:relative}
+.tl li::before{content:"";position:absolute;left:-11px;top:16px;width:14px;height:14px;border-radius:50%;background:#1D4ED8}
+.tl .when{display:block;font-weight:700;font-size:19px;color:#0F1F3D}
+.tl .src{font-size:15px;color:#5b6573}
+.audit{border:1px solid #d9dee5;border-radius:8px;padding:14px 18px;margin:14px 0;background:#fbfcfd;font-size:18px;line-height:1.55}
+.audit h3{margin:0 0 6px;font-size:21px} .audit .meta{font-size:16px;color:#5b6573;margin-bottom:8px}
+.stat{display:inline-block;background:#0F1F3D;color:#fff;border-radius:6px;padding:4px 10px;margin:4px 6px 4px 0;font-size:16px}
+.p3 p, .p3 li{font-size:18px;line-height:1.6}
+.p3 h2{font-size:28px;margin-top:38px}
+.wide-only{display:block} .narrow-only{display:none}
+@media (max-width:820px){.wide-only{display:none} .narrow-only{display:block}}
+.steps{font-size:19px;line-height:1.55;padding-left:1.3em} .steps li{margin:0 0 12px}
+.bars .row{margin:12px 0} .bars .lab{font-size:18px;font-weight:700} .bars .bar{height:30px;background:#1D4ED8;border-radius:5px;color:#fff;font-weight:700;display:flex;align-items:center;padding-left:10px;font-size:17px;min-width:48px;box-sizing:border-box}
+.test{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:14px 0}
+.test div{border:1px solid #d9dee5;border-left:5px solid #166534;border-radius:8px;padding:12px 14px;background:#fff;font-size:17px;line-height:1.5}
+.test b{display:block;font-size:19px;margin-bottom:4px}
+#p3map{height:380px;border-radius:8px;border:1px solid #d9dee5;margin:12px 0}
+details.more{border:1px solid #d9dee5;border-radius:8px;padding:10px 16px;margin:14px 0;background:#fbfcfd} details.more summary{cursor:pointer;font-weight:700;font-size:17px}
+</style>
+<nav class="hs-parts" aria-label="Parts of this series"><p class="lab">Part 3 of 3</p><ol><li><a href="bramwell-odp-enforcement.html">The office, and how a complaint moves</a></li><li><a href="bramwell-odp-enforcement-part-2.html">His answers, incidents and checks</a></li><li class=cur><a href="bramwell-odp-enforcement-part-3.html">Who checks, and can they sell it?</a></li></ol><div class="nav"><a href="bramwell-odp-enforcement-part-2.html">&larr; Back: Part 2</a></div></nav>
+<div class="p3">
+<div class="hs-short" id="short"><b style="display:block;font-size:1.15rem;margin-bottom:8px;">Short version</b><ul>
+<li>Utah law says a government agency may not sell personal data unless a law expressly requires it. A fee charged for a public record is not counted as a sale.</li>
+<li>Anyone can buy the statewide voter list for $1,050. Plate reader data can't be sold for any purpose. DMV records are protected.</li>
+<li>Since May 2026, privacy audits are a general duty of the elected State Auditor's office; the separate State Privacy Auditor job was removed. Complaints go to the agency first, then to an ombudsperson in the governor-side Office of Data Privacy, who mediates.</li>
+<li>We found two published privacy audits so far: the Department of Health and Human Services (Feb. 2026) and a charter school (March 2026).</li>
+<li>We found no penalty amount in the Government Data Privacy Act for an agency that breaks it.</li>
+</ul></div>
+
+<section id="sell">
+<h2>Can they sell your data?</h2>
+<p>The general rule, in the Government Data Privacy Act: a governmental entity may not "sell personal data unless expressly required by law." Since H.B. 450 (2026), "sell" means "the transfer of personal data in exchange for monetary consideration by a governmental entity to a third party." It does not include a fee charged for access to a record under GRAMA, or one set by an approved fee schedule (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450, lines 415&ndash;420 and 774&ndash;778</a>).</p>
+<table><thead><tr><th>Kind of record</th><th>Can it be sold or bought?</th><th>Source</th></tr></thead><tbody>
+<tr><td>Most personal data a city, county or state agency holds</td><td>No sale unless a law expressly requires it. Fees for public records are allowed and are not counted as a sale.</td><td><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450</a></td></tr>
+<tr><td>License plate reader data</td><td>A governmental entity "may not sell captured plate data for any purpose."</td><td><a href="https://le.utah.gov/xcode/Title41/Chapter6A/C41-6a-P20_1800010118000101.pdf">&sect; 41-6a-2004(2)</a></td></tr>
+<tr><td>Voter registration list</td><td>Anyone can buy the statewide list with its public information for $1,050. Some voters can ask for added privacy.</td><td><a href="https://vote.utah.gov/obtain-voter-registration-or-election-data/">Lt. Governor</a>; <a href="https://www.sltrib.com/news/politics/2026/04/14/300k-utahns-voter-registrations/">Salt Lake Tribune</a></td></tr>
+<tr><td>DMV records</td><td>Classified as protected. Released only to the person, their representative, law enforcement and others the law names; not for commercial advertising. Utah denies access for debt collection, skip tracing or asset recovery.</td><td><a href="https://dmv.utah.gov/general/privacy">Utah DMV</a></td></tr>
+</tbody></table>
+<p>What would show who is sharing or selling: every entity's annual privacy program report must list the personal data it shares or sells and who receives it. That report is "considered a protected record" (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450, line 867</a>). The same law now tells the Privacy Commission to "study and recommend which information contained in the privacy program report &hellip; should be a public record" (<a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450, lines 590&ndash;591</a>). Our <a href="https://weber-county-hive.github.io/Surveillance/weber-hive-privacy-report-hb450.html">Surveillance page on that report</a> and <a href="bramwell-odp-enforcement.html">Part 1</a> cover it in full.</p>
+</section>
+
+<section id="who">
+<h2>Who checks, and what each one can do</h2>
+<div class="roles">
+<div class="role"><h3>Audits</h3><div class="who">State Auditor's office (elected)</div>
+<div class="can">audit any governmental entity's privacy practices; name each year the entities whose practices pose the greatest risk and audit them; recommend reforms. A local legislative body that gets recommendations must hold a public hearing within 90 days.</div>
+<div class="cant">that hearing rule does not apply to state agencies, the Legislature or the courts. We found no power to fine.</div></div>
+<div class="role"><h3>Mediates complaints</h3><div class="who">Privacy ombudsperson, Office of Data Privacy (governor side)</div>
+<div class="can">mediate a complaint after the agency's own chief administrative officer tries to resolve it.</div>
+<div class="cant">a complaint sent straight to the ombudsperson is sent back to the agency first. Mediation is not a penalty.</div></div>
+<div class="role"><h3>Enforces</h3><div class="who">No single office named with penalties</div>
+<div class="can">government employees can send confidential, anonymous complaints to the Attorney General. Chief Privacy Officer Christopher Bramwell has said the State Auditor and Attorney General are the enforcement route (<a href="bramwell-odp-enforcement-part-2.html">Part 2</a>).</div>
+<div class="cant">we found no penalty amount in the act, unlike Utah's business privacy law (up to $7,500 per violation).</div></div>
+<div class="role"><h3>Oversees the system</h3><div class="who">Utah Privacy Governing Board (5 seats)</div>
+<div class="can">recommend changes to state privacy policy; hear issues the ombudsperson raises; evaluate and recommend where the privacy office sits and how much authority it gets; recommend how agencies pay for compliance; instruct the Commission to review and report on any government privacy development.</div>
+<div class="cant">since H.B. 450 it no longer approves the Commission&rsquo;s yearly agenda. Its chair, Marvin Dodge, also leads the department the privacy office sits in.</div></div>
+<div class="role"><h3>Studies and sets standards</h3><div class="who">Utah Privacy Commission</div>
+<div class="can">since May 2026, develops, approves and publishes its own yearly privacy agenda by May 1; with the privacy office, studies data collected without direct notice to people, with a report due by the Legislature's November 2027 interim meeting; reports each year by Oct. 1 to the Government Operations Interim Committee. Legislative staff recorded that the committee received the Commission&rsquo;s annual report, including the plate reader task force recommendations, at its November meeting (<a href="https://le.utah.gov/interim/2026/pdf/00004250.pdf">Interim Highlights, p. 5</a>).</div>
+<div class="cant">its staff support moved in 2026 from the elected State Auditor to the Office of Data Privacy, in the department Dodge leads.</div></div>
+</div>
+<h3 style="font-size:22px;margin-top:24px">Where a complaint and an audit go</h3>
+<div class="wide-only"><pre class="mermaid">
+flowchart TD
+  A["You have a privacy complaint<br/>about a government agency"] --> B["The agency's chief administrative<br/>officer tries to resolve it"]
+  B -->|"Not resolved"| C["Privacy ombudsperson mediates<br/>(Office of Data Privacy)"]
+  D["State Auditor names the highest-risk<br/>agencies each year and audits them"] --> E["Recommendations to the agency<br/>and its governing body"]
+  E --> F["City, county or district:<br/>public hearing within 90 days"]
+  E --> G["State agency:<br/>no hearing required"]
+</pre></div>
+<ol class="steps narrow-only">
+<li><b>Complaint:</b> it goes to the agency&rsquo;s chief administrative officer first.</li>
+<li><b>Not resolved:</b> the privacy ombudsperson in the Office of Data Privacy can mediate.</li>
+<li><b>Audit:</b> the State Auditor names the highest-risk agencies each year and audits them.</li>
+<li><b>After an audit:</b> recommendations go to the agency and its governing body. A city, county or district body must hold a public hearing within 90 days; a state agency does not.</li>
+</ol>
+<p style="font-size:16px;color:#5b6573">Sources: <a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450</a> (&sect;&sect; 67-3-1, 67-3-13, 63A-19-202, -203, -204, -407, -502); <a href="https://le.utah.gov/xcode/Title63A/Chapter19/C63A-19_2024050120240501.pdf">Government Data Privacy Act</a> (&sect;&sect; 63A-19-201, -202).</p>
+</section>
+
+<section id="why">
+<h2>Why these bodies exist</h2>
+<p><b>The Commission (2021) came out of the Banjo contract.</b> In 2019, Attorney General Sean Reyes&rsquo; office awarded a five-year, $20.7 million contract to Banjo, a surveillance software company (<a href="https://www.ksl.com/article/50099679/utah-audit-of-banjo-deal-highlights-concerns-with-ai-government-contracts">KSL</a>); the Deseret News described it as a cooperative contract worth a potential $21 million, with the AG&rsquo;s office as lead agency (<a href="https://www.deseret.com/utah/2021/4/14/22375665/utah-banjo-surveillance-personal-privacy-white-supremacist-audit-law-enforcement-kkk">Deseret News</a>). The contract was suspended in 2020 after reports about the company&rsquo;s founder. The state had paid Banjo more than $3.3 million since 2018, and Ogden City had paid it $136,000, according to the state&rsquo;s transparency site as reported by the Salt Lake Tribune (<a href="https://sltrib.com/news/politics/2021/03/30/state-auditors-find-that">Tribune</a>). In June 2020 the Auditor formed a Commission on Protecting Privacy and Preventing Discrimination to review the contract (<a href="https://www.ksl.com/article/50099679/utah-audit-of-banjo-deal-highlights-concerns-with-ai-government-contracts">KSL</a>). The Auditor&rsquo;s review, a March 26, 2021 letter answering the Attorney General&rsquo;s request, found that &ldquo;the actual capabilities of Live Time appeared inconsistent with Banjo&rsquo;s claims&rdquo; (<a href="https://assets.documentcloud.org/documents/20533771/banjo-it-controls-review-letter-and-response.pdf">review letter</a>; <a href="https://www.deseret.com/utah/2021/4/14/22375665/utah-banjo-surveillance-personal-privacy-white-supremacist-audit-law-enforcement-kkk">Deseret News</a>). The same session, H.B. 243 created the permanent Personal Privacy Oversight Commission, staffed by the Auditor&rsquo;s office (<a href="https://le.utah.gov/~2021/bills/hbillenr/HB0243.pdf">H.B. 243</a>). Its stated purpose was &ldquo;to develop guiding standards and best practices with respect to government privacy&rdquo; (<a href="https://governor.utah.gov/?p=13330">Governor, June 17, 2021</a>). It was later renamed the Utah Privacy Commission.</p>
+<p><b>Earlier audits had already found problems.</b> A January 2019 Auditor report found that the Driver License Division &ldquo;discloses driver license information not authorized in statute&rdquo; and does not audit who receives it; KSL reported the shared data included Social Security numbers sent to three state agencies (<a href="https://www.ksl.com/article/46469228/driver-license-division-improperly-shared-utahns-personal-data-audit-says">KSL</a>). A second report that September found weak passwords and former employees who still had access to the license database (<a href="https://www.sltrib.com/news/politics/2019/09/17/audit-dings-utahs-driver">Tribune</a>).</p>
+<h3 style="font-size:22px;margin-top:22px">The first Commission members, named June 17, 2021</h3>
+<table><thead><tr><th>Appointed by</th><th>Member and seat</th></tr></thead><tbody>
+<tr><td>Governor</td><td>Quinn Fowers, Weber County IT director (city or county IT); Alli Bey, Haight Bey &amp; Associates / Totem Tech (cybersecurity); Nayana Penmetsa, Plaid (private tech industry); Keith Squires, University of Utah (law enforcement); Chris Koopman, USU Center for Growth and Opportunity (data privacy law)</td></tr>
+<tr><td>State Auditor</td><td>Matthew Weller, All West Communications (internet technology services); Amy Knapp, formerly O.C. Tanner (cybersecurity); Brandon Greenwood, Overstock (private tech industry); Phillip Windley, BYU (data privacy law); Marina Lowe, ACLU of Utah (civil liberties)</td></tr>
+<tr><td>Attorney General</td><td>Jeff Gray, Attorney General&rsquo;s Office (prosecutor with civil liberties experience); Mike Smith, Utah County Sheriff (law enforcement)</td></tr>
+</tbody></table>
+<p style="font-size:16px;color:#5b6573">Source: <a href="https://governor.utah.gov/?p=13330">Governor&rsquo;s office, June 17, 2021</a>. In 2026, Weber County Sheriff Ryan Arbon is listed as a Commission member (<a href="https://www.utah.gov/pmn/files/1400125.pdf">Feb. 25, 2026 minutes</a>).</p>
+<p><b>The Board (2024) came with the Government Data Privacy Act.</b> It has five seats: the governor, the Senate president, the House speaker, the attorney general and the state auditor, or each one's designee. The governor or designee chairs it (<a href="https://le.utah.gov/xcode/Title63A/Chapter19/C63A-19_2024050120240501.pdf">&sect; 63A-19-201</a>). We have not found a record where the sponsor explained why the existing Commission alone could not do the job; its listed duties are above. Under the 2024 law the Board approved the Commission&rsquo;s yearly agenda. H.B. 450 (2026) gave that back to the Commission.</p>
+</section>
+
+<section id="moved">
+<h2>How the jobs moved, 2021 to 2026</h2>
+<ol class="tl">
+<li><span class="when">2021</span>H.B. 243 puts a State Privacy Officer and the oversight commission in the elected State Auditor's office. <span class="src"><a href="https://le.utah.gov/~2021/bills/hbillenr/HB0243.pdf">H.B. 243</a></span></li>
+<li><span class="when">Aug. 2021</span>Christopher Bramwell becomes Chief Privacy Officer on the governor's side (Government Operations). <span class="src"><a href="bramwell-odp-enforcement.html">Part 1</a></span></li>
+<li><span class="when">2023</span>The State Privacy Officer, in the Auditor&rsquo;s office, reviews more than 1,600 entities and finds 66% failed a privacy-statute requirement. <span class="src"><a href="https://statescoop.com/utah-privacy-policy-audit/">StateScoop</a>; <a href="bramwell-odp-enforcement-part-2.html#verify">Part 2</a></span></li>
+<li><span class="when">2024</span>The Government Data Privacy Act creates the Office of Data Privacy in Government Operations and the five-seat Governing Board. <span class="src"><a href="https://le.utah.gov/xcode/Title63A/Chapter19/C63A-19_2024050120240501.pdf">2024 act</a></span></li>
+<li><span class="when">2025</span>H.B. 444 turns the officer into a State Privacy Auditor, independently housed in the Auditor's office, covering state and local entities. Nora Kurzova holds the job; she is listed as State Privacy Auditor on the February 2026 DHHS audit. <span class="src"><a href="https://www.utah.gov/pmn/files/1330631.pdf">Auditor presentation</a>; <a href="https://le.utah.gov/interim/2026/pdf/00001555.pdf">PA-25-01</a></span></li>
+<li><span class="when">Feb. 25, 2026</span>State Auditor Tina Cannon raises concerns at the Privacy Commission about H.B. 450 "removing the state privacy auditor from its role of independent oversight." The Commission votes 7&ndash;1, one abstaining, to recommend further study unless a substitute addresses its concerns. <span class="src"><a href="https://www.utah.gov/pmn/files/1400125.pdf">Commission minutes</a></span></li>
+<li><span class="when">May 6, 2026</span>H.B. 450 takes effect: the State Privacy Auditor job is removed and its work placed with the State Auditor's office; Commission support moves from the Auditor to the Office of Data Privacy; the Commission sets its own yearly agenda; the ombudsperson is placed in the Office of Data Privacy. An earlier version would have required cities and counties to get a public vote before using plate readers, facial recognition, drones or cell-site simulators; that section was dropped. <span class="src"><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450</a>; <a href="https://le.utah.gov/Session/2026/bills/introduced/CP%20HB0450%20To%20HB0450S05.pdf">compare of versions</a>; <a href="https://weber-county-hive.github.io/Surveillance/weber-hive-privacy-report-hb450.html">our full page</a></span></li>
+</ol>
+</section>
+
+<section id="audits">
+<h2>What the published audits found</h2>
+<p>The Auditor's office says its privacy team audits more than 1,800 government entities (<a href="https://auditor.utah.gov/privacy">State Auditor</a>). These are the privacy audits we found published so far. The office lists a Fiscal Year 2026 annual privacy report dated Sept. 30, 2026, but we could not find a working link to it yet.</p>
+<div class="audit"><h3>Department of Health and Human Services</h3><div class="meta">Report PA-25-01 · Feb. 2, 2026 · started from a hotline complaint · <a href="https://le.utah.gov/interim/2026/pdf/00001555.pdf">read the report</a></div>
+<span class="stat">2,020,726 people in the SAFE system</span><span class="stat">1,222 users with broad access</span><span class="stat">823 with eChart access</span>
+<p>Findings: inadequate access controls in the child welfare (SAFE) and State Hospital (eChart) systems, rated critical; lack of monitoring of the division's GRAMA team; inadequate incident response. The report says the department's privacy officers recorded "multiple cases where staff viewed records unnecessarily." FOX 13 reported that the report did not identify instances of misuse or inappropriate sharing; Cannon told reporters that, based on interviews in the agency, &ldquo;there were breaches made&rdquo; (<a href="https://www.fox13now.com/news/local-news/salt-lake-city/utah-audit-finds-gaps-in-protecting-sensitive-data-on-vulnerable-children-and-families">FOX 13</a>). Cannon said the audit was completed seven months before it was released (<a href="https://kutv.com/news/politics/utah-state-auditor-frustrated-by-dcfs-response-to-childrens-privacy-concerns">KUTV</a>). The department agreed with most recommendations, with most due March 31, 2026.</p>
+<p style="margin-top:12px"><b>Appeals of the division&rsquo;s records-request decisions, by fiscal year</b> (from the audit):</p>
+<div class="bars" role="img" aria-label="GRAMA appeals: 34 in FY2023, 57 in FY2024, 162 in FY2025">
+<div class="row"><div class="lab">FY2023</div><div class="bar" style="width:21%">34</div></div>
+<div class="row"><div class="lab">FY2024</div><div class="bar" style="width:35%">57</div></div>
+<div class="row"><div class="lab">FY2025</div><div class="bar" style="width:100%">162</div></div>
+</div></div>
+<div class="audit"><h3>Promontory School of Expeditionary Learning (charter school, Perry)</h3><div class="meta">Report PA-25-02 · March 31, 2026 · started from a hotline complaint · <a href="https://reporting.auditor.utah.gov/servlet/servlet.FileDownload?file=015WQ00000FYaQDYA1">read the report</a></div>
+<p>Findings: incident investigation and records were inadequate after board emails went to the wrong people, rated high; staff used ChatGPT for sensitive personnel matters with no AI policy, rated critical. The report frames these as risks; it does not confirm data was misused. The school agreed to both and set Aug. 19, 2026 to finish its fixes.</p></div>
+<p>Earlier, a 2023 review of 1,617 entities found 66% had not posted a compliant website privacy notice (<a href="bramwell-odp-enforcement-part-2.html#verify">Part 2</a>). Both published audits started from complaints, not from a routine schedule.</p>
+</section>
+
+<section id="test">
+<h2>The collective test: transparency and accountability</h2>
+<p>How the record measures up on what matters for the public as a whole. Each box draws only on the records on this page.</p>
+<div class="test">
+<div><b>Transparency</b>Privacy audits are posted online for anyone to read. The yearly privacy program report that lists what each agency shares or sells is a protected record, so the public cannot get it with an ordinary request. The Commission is now directed to study and recommend which parts of it should be public.</div>
+<div><b>Accountability</b>The Auditor can audit and recommend; city, county and district bodies must answer in a public hearing within 90 days. We found no penalty amount in the act, and state agencies have no hearing requirement.</div>
+<div><b>What worked</b>Both published audits came with written agency responses agreeing to fixes and setting dates. H.B. 450 created a formal complaint process.</div>
+<div><b>Independence</b>Since 2026, the Commission&rsquo;s staff and the complaint ombudsperson sit in the governor-side office the Commission advises; auditing stays with the elected Auditor.</div>
+</div>
+</section>
+
+<section id="record">
+<h2>Who spoke up, on the record</h2>
+<ul>
+<li><b>The Privacy Commission, Feb. 25, 2026:</b> State Auditor Tina Cannon raised concerns about removing the state privacy auditor&rsquo;s independent oversight and about changes to how a breach is defined. An assistant attorney general asked for further study, and two members of the public raised concerns. Commissioners also raised concerns that the bill repealed a security section without replacing it. The Commission voted 7&ndash;1, with one abstention, to recommend further study unless a substitute addressed its concerns (<a href="https://www.utah.gov/pmn/files/1400125.pdf">minutes</a>).</li>
+<li><b>Chief Privacy Officer Christopher Bramwell</b> presented the bill to the Commission the same day, describing changes to student data protection, the ombuds role and a formal complaint process (<a href="https://www.utah.gov/pmn/files/1400125.pdf">minutes</a>).</li>
+<li><b>Law enforcement</b> groups testified against H.B. 450 as introduced, the version that included the public-vote rule for surveillance tools; that rule was later dropped (<a href="https://weber-county-hive.github.io/Surveillance/weber-hive-privacy-report-hb450.html">our H.B. 450 page</a>).</li>
+</ul>
+</section>
+
+<section id="leg">
+<h2>Legislature check: 2027 bill files to watch</h2>
+<p>Bill files opened for the 2027 session that touch the same records. Titles only; no text was posted for these when we checked. Full list: <a href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2027-bill-files.html">2027 bill files</a>.</p>
+<ul>
+<li>&ldquo;Government Records Amendments,&rdquo; Sen. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#wayne-harper">Wayne A. Harper</a></li>
+<li>&ldquo;Voter Registration Records Amendments,&rdquo; Rep. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#paul-cutler">Paul A. Cutler</a>, who also proposed a 2026 substitute of H.B. 450 (<a href="https://le.utah.gov/Session/2026/bills/introduced/HB0450S03.pdf">3rd substitute</a>)</li>
+<li>&ldquo;Surveillance Camera Amendments,&rdquo; Sen. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#kathleen-riebe">Kathleen A. Riebe</a></li>
+<li>&ldquo;Controlled Substance Database Amendments,&rdquo; Sen. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jen-plumb">Jen Plumb</a></li>
+<li>&ldquo;Educational Data Amendments,&rdquo; Sen. <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lincoln-fillmore">Lincoln Fillmore</a></li>
+<li>S.B. 34 (2027), &ldquo;Law Enforcement Technology Amendments&rdquo; (<a href="https://weber-county-hive.github.io/Surveillance/weber-hive-plate-data-grama.html">our page</a>)</li>
+</ul>
+</section>
+
+<section id="map-sec">
+<h2>Where it happened</h2>
+<div id="p3map" role="region" aria-label="Map of places named on this page"></div>
+<p style="font-size:16px;color:#5b6573">Pins mark the building or city, not a room.</p>
+</section>
+
+<details class="more"><summary>People and offices on this page (tap to open)</summary>
+<ul>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#tina-cannon">Tina Cannon</a>, State Auditor</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#john-dougall">John Dougall</a>, former State Auditor; Privacy Governing Board member</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#christopher-bramwell">Christopher Bramwell</a>, Chief Privacy Officer</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#nora-kurzova">Nora Kurzova</a>, State Privacy Auditor</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#marvin-dodge">Marvin Dodge</a>, Privacy Governing Board chair</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#david-shallenberger">Rep. David Shallenberger</a>, H.B. 450 primary sponsor</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#kirk-cullimore">Sen. Kirk Cullimore</a>, H.B. 450 Senate sponsor</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#jefferson-moss">Jefferson Moss</a>, primary sponsor of the 2024 Government Data Privacy Act</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#sean-reyes">Sean Reyes</a>, Attorney General during the Banjo contract</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#spencer-cox">Gov. Spencer Cox</a></li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#ryan-arbon">Sheriff Ryan Arbon</a>, Privacy Commission member</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#quinn-fowers">Quinn Fowers</a>, Weber County IT director, first Commission</li>
+<li><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#utah-privacy-commission">Utah Privacy Commission</a>; <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#privacy-governing-board">Utah Privacy Governing Board</a>; <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#office-of-data-privacy">Office of Data Privacy</a>; <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#banjo">Banjo</a></li>
+</ul></details>
+
+<section id="ask">
+<h2>Questions to ask, and whom to ask</h2>
+<ul>
+<li><b>State Auditor Tina Cannon:</b> Which entities did your office name as highest-risk for 2026, and when will those audits be published? Where is the FY2026 annual privacy report posted?</li>
+<li><b>Office of Data Privacy:</b> How many complaints reached the ombudsperson since May 2026, and how many were resolved by mediation?</li>
+<li><b>Rep. David Shallenberger and Sen. Kirk Cullimore (H.B. 450 sponsors):</b> Why was the State Privacy Auditor position removed, and why was the public-vote requirement for surveillance tools dropped?</li>
+<li><b>Privacy Governing Board (Chair Marvin Dodge):</b> Has the Board made a recommendation about where the privacy office sits and how much authority it has, and where is it posted?</li>
+<li><b>Your city council or county commission:</b> Does our privacy report list any personal data we share or sell? Will you release it voluntarily?</li>
+</ul>
+<p>File a privacy complaint: <a href="https://privacy.utah.gov/?p=1552">privacy.utah.gov</a>. Related: <a href="https://weber-county-hive.github.io/Surveillance/weber-hive-plate-data-grama.html">Where Utah's License Plate Data Goes</a>.</p>
+</section>
+
+<section id="sources">
+<details class="sources-toggle"><summary><h2 style="display:inline;border:none;padding:0;">Sources</h2></summary>
+<ul>
+<li><a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0450.pdf">H.B. 450 (2026), Data Privacy Amendments, enrolled</a>; <a href="https://le.utah.gov/Session/2026/bills/introduced/CP%20HB0450%20To%20HB0450S05.pdf">compare of introduced and 5th substitute versions</a></li>
+<li><a href="https://le.utah.gov/xcode/Title63A/Chapter19/C63A-19_2024050120240501.pdf">Government Data Privacy Act, Utah Code 63A-19 (2024)</a></li>
+<li><a href="https://le.utah.gov/~2021/bills/hbillenr/HB0243.pdf">H.B. 243 (2021)</a>; <a href="https://governor.utah.gov/?p=13330">Governor, Attorney General and State Auditor appointments, June 17, 2021</a>; Banjo: <a href="https://www.ksl.com/article/50099679/utah-audit-of-banjo-deal-highlights-concerns-with-ai-government-contracts">KSL</a>, <a href="https://sltrib.com/news/politics/2021/03/30/state-auditors-find-that">Salt Lake Tribune, March 30, 2021</a>, <a href="https://www.deseret.com/utah/2021/4/14/22375665/utah-banjo-surveillance-personal-privacy-white-supremacist-audit-law-enforcement-kkk">Deseret News, April 14, 2021</a>, <a href="https://assets.documentcloud.org/documents/20533771/banjo-it-controls-review-letter-and-response.pdf">State Auditor review letter, March 26, 2021</a>; Driver License Division audits: <a href="https://www.ksl.com/article/46469228/driver-license-division-improperly-shared-utahns-personal-data-audit-says">KSL, Jan. 2019</a>, <a href="https://www.sltrib.com/news/politics/2019/09/17/audit-dings-utahs-driver">Salt Lake Tribune, Sept. 17, 2019</a></li>
+<li><a href="https://www.utah.gov/pmn/files/1330631.pdf">State Privacy Auditor annual report presentation (H.B. 444, 2025)</a>; <a href="https://auditor.utah.gov/privacy">State Privacy Office page</a>; <a href="https://statescoop.com/utah-privacy-policy-audit/">StateScoop on the 2023 privacy review</a></li>
+<li><a href="https://le.utah.gov/interim/2026/pdf/00001555.pdf">Privacy audit PA-25-01, Department of Health and Human Services, Feb. 2, 2026</a>; <a href="https://www.fox13now.com/news/local-news/salt-lake-city/utah-audit-finds-gaps-in-protecting-sensitive-data-on-vulnerable-children-and-families">FOX 13, Feb. 2026</a>; <a href="https://kutv.com/news/politics/utah-state-auditor-frustrated-by-dcfs-response-to-childrens-privacy-concerns">KUTV, Feb. 11, 2026</a></li>
+<li><a href="https://reporting.auditor.utah.gov/servlet/servlet.FileDownload?file=015WQ00000FYaQDYA1">Privacy audit PA-25-02, Promontory School of Expeditionary Learning, March 31, 2026</a></li>
+<li><a href="https://www.utah.gov/pmn/files/1400125.pdf">Utah Privacy Commission minutes, Feb. 25, 2026</a>; <a href="https://le.utah.gov/interim/2026/pdf/00004250.pdf">Legislative Interim Highlights, November 2026</a></li>
+<li><a href="https://le.utah.gov/xcode/Title41/Chapter6A/C41-6a-P20_1800010118000101.pdf">Utah Code 41-6a-2001 to -2006</a>; <a href="https://vote.utah.gov/obtain-voter-registration-or-election-data/">Lt. Governor, voter data requests</a>; <a href="https://www.sltrib.com/news/politics/2026/04/14/300k-utahns-voter-registrations/">Salt Lake Tribune, April 14, 2026</a>; <a href="https://dmv.utah.gov/general/privacy">Utah DMV, privacy of records</a></li>
+</ul></details>
+</section>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){try{var m=L.map('p3map',{scrollWheelZoom:false}).setView([40.95,-111.95],9);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:18}).addTo(m);
+[[40.7774,-111.8882,"Utah State Capitol: State Auditor's office (Suite 260)"],
+ [40.7786,-111.8869,"Capitol East Building: Privacy Commission meetings, Room 220"],
+ [41.2195,-111.9706,"Ogden: Ogden City paid Banjo $136,000 (state transparency data, per Salt Lake Tribune)"],
+ [41.4652,-112.0322,"Perry, Utah: Promontory School of Expeditionary Learning, privacy audit PA-25-02"]].forEach(function(p){L.marker([p[0],p[1]]).addTo(m).bindPopup(p[2]);});
+}catch(e){document.getElementById('p3map').innerHTML='<p>Places: Utah State Capitol (State Auditor); Capitol East Building Room 220 (Commission); Ogden (paid Banjo $136,000); Perry (Promontory School audit).</p>';}})();
+</script>
+</div>
+<nav class="hs-parts" aria-label="Parts of this series"><p class="lab">Part 3 of 3</p><ol><li><a href="bramwell-odp-enforcement.html">The office, and how a complaint moves</a></li><li><a href="bramwell-odp-enforcement-part-2.html">His answers, incidents and checks</a></li><li class=cur><a href="bramwell-odp-enforcement-part-3.html">Who checks, and can they sell it?</a></li></ol><div class="nav"><a href="bramwell-odp-enforcement-part-2.html">&larr; Back: Part 2</a></div></nav>
+</div>
+
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records only. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script src="tr-shelf.js?v=1"></script>
+
+
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.querySelectorAll('.hs-flip').forEach(f=>f.addEventListener('click',()=>f.setAttribute('aria-expanded',f.getAttribute('aria-expanded')==='true'?'false':'true')));</script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>try{mermaid.initialize({startOnLoad:true,theme:'base',themeVariables:{fontFamily:"Arial, sans-serif",fontSize:'22px',primaryColor:'#F2F5FA',primaryTextColor:'#0F1F3D',primaryBorderColor:'#1D4ED8',lineColor:'#1E3A8A',edgeLabelBackground:'#FFFFFF'},flowchart:{curve:'basis',padding:18,useMaxWidth:true}});}catch(e){}</script>
+</body>
+</html>

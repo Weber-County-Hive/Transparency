@@ -446,6 +446,11 @@ var HBX = {
       "callNumber": "TR 300.38",
       "slug": "point-of-the-mountain-board-plain",
       "name": "Sponsor and Co-Chair, in Plain Words"
+    },
+    {
+      "callNumber": "TR 300.39",
+      "slug": "bramwell-odp-enforcement-part-3",
+      "name": "What the Privacy Office Can and Can't Do, Part 3: Who Checks, and Can They Sell It?"
     }
   ],
   "shelves": {
