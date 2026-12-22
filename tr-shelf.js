@@ -461,6 +461,16 @@ var HBX = {
       "callNumber": "TR 300.39",
       "slug": "bramwell-odp-enforcement-part-3",
       "name": "What the Privacy Office Can and Can't Do, Part 3: Who Checks, and Can They Sell It?"
+    },
+    {
+      "callNumber": "TR 300.40",
+      "slug": "gathering-signatures",
+      "name": "Who Gathers the Signatures"
+    },
+    {
+      "callNumber": "TR 300.41",
+      "slug": "gathering-signatures-plain",
+      "name": "Who Gathers the Signatures, in Plain Words"
     }
   ],
   "shelves": {

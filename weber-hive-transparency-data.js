@@ -17,6 +17,17 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-SIG-01",
+    title: "Who Gathers the Signatures",
+    category: "Elections & Ballot Measures",
+    summary: "Who runs the companies that gather petition signatures in Utah, who pays them, and what happened when names were forged. Gathering, Inc., In the Field, Empower, Landslide, Patriot Grassroots and Count My Vote, with 63 state payments listed one by one.",
+    officials: ["Casey Hill", "Spencer Stokes", "Derek Brown", "Spencer Cox", "Stuart Adams", "Taylor Morgan", "Alejandro Puy"],
+    status: "documented",
+    published: "Dec 22, 2026",
+    plain: "gathering-signatures-plain.html",
+    link: "gathering-signatures.html"
+  },
+  {
     caseNumber: "CASE 2026-NRC-01",
     title: "One Reactor, Two Regulators",
     category: "Energy & Environment",
