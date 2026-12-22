@@ -158,6 +158,11 @@ var HBX = {
       "name": "Powder Mountain Since 2013: What Was Said, What Changed"
     },
     {
+      "callNumber": "TR 100.34",
+      "slug": "history-repeating-free-land-affordable-housing",
+      "name": "History Repeating: Free Land Then, Affordable Housing Now"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"
