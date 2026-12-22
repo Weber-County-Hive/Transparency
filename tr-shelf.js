@@ -163,6 +163,11 @@ var HBX = {
       "name": "History Repeating: Free Land Then, Affordable Housing Now"
     },
     {
+      "callNumber": "TR 100.35",
+      "slug": "nrc-doe-reactor-rule",
+      "name": "One Reactor, Two Regulators"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"

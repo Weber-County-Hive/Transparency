@@ -17,6 +17,16 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-NRC-01",
+    title: "One Reactor, Two Regulators",
+    category: "Energy & Environment",
+    summary: "The test reactor in Emery County was approved by the U.S. Department of Energy, not the Nuclear Regulatory Commission. A federal rule in effect since Nov. 25, 2026 lets a company bring an approval like that to the NRC when it applies for a commercial license. What the rule says, who commented, Valar's Carbon County plans, H.B. 78, and how the lawsuit Utah joined ended.",
+    officials: ["U.S. Department of Energy", "Nuclear Regulatory Commission", "Carbon County Planning Commission", "Valar Atomics"],
+    status: "documented",
+    published: "Dec 22, 2026",
+    link: "nrc-doe-reactor-rule.html"
+  },
+  {
     caseNumber: "CASE 2026-PMDA-01",
     title: "Powder Mountain's Rewritten Agreement: What It Keeps, Drops and Costs",
     category: "Growth & Land Use",
