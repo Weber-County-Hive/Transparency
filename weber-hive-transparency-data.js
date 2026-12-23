@@ -17,6 +17,16 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "TR 100.36",
+    title: "Records We Asked For",
+    category: "Public Records",
+    summary: "Our public records requests: who we asked, what we asked for, and what came back. Tap a card to read the request. Includes the appeal we won for Commissioner Gage Froerer's unredacted disclosure form.",
+    officials: ["Weber County", "Ogden Valley City", "Ogden City", "Weber Fire District", "State offices"],
+    status: "documented",
+    published: "Dec 22, 2026",
+    link: "records-we-asked-for.html"
+  },
+  {
     caseNumber: "CASE 2026-SIG-01",
     title: "Who Gathers the Signatures",
     category: "Elections & Ballot Measures",

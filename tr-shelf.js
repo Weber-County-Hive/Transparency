@@ -168,6 +168,11 @@ var HBX = {
       "name": "One Reactor, Two Regulators"
     },
     {
+      "callNumber": "TR 100.36",
+      "slug": "records-we-asked-for",
+      "name": "Records We Asked For"
+    },
+    {
       "callNumber": "TR 200.01",
       "slug": "weber-hive-sitla-explainer",
       "name": "SITLA: The Land Nobody Zones"
