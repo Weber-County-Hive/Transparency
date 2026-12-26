@@ -17,6 +17,16 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "CASE 2026-TN-01",
+    title: "Two Nonprofits, the Same Two Leaders",
+    category: "Charitable Solicitation & Nonprofit Compliance",
+    summary: "State and IRS records list Jed Nilson as president and Mike Ostermiller as treasurer of two Ogden nonprofits, The Healing Collective Utah and Nilson Foundation. What each group does, the first tax return, public roles, and what to ask.",
+    officials: ["Jed Nilson", "Mike Ostermiller", "Calvin Musselman"],
+    status: "documented",
+    published: "Dec 25, 2026",
+    link: "two-nonprofits-same-two-leaders.html"
+  },
+  {
     caseNumber: "TR 100.36",
     title: "Records We Asked For",
     category: "Public Records",

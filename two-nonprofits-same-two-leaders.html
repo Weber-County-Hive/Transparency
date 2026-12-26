@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Nonprofits, the Same Two Leaders | The Weber County Hive</title>
+<meta name="description" content="State and IRS records list Jed Nilson as president and Mike Ostermiller as treasurer of two Ogden nonprofits. What each group does, what its records show, and what to ask.">
+<meta property="og:title" content="Two Nonprofits, the Same Two Leaders">
+<meta property="og:description" content="State and IRS records list Jed Nilson as president and Mike Ostermiller as treasurer of two Ogden nonprofits. What each group does, what its records show, and what to ask.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://weber-county-hive.github.io/Transparency/two-nonprofits-same-two-leaders.html">
+<meta property="og:image" content="https://weber-county-hive.github.io/Transparency/two-nonprofits-card.png">
+<link rel="icon" type="image/png" href="hive-bee-mark.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root{
+  --paper:#FFFFFF; --paper-2:#F2F5FA; --ink:#14213D; --ink-soft:#3E4C66;
+  --band:#0F1F3D; --band-2:#1E3A8A;
+  --rust:#1D4ED8; --rust-dark:#0F1F3D;
+  --amber:#1D4ED8; --amber-bg:#E6ECF7;
+  --line:#D5DCE8;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:'Source Sans 3',sans-serif;line-height:1.65;font-size:19px;}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px;}
+a{color:var(--rust);}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--ink);}
+
+.topbar{background:var(--ink);color:var(--amber-bg);padding:10px 0;font-family:'IBM Plex Mono',monospace;font-size:12px;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;}
+.topbar a{color:var(--amber-bg);text-decoration:none;opacity:.85;}
+.topbar a:hover{opacity:1;text-decoration:underline;}
+
+header.band{background:linear-gradient(135deg,var(--band),var(--band-2));color:#f0ece0;padding:38px 0 32px;border-bottom:5px solid var(--amber);}
+.kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#93C5FD;margin-bottom:10px;}
+h1.title{font-size:clamp(28px,5vw,42px);color:#fff;line-height:1.18;font-weight:700;}
+.dek{margin-top:14px;font-size:19px;color:#E6ECF7;max-width:660px;}
+.caselabel{display:inline-block;margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;color:#0F1F3D;background:#93C5FD;padding:5px 14px;border-radius:20px;}
+
+.section{padding:36px 0;border-bottom:1px solid var(--line);}
+.section h2{font-size:25px;margin-bottom:14px;}
+.section .lead{font-size:17px;color:var(--ink-soft);margin-bottom:16px;}
+.section p{margin:0 0 14px;}
+
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0;}
+.stat{background:var(--paper-2);border:1px solid var(--line);border-top:3px solid var(--amber);padding:16px 18px;}
+.stat .num{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:var(--amber);line-height:1.15;}
+.stat .label{margin-top:6px;font-size:12.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.03em;}
+
+table.ledger{width:100%;border-collapse:collapse;margin:16px 0;font-size:17px;}
+table.ledger th{background:var(--band);color:#f0ece0;text-align:left;padding:9px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;}
+table.ledger td{padding:9px 12px;border-bottom:1px solid var(--line);}
+table.ledger tr:nth-child(even) td{background:var(--paper-2);}
+table.ledger td.amt{text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--rust-dark);font-weight:600;}
+
+.chain{background:#fff;border:1px solid var(--line);padding:22px 24px;margin:16px 0;}
+.chain-step{display:flex;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line);}
+.chain-step:last-child{border-bottom:none;}
+.chain-step .role{font-family:'IBM Plex Mono',monospace;color:var(--amber);font-size:12px;font-weight:600;flex-shrink:0;width:110px;}
+.chain-step .txt strong{color:var(--rust-dark);}
+
+.callout{background:var(--paper-2);border-left:4px solid var(--amber);padding:16px 20px;margin:16px 0;font-size:18px;}
+.callout strong{color:var(--rust-dark);}
+.flag{background:#fff;border:1px dashed var(--ink-soft);padding:13px 18px;margin:14px 0;font-size:14px;color:var(--ink-soft);}
+.flag .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px;}
+
+.full-sources{border:1px solid var(--line);background:#fff;margin:26px 0 0;}
+.full-sources summary{cursor:pointer;list-style:none;padding:15px 22px;background:var(--paper-2);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--rust-dark);}
+.full-sources summary::-webkit-details-marker{display:none;}
+.full-sources-body{padding:18px 24px 24px;font-size:16px;}
+.full-sources-body a{color:var(--rust);}
+.full-sources-body h4{font-family:'Playfair Display',serif;font-size:14px;margin:16px 0 6px;padding-top:10px;border-top:1px solid var(--line);}
+.full-sources-body p{margin:0;color:var(--ink-soft);}
+
+footer{padding:28px 0 48px;color:var(--ink-soft);font-size:15px;}
+.section{max-width:860px;margin:0 auto;padding-left:24px;padding-right:24px;}
+.stat .label{font-size:14px !important;}
+@media(max-width:640px){table.ledger{font-size:15px;}.chain-step{flex-wrap:wrap;}.chain-step .role{width:100%;}}
+
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+
+html{font-size:112.5%}
+.hs-short{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:18px 22px;margin:0 0 24px}
+.hs-short ul{margin:0;padding-left:22px}
+.hs-short li{margin-bottom:8px;max-width:68ch}
+.hs-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.hs-toc a{font-family:Arial,sans-serif;font-size:.85rem;padding:8px 13px;border:1px solid #D5DCE8;background:#FFFFFF;color:#14213D;text-decoration:none;border-radius:999px}
+.hs-toc a:hover{border-color:#1D4ED8}
+.hs-plain{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#F2F5FA;border:1px dashed #1D4ED8;padding:14px 18px;margin:20px 0;font-size:1rem}
+.hs-btn{display:inline-block;background:#1D4ED8;color:#fff !important;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;padding:11px 18px;border-radius:6px}
+.hs-pages{background:#FFFFFF;border:1px solid #D5DCE8;margin:0 0 24px}
+.hs-pages summary{cursor:pointer;padding:13px 18px;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#14213D;font-weight:bold}
+.hs-pages ol{margin:0;padding:4px 18px 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px 18px}
+.hs-pages li{font-size:.95rem;line-height:1.35}
+.hs-pages li.cur{font-weight:bold}
+.hs-pages li.cur a{color:#14213D;text-decoration:none}
+.hs-pages small{display:block;font-size:.8rem;color:#3E4C66;font-weight:normal}
+.hs-parts{background:#F2F5FA;border:2px solid #1D4ED8;border-radius:6px;padding:14px 16px;margin:0 0 24px;font-family:Arial,sans-serif}
+.hs-parts .lab{font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;font-weight:bold;color:#14213D;margin:0 0 8px}
+.hs-parts ol{margin:0 0 10px;padding-left:24px;font-size:1rem;line-height:1.45}
+.hs-parts li.cur{font-weight:bold}
+.hs-parts li.cur a{color:#14213D;text-decoration:none}
+.hs-parts .nav{display:flex;flex-wrap:wrap;gap:10px}
+.hs-parts .nav a{display:inline-block;background:#1D4ED8;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:5px;font-size:1rem}
+.hs-flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.hs-flip{text-align:left;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;cursor:pointer;font:inherit;color:#14213D;min-height:96px}
+.hs-flip .ft{font-weight:bold;font-size:1.05rem}
+.hs-flip .fh{font-family:Arial,sans-serif;font-size:.78rem;color:#3E4C66;margin-top:6px}
+.hs-flip .fd{display:none;margin-top:8px;font-size:.95rem}
+.hs-flip[aria-expanded="true"] .fd{display:block}
+.hs-flip[aria-expanded="true"] .fh{display:none}
+.hs-qa{display:grid;gap:10px}
+.hs-qa div{background:#FFFFFF;border-left:4px solid #1D4ED8;padding:12px 16px}
+.hs-qa b{display:block;font-family:Arial,sans-serif;font-size:.88rem;color:#1D4ED8;margin-bottom:4px}
+.hs-counter{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.hs-counter div{background:#0F1F3D;color:#FFFFFF;padding:14px;text-align:center}
+.hs-counter .n{font-family:Arial,sans-serif;font-size:1.7rem;font-weight:bold}
+.hs-counter .l{font-size:.82rem}
+.hs-updates{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin-top:14px}
+.hs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.hs-cards a{display:block;background:#FFFFFF;border:1px solid #D5DCE8;border-top:5px solid #1D4ED8;padding:14px 16px;text-decoration:none;color:#14213D}
+.hs-cards a b{display:block;margin-bottom:4px}
+.hs-cards a span{font-size:.9rem;color:#3E4C66}
+.hs-upd{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hs-upd li{background:#FFFFFF;border:1px solid #D5DCE8;border-left:6px solid #1D4ED8;padding:12px 16px}
+.hs-upd .d{display:block;font-family:Arial,sans-serif;font-weight:bold;font-size:.85rem;color:#1D4ED8;margin-bottom:4px}
+.hs-upd .s{display:block;font-size:.85rem;color:#3E4C66;margin-top:4px}
+.hs-bars{display:grid;grid-template-columns:minmax(110px,36%) 1fr;gap:12px 12px;align-items:center;font-family:Arial,sans-serif;font-size:1rem}
+.hs-bars .lab{text-align:right}
+.hs-bars .tr{display:flex;align-items:center}
+.hs-bars .fl{height:34px;background:#1D4ED8;border-radius:0 4px 4px 0;flex-shrink:0}
+.hs-bars .fl.alt{background:#0F1F3D}
+.hs-bars .v{margin-left:8px;font-weight:bold}
+.hs-fig{background:#FFFFFF;border:1px solid #D5DCE8;padding:18px 20px;margin:0 0 24px}
+.hs-fig h3{margin:0 0 4px;font-size:1.15rem}
+.hs-fig .sub{font-family:Arial,sans-serif;font-size:.88rem;color:#3E4C66;margin:0 0 14px}
+.hs-date{font-family:Arial,sans-serif;font-size:.9rem;margin-top:14px;opacity:.95}
+.mermaid{display:flex;justify-content:center;margin:12px 0}
+.mermaid svg{max-width:100% !important;height:auto}
+@media(max-width:640px){.hs-bars{grid-template-columns:minmax(90px,40%) 1fr;font-size:.9rem}}
+.hbx-top{margin:0}
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;display:block;margin-top:2px}
+.hb-line-top{font-family:Georgia,serif;color:#e8d9b5;font-size:12.5px;display:block;margin-top:3px;line-height:1.4}
+.hbx-slim{background:#0e2438;color:#dbe7f0;font:600 14px/1.4 Arial,sans-serif;padding:7px 20px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hbx-slim a{color:#F3E3B3;text-decoration:underline}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;line-height:1.5}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px}
+.hb-foot .hb-name,.hb-foot .hb-sub{display:block}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block}
+.hb-line{max-width:720px;margin:14px auto 0;color:#e8d9b5;font-size:15.5px;line-height:1.5}
+.hb-tips{margin:16px 0 4px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hb-btn{display:inline-block;border:2px solid #d4af37;background:#d4af37;color:#0d0b0a!important;font:700 15px Georgia,serif;padding:10px 18px;border-radius:6px;text-decoration:none!important}
+.hb-btn2{background:transparent;color:#d4af37!important}
+.hb-small{font-size:12.5px;color:#8a7650;margin:6px 0 0}
+.hb-small a{color:#d4af37;text-decoration:underline}
+.hb-foot p{max-width:720px;margin-left:auto!important;margin-right:auto!important}
+.hbx-tools{max-width:980px;margin:14px auto 4px;padding:0 20px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;font-family:Arial,sans-serif;position:relative;z-index:2}
+.hbx-tool{display:inline-block;font:700 15px Arial,sans-serif;color:#13233F!important;background:#fff;border:1px solid #c8cfd6;border-radius:6px;padding:9px 13px;text-decoration:none!important;cursor:pointer;line-height:1.2}
+.hbx-tool:hover{border-color:#13233F}.hbx-cnchip b{color:#1f5f9e;font-family:ui-monospace,Menlo,monospace}
+.hbx-jump{flex-basis:100%;order:5;border:1px solid #c8cfd6;border-radius:6px;background:#fff;color:#13233F}.hbx-jump summary{cursor:pointer;padding:9px 13px;font:700 15px Arial,sans-serif}
+.hbx-jump ol{margin:0;padding:4px 16px 12px 36px}.hbx-jump li{margin:6px 0;font-size:16.5px}.hbx-jump a{color:#13233F}
+.hbx-shelfwrap{background:#0e2438;color:#dbe7f0;padding:26px 20px 30px;font:16px/1.5 Arial,sans-serif;margin-top:48px;position:relative;z-index:1}
+.hbx-shelfwrap .in{max-width:900px;margin:0 auto}
+.hbx-shelf{border:2px dashed #9fd0ee;border-radius:10px;padding:16px 18px}
+.hbx-cn-big{font:600 17px ui-monospace,Menlo,monospace;margin-bottom:12px;color:#fff}.hbx-cn-big b{color:#9fd0ee}
+.hbx-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hbx-nav-btn{flex:1;min-width:220px;background:#12304a;border:1px solid #4d86ad;border-radius:8px;padding:12px 14px;color:#fff!important;text-decoration:none!important;font-size:16px}.hbx-nav-btn b{color:#9fd0ee;font-family:ui-monospace,Menlo,monospace}.hbx-off{opacity:.5}
+.hbx-list summary{cursor:pointer;font-weight:700;padding:6px 0}.hbx-list ol{list-style:none;margin:6px 0 0;padding:0}.hbx-list li{padding:6px 0;border-bottom:1px solid #2b4a63}.hbx-list a{color:#fff!important;text-decoration:none}
+.hbx-shelf-head{color:#9fd0ee;font:600 13px ui-monospace,Menlo,monospace;letter-spacing:.1em}.hbx-cn{font-family:ui-monospace,Menlo,monospace;color:#9fd0ee;margin-right:6px}
+.hbx-find{margin:14px 0 4px}.hbx-find label{display:block;font-weight:700;margin-bottom:6px}.hbx-find div{display:flex;gap:8px;flex-wrap:wrap}.hbx-find input{flex:1;min-width:0;width:100%;padding:12px 14px;font-size:17px;border:2px solid #4d86ad;border-radius:6px;color:#13233F;background:#fff}.hbx-find button{padding:12px 18px;font-size:16px;font-weight:700;background:#9fd0ee;color:#0e2438;border:0;border-radius:6px;cursor:pointer}
+.hbx-search{font-size:15px;margin-top:12px}.hbx-search a,.hbx-search b{color:#9fd0ee}
+.hbx-totop{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#0e2438;color:#fff!important;border:2px solid #9fd0ee;border-radius:24px;padding:10px 16px;font:700 15px Arial,sans-serif;text-decoration:none!important;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hbx-dates{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+@media(max-width:600px){.hb-bar img{width:38px;height:38px}.hb-line-top{font-size:11.5px}}
+@media print{.hbx-tools,.hbx-totop{display:none}}
+/* Hive library standard (Nov. 2, 2026) */
+.hb-foot .hb-name{font-size:16px}
+.hb-foot .hb-sub{font-size:12.5px}
+.hbx-tools{margin-top:16px;margin-bottom:14px}
+.hbx-shelfwrap+.hb-foot{margin-top:0}
+.hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
+.hb-bar img[src="hive-bee.png"]{border-radius:50%}
+.hexagon img{width:100%;height:100%;display:block;border-radius:50%}
+.bm-bee{width:26px;height:26px;vertical-align:middle;margin-right:8px;display:inline-block;border-radius:50%}
+li a,td a,p a{overflow-wrap:anywhere}
+@media(max-width:700px){.mermaid,.hs-fig{overflow-x:auto;max-width:100%}table.ledger{display:block;overflow-x:auto;max-width:100%}}
+@media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
+.hs-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0}.hs-table th{background:#0F1F3D;color:#fff;text-align:left;padding:8px}.hs-table td{border-bottom:1px solid #d6deea;padding:8px;vertical-align:top}.small{font-size:.85rem}.flag{font-weight:600;color:#8a5a00;background:#fff6dc;padding:2px 6px;border-radius:4px}
+.ab-row{display:flex;align-items:center;gap:10px;margin:6px 0;font-family:Arial,sans-serif}.ab-lab{width:38%;font-size:1rem}.ab-line{flex:1;display:flex;align-items:center;gap:8px}.ab-bar{display:inline-block;height:22px;border-radius:3px}.ab-val{font-weight:700;font-size:1rem;color:#0F1F3D;white-space:nowrap}.dn-wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center}.dn-leg{list-style:none;padding:0;font-family:Arial,sans-serif;font-size:1.02rem;flex:1;min-width:260px}.dn-leg li{margin:8px 0}.dl-sw{display:inline-block;width:16px;height:16px;border-radius:3px;margin-right:8px;vertical-align:middle}.tl{list-style:none;padding-left:0;border-left:4px solid #1f5fbf;margin-left:8px}.tl li{position:relative;padding:6px 0 10px 18px;font-family:Arial,sans-serif}.tl li:before{content:"";position:absolute;left:-10px;top:12px;width:14px;height:14px;border-radius:50%;background:#0F1F3D}.tl-d{display:block;font-weight:700;color:#0F1F3D}.tl-t{display:block;font-size:1.02rem}@media(max-width:640px){.ab-row{flex-direction:column;align-items:flex-start}.ab-lab{width:100%}.ab-line{width:100%}}
+.jump-sum{display:block;cursor:pointer;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px;list-style:none;margin:18px 0 6px}.jump-sum::-webkit-details-marker{display:none}details.jump[open] .hs-toc{margin-top:10px}
+/* this page */
+header.band a{color:#BFDBFE}
+.nb{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 4px}
+.nb a{flex:1 1 30%;background:#14213D;color:#fff;text-decoration:none;font:700 17px/1.25 Arial,sans-serif;padding:12px 13px;border-radius:8px;border-bottom:5px solid #14213D}
+.nb a:hover,.nb a:focus{border-bottom-color:#A9822F}.nb b{color:#FFCB47;margin-right:7px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}
+.org{border:1px solid #D5DCE8;border-top:8px solid #1D4ED8;background:#F2F5FA;padding:18px 20px}
+.org.g{border-top-color:#A9822F;background:#FBF6E8}
+.org h3{font-size:25px;line-height:1.2;margin-bottom:4px}.org .d{font:600 16px Arial,sans-serif;color:#3E4C66;margin-bottom:12px}
+.org .p{padding:10px 0;border-top:1px solid #C9D2E2;font-size:19px;line-height:1.35}.org .p b{display:block;font-size:21px}
+.org .same{background:#14213D;color:#fff;margin:0 -10px 8px;padding:11px 12px;border:0;border-radius:6px}.org .same b{color:#FFCB47}
+.quote{border-left:6px solid #A9822F;background:#FBF6E8;padding:18px 22px;font-size:20px;margin:14px 0}
+.cap{font:600 16px/1.45 Arial,sans-serif;color:#3E4C66}
+.section ul{padding-left:24px}.section li{margin-bottom:9px}
+@media(max-width:700px){.two{grid-template-columns:1fr}.nb a{flex-basis:44%}}
+</style>
+</head>
+<body>
+<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="Weber County Hive bee mark"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>Transparency · TR 300.42</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Hive library</a></span></div>
+<header class="band"><div class="wrap">
+<div class="kicker">Transparency · Case File</div>
+<h1 class="title">Two Nonprofits, the Same Two Leaders</h1>
+<p class="dek">A homebuilder is president of two Ogden nonprofits. A Realtor lobbyist is treasurer of both. Here is what state and IRS records list for each group, and what the records don't say.</p>
+<span class="caselabel">Ogden · Weber County</span>
+<p class="hs-date">CASE 2026-TN-01 · TR 300.42 · Posted Dec. 25, 2026 · Records checked Dec. 25, 2026</p>
+</div></header>
+<div class="wrap">
+<nav class="nb" aria-label="Main parts of this page"><a href="#who"><b>1</b>Who is listed</a><a href="#do"><b>2</b>What they do</a><a href="#money"><b>3</b>The money</a><a href="#roles"><b>4</b>Public roles</a><a href="#more"><b>5</b>Two more records</a><a href="#ask"><b>6</b>What to ask</a></nav>
+<details class="jump"><summary class="jump-sum">☰ Jump to a section (tap to open)</summary><nav class="hs-toc" aria-label="On this page"><a href="#short">The short version</a><a href="#who">Who is listed</a><a href="#do">What each group does</a><a href="#money">The money on file</a><a href="#roles">Public roles</a><a href="#more">Two more records</a><a href="#timeline">Timeline</a><a href="#ways">Three ways to read it</a><a href="#views">Four viewpoints</a><a href="#ask">Questions to ask</a><a href="#verify">Still being checked</a><a href="#connects">Connected Hive work</a><a href="#sources">Sources</a></nav></details>
+</div>
+<section class="section" id="short"><h2>The short version</h2>
+<ul>
+<li><b>Same two names.</b> Jed Nilson is listed as president, and Mike Ostermiller as treasurer, of both The Healing Collective Utah Inc. (formed Aug. 26, 2025) and Nilson Foundation Inc. (formed July 21, 2026).</li>
+<li><b>Different work.</b> One rents rooms and offers classes to holistic practitioners. The other collects furniture and household goods for families.</li>
+<li><b>Both are tax-exempt charities.</b> The IRS recognizes each one as a 501(c)(3).</li>
+<li><b>One has filed a tax return.</b> The Healing Collective reported $81,392 in and $72,824 out for 2025, with no pay to the three officers. The Nilson Foundation&rsquo;s first yearly return or notice, for 2026, isn&rsquo;t due yet.</li>
+<li><b>Both men also hold public roles.</b> Nilson joined a state housing loan board in 2022. Ostermiller has served on the board of the Military Installation Development Authority (MIDA) since 2008.</li>
+</ul>
+<div class="callout">Two nonprofits are allowed to share officers. Nothing here shows wrongdoing. These are public filings, set side by side.</div>
+</section>
+<section class="section" id="who"><h2>Who is listed on each group</h2>
+<div class="two">
+<div class="org"><h3>The Healing Collective Utah Inc.</h3><div class="d">Formed Aug. 26, 2025 · EIN 39-4040784</div>
+<div class="p same"><b>Jed Nilson</b>President</div><div class="p same"><b>Mike Ostermiller</b>Treasurer</div>
+<div class="p"><b>Heather Nilson</b>Secretary</div><div class="p"><b>Kristy Ostermiller</b>Director</div><div class="p"><b>Mariah Law</b>Executive director; also incorporator and registered agent</div></div>
+<div class="org g"><h3>Nilson Foundation Inc.</h3><div class="d">Formed July 21, 2026 · EIN 42-4280366</div>
+<div class="p same"><b>Jed Nilson</b>President</div><div class="p same"><b>Mike Ostermiller</b>Treasurer; also incorporator and registered agent</div>
+<div class="p"><b>Anne Dunaway</b>Secretary</div><div class="p"><b>Steve Cameron</b>Director</div></div></div>
+<p class="cap">The navy boxes are the two names on both lists. Next: what each group says it does.</p>
+<p>Where this comes from: each group's Articles of Incorporation and <a href="https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch">state business record</a> (Nilson Foundation is entity 14718161-0140). The Healing Collective's <a href="https://projects.propublica.org/nonprofits/organizations/394040784">2025 IRS return</a> lists the same president, treasurer and secretary, and Law as executive director.</p>
+</section>
+<section class="section" id="do"><h2>What each group does</h2>
+<table class="ledger"><tr><th></th><th>The Healing Collective Utah</th><th>Nilson Foundation</th></tr>
+<tr><td><b>What it says</b></td><td>It <a href="https://www.healingcollectiveutah.org/">"supports energy workers and holistic practitioners"</a> with treatment rooms, event space, classes and help building a business</td><td>It gives <a href="https://nilsonfoundation.com/">furniture and household essentials</a> to local families. Its website calls it "an initiative of Nilson Homes"</td></tr>
+<tr><td><b>What it reports so far</b></td><td>A first tax return, for 2025</td><td>Its website says it helped 32 families with furniture in 2026. That is its own count</td></tr>
+<tr><td><b>What the IRS says</b></td><td><a href="https://projects.propublica.org/nonprofits/organizations/394040784">501(c)(3)</a>. The IRS list gives February 2026 for its exemption. Its 2025 return, filed in May 2026, still has the &ldquo;application pending&rdquo; box checked. We don&rsquo;t know why the two differ</td><td><a href="https://apps.irs.gov/pub/epostcard/dl/FinalLetter_42-4280366_NILSONFOUNDATIONINC_07212026_v1.0.pdf">501(c)(3) public charity</a>. Letter dated Oct. 20, 2026, effective July 21, 2026. Gifts are deductible</td></tr>
+<tr><td><b>Address on file</b></td><td>2464 Washington Blvd., Ogden (its website)</td><td>1740 Combe Road, Ogden (IRS letter). Its website calls this the Nilson Homes office</td></tr></table>
+<p class="cap">A mission statement tells you what a group plans to do. A tax letter tells you its status. Neither one measures results. Next: the money.</p>
+<p>Our earlier page, <a href="nilson-foundation.html">Ten Days</a>, covers the Nilson Foundation's July 2026 flyer, which called it a 501(c)(3) before the IRS letter existed. The letter has since come through and reaches back to the day the group was formed.</p>
+</section>
+<section class="section" id="money"><h2>The money on file</h2>
+<h3 style="font-size:21px;margin:8px 0">The Healing Collective Utah, 2025</h3>
+<div style="font:600 19px Arial,sans-serif;margin:14px 0 6px">Money in, all from contributions: $81,392</div><div style="background:#1D4ED8;height:34px;width:100.0%;min-width:14px;border-radius:4px"></div><div style="font:600 19px Arial,sans-serif;margin:14px 0 6px">Money out: $72,824</div><div style="background:#14213D;height:34px;width:89.5%;min-width:14px;border-radius:4px"></div><div style="font:600 19px Arial,sans-serif;margin:14px 0 6px">Part of that: executive director's pay: $47,423</div><div style="background:#A9822F;height:34px;width:58.3%;min-width:14px;border-radius:4px"></div><div style="font:600 19px Arial,sans-serif;margin:14px 0 6px">Net assets at year end: $8,568</div><div style="background:#1D4ED8;height:34px;width:10.5%;min-width:14px;border-radius:4px"></div>
+<p class="cap" style="margin-top:14px">From the group's <a href="https://projects.propublica.org/nonprofits/organizations/394040784">Form 990-EZ for 2025</a>, filed May 20, 2026. The return lists $23,518 of the spending as program costs.</p>
+<table class="ledger"><tr><th>Person</th><th>Role</th><th>Pay in 2025</th></tr>
+<tr><td>Mariah Law</td><td>Executive director</td><td class="amt">$47,423</td></tr><tr><td>Jed Nilson</td><td>President</td><td class="amt">$0</td></tr><tr><td>Mike Ostermiller</td><td>Treasurer</td><td class="amt">$0</td></tr><tr><td>Heather Nilson</td><td>Secretary</td><td class="amt">$0</td></tr></table>
+<h3 style="font-size:21px;margin:22px 0 8px">Nilson Foundation</h3>
+<p>No return is on file yet, and none is late. The IRS letter says its year ends Dec. 31 and that it must file each year. Under the <a href="https://www.irs.gov/charities-non-profits/annual-exempt-organization-return-due-date">IRS rule</a>, its 2026 filing would normally be due May 17, 2027, unless it gets an extension. If it files a Form 990 or 990-EZ, the public can see what came in, what went out and whether anyone was paid. A very small group can file a short notice, Form 990-N, that shows much less.</p>
+</section>
+<section class="section" id="roles"><h2>Public roles the two men hold</h2>
+<table class="ledger"><tr><th>Person</th><th>Role</th><th>What the record says</th></tr>
+<tr><td>Jed Nilson</td><td>Olene Walker Housing Loan Fund, a state board that votes on housing loans</td><td><a href="https://www.utah.gov/pmn/files/869777.pdf#page=2">April 28, 2022 minutes</a> welcome him as a new member representing homebuilders and the Utah Association of Realtors</td></tr>
+<tr><td>Jed Nilson</td><td>Utah Association of Realtors</td><td><a href="https://projects.propublica.org/nonprofits/organizations/870275654">IRS returns</a>: president in 2023, paid $42,000; past president in 2024, paid $6,000</td></tr>
+<tr><td>Mike Ostermiller</td><td>MIDA, a state development authority</td><td><a href="https://www.midaut.org/board-members">MIDA board page</a>: on the board since 2008, and the board's representative to staff. His pay, clients and law firm are on <a href="https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html">his own case file</a></td></tr></table>
+<p>A board seat, or a tie between two people, does not by itself show a conflict of interest.</p>
+</section>
+<section class="section" id="more"><h2>Two more records</h2>
+<h3 style="font-size:21px;margin:8px 0">A 2020 bill hearing</h3>
+<div class="quote">Committee minutes from Feb. 25, 2020 show Ostermiller spoke in support of H.B. 359 for Utah Realtors and the Utah Property Rights Coalition. The committee voted 10-0, with one member absent. <a href="https://le.utah.gov/interim/2020/pdf/00002137.pdf">Read the minutes</a></div>
+<p>Then-Rep. Calvin Musselman presented the bill. The same minutes show Layton's city attorney, representing the League of Cities and Towns, also spoke in support. What happened with H.B. 359 afterward is on <a href="https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html">Ostermiller's case file</a>.</p>
+<h3 style="font-size:21px;margin:22px 0 8px">A 2024 company</h3>
+<div class="quote">State business records list both Calvin Musselman and Mike Ostermiller on 2024 Axis T250 LLC. (<a href="https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch">Utah entity 13980746-0160</a>)</div>
+<p>The state record shows the company was formed May 10, 2024, has two other members, and was administratively dissolved Oct. 21, 2026. It does not say what the company did or owned. Musselman is now a state senator. The officer lists we read for the two nonprofits do not include him.</p>
+</section>
+<section class="section" id="timeline"><h2>Timeline</h2>
+<ul class="tl"><li><span class="tl-d">2008</span><span class="tl-t">Ostermiller joins the MIDA board</span></li><li><span class="tl-d">Feb. 25, 2020</span><span class="tl-t">Ostermiller speaks for H.B. 359 at a House committee</span></li><li><span class="tl-d">April 28, 2022</span><span class="tl-t">Nilson welcomed to the Olene Walker Housing Loan Fund board</span></li><li><span class="tl-d">2023</span><span class="tl-t">Nilson is president of the Utah Association of Realtors</span></li><li><span class="tl-d">May 10, 2024</span><span class="tl-t">2024 Axis T250 LLC formed</span></li><li><span class="tl-d">Aug. 26, 2025</span><span class="tl-t">The Healing Collective Utah Inc. formed</span></li><li><span class="tl-d">Feb. 2026</span><span class="tl-t">IRS list&rsquo;s date for The Healing Collective&rsquo;s exemption</span></li><li><span class="tl-d">May 20, 2026</span><span class="tl-t">The Healing Collective files its first return, for 2025</span></li><li><span class="tl-d">July 21, 2026</span><span class="tl-t">Nilson Foundation Inc. formed</span></li><li><span class="tl-d">Oct. 20, 2026</span><span class="tl-t">IRS letter: Nilson Foundation exempt, effective July 21, 2026</span></li><li><span class="tl-d">Oct. 21, 2026</span><span class="tl-t">2024 Axis T250 LLC administratively dissolved</span></li><li><span class="tl-d">May 17, 2027</span><span class="tl-t">The Nilson Foundation&rsquo;s first yearly IRS filing, for 2026, would normally be due</span></li></ul>
+</section>
+<section class="section" id="ways"><h2>Three ways to read it</h2>
+<p><b>Could help:</b> each group describes a direct service: furniture for families, and shared space for small practitioners. The Healing Collective's 2025 return shows no pay to its three officers.</p>
+<p><b>Could cost the public:</b> donors get a tax deduction, so the public has a stake in knowing how gifts are used. The Nilson Foundation&rsquo;s first filing isn&rsquo;t due yet.</p>
+<p><b>Neutral or not yet known:</b> both groups are registered with the state and recognized by the IRS. The records we read show no public money going to either one.</p>
+<p><b>Our rubric</b> (transparency, financial accountability, environmental impact, power, community impact): not graded. There is no public vote or public spending here to grade, and one of the two groups has no return yet.</p>
+</section>
+<section class="section" id="views"><h2>Four viewpoints</h2>
+<div class="hs-qa"><div><b>The public</b>Who runs a charity, and where do the gifts go?</div><div><b>Government</b>Are the state filings and yearly IRS returns in on time? So far, nothing we read is late.</div><div><b>Business</b>A company can start a charity. How does the charity keep its money and decisions separate from the company's?</div><div><b>An auditor</b>Do the board minutes show who approved spending when officers overlap?</div></div>
+</section>
+<section class="section" id="ask"><h2>Questions to ask, and who to ask</h2>
+<div class="hs-qa">
+<div><b>Ask The Healing Collective Utah (through its website)</b>Would you share what types of donors gave the $81,392 in 2025, and how many practitioners use the space? (The group doesn&rsquo;t have to name donors.)</div>
+<div><b>Ask the Nilson Foundation (info@nilsonfoundation.com)</b>Do you have a conflict-of-interest policy, and how are gifts kept separate from Nilson Homes?</div>
+<div><b>Ask either group</b>May I see your IRS application and your latest return? Most tax-exempt groups have to let the public see these. They can charge for copies, and they don&rsquo;t have to give donors&rsquo; names.</div>
+<div><b>Ask MIDA (midaut.org)</b>Do board members have to list their nonprofit positions on the yearly disclosure form?</div>
+<div><b>Ask the Utah Division of Corporations</b>Who is on the current list of officers and directors for each group?</div></div>
+</section>
+<section class="section" id="verify"><h2>Still being checked</h2>
+<ul><li>The state's online record for Nilson Foundation shows eight entries. We have read the first five. One person can appear more than once.</li>
+<li>Ostermiller's handwritten 2026 MIDA disclosure form. We won't quote it until we can read that page clearly.</li>
+<li>Why The Healing Collective&rsquo;s 2025 return and the IRS list differ on its exemption.</li></ul>
+<p>See something wrong? <a href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Tell us</a> and we'll check it against the record.</p>
+</section>
+<section class="section" id="connects"><h2>Connected Hive work</h2>
+<div class="hs-cards"><a href="nilson-foundation.html"><b>Ten Days</b><span>The Nilson Foundation's 2026 flyer and the IRS letter that followed</span></a>
+<a href="https://weber-county-hive.github.io/Unelected-Power/mike-ostermiller.html"><b>Mike Ostermiller</b><span>MIDA board, lobbying clients and H.B. 359</span></a>
+<a href="westbridge-meadows.html"><b>Westbridge Meadows</b><span>West Weber rezones where Nilson Land Holdings is an applicant</span></a>
+<a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html"><b>Hive Encyclopedia</b><span>Look up any person or group named here</span></a></div>
+</section>
+<section class="section" id="sources"><h2>Sources</h2>
+<details class="full-sources"><summary>Show sources (tap to open)</summary><div class="full-sources-body"><h4>State business records</h4><p>The Healing Collective Utah Inc. and Nilson Foundation Inc. (entity 14718161-0140): Articles of Incorporation and entity records. 2024 Axis T250 LLC (entity 13980746-0160), read Dec. 20, 2026. <a href="https://businessregistration.utah.gov/EntitySearch/OnlineEntitySearch">Utah business search</a></p><h4>IRS</h4><p><a href="https://apps.irs.gov/pub/epostcard/dl/FinalLetter_42-4280366_NILSONFOUNDATIONINC_07212026_v1.0.pdf">Nilson Foundation determination letter, Oct. 20, 2026</a>. <a href="https://projects.propublica.org/nonprofits/organizations/394040784">The Healing Collective Utah, Form 990-EZ for 2025</a> and <a href="https://projects.propublica.org/nonprofits/organizations/870275654">Utah Association of Realtors returns</a>, both through ProPublica's Nonprofit Explorer.</p><h4>Meetings and boards</h4><p><a href="https://le.utah.gov/interim/2020/pdf/00002137.pdf">House Political Subdivisions Committee minutes, Feb. 25, 2020</a>. <a href="https://www.utah.gov/pmn/files/869777.pdf#page=2">Olene Walker Housing Loan Fund minutes, April 28, 2022, page 2</a>. <a href="https://www.midaut.org/board-members">MIDA board members</a>.</p><h4>The groups' own websites</h4><p><a href="https://www.healingcollectiveutah.org/">healingcollectiveutah.org</a> and <a href="https://nilsonfoundation.com/">nilsonfoundation.com</a>, read Dec. 25, 2026.</p><h4>Right to see charity returns</h4><p><a href="https://www.irs.gov/charities-non-profits/exempt-organization-public-disclosure-and-availability-requirements">IRS, public disclosure of returns and applications</a>.</p><h4>IRS lists</h4><p><a href="https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf">IRS list of exempt groups, Utah file</a>, Dec. 8, 2026.</p></div></details>
+</section>
+<section class="section" id="share"><h2>Share it</h2>
+<figure style="margin:0"><img src="two-nonprofits-card.png" alt="Two cards. The Healing Collective Utah and Nilson Foundation each list Jed Nilson as president and Mike Ostermiller as treasurer." style="width:100%;max-width:560px;border:1px solid #D5DCE8"><figcaption class="cap">The two groups side by side, from state and IRS records. Save it or share it.</figcaption></figure>
+</section>
+<div class="wrap"><p class="hs-date">We report public records. You decide.</p></div>
+<div class="hb-foot"><img src="hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots · Statewide reporting · Public records · You decide</span><p class="hb-follow"><b>Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social">Bluesky</a></p></div>
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="tr-shelf.js?v=2"></script>
+</body></html>

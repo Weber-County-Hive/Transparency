@@ -476,6 +476,11 @@ var HBX = {
       "callNumber": "TR 300.41",
       "slug": "gathering-signatures-plain",
       "name": "Who Gathers the Signatures, in Plain Words"
+    },
+    {
+      "callNumber": "TR 300.42",
+      "slug": "two-nonprofits-same-two-leaders",
+      "name": "Two Nonprofits, the Same Two Leaders"
     }
   ],
   "shelves": {
