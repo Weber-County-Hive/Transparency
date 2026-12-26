@@ -437,7 +437,7 @@ const CASES = [
     caseNumber: "CASE 2026-WTR-01",
     title: "Wells at the Top: Powder Mountain's Water",
     category: "Water",
-    summary: "New: E6863, filed Aug. 21, 2026, by Summit Mountain Holding Group, seeks 1,000 acre-feet from nine wells in the Powder Mountain area; protests are due Oct. 7, 2026. The earlier E6560 would combine over 600 acre-feet, add five mountaintop wells and snowmaking, and cut mitigation water to a downstream user by about 38%; its hearing was held in February 2024 and it is currently listed in final review. The district's board includes owners in the resort's own development and voted to outsource all operations, with the resort as the expected bidder.",
+    summary: "New: E6863, filed Aug. 21, 2026, by Summit Mountain Holding Group, seeks 1,000 acre-feet from nine wells in the Powder Mountain area; ten protests were filed by the Oct. 7, 2026 deadline. The earlier E6560 would combine 134 acre-feet of earlier approvals, add mountaintop wells and snowmaking, and cut mitigation water to a downstream user by about 38%; its hearing was held in February 2024 and it is currently listed in final review. The district's board includes owners in the resort's own development and voted to outsource all operations, with the resort as the expected bidder.",
     officials: ["Powder Mountain Water and Sewer Improvement District Board", "Utah Division of Water Rights", "Jim Harvey"],
     status: "pending",
     published: "Sep 29, 2026",
