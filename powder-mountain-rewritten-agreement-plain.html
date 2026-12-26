@@ -115,18 +115,73 @@
 @media(max-width:600px){.bar .bl{flex-basis:50%}}
 table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-layout:fixed;width:100%}
 </style>
-<link rel="icon" type="image/png" href="hive-bee.png">
+<link rel="icon" type="image/png" href="hive-bee-mark.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.hx{border:2px solid var(--line);border-radius:10px;padding:18px;margin:18px 0;background:#fff}
+.hx h4{margin:0 0 6px;font-size:24px;line-height:1.25}
+.hx .how{font-family:Arial,Helvetica,sans-serif;font-size:18px;margin:0 0 12px}
+.hx button:not(.tile){font-family:Arial,Helvetica,sans-serif;font-size:19px;line-height:1.3;min-height:48px;cursor:pointer;border:2px solid #14213d;background:#fff;color:#14213d;border-radius:8px;padding:10px 14px;margin:0 8px 8px 0;text-align:left}
+.hx button:not(.tile)[aria-pressed="true"],.hx button:not(.tile)[aria-expanded="true"]{background:#14213d;color:#fff}
+.hx button:focus-visible{outline:4px solid #7fb0ff;outline-offset:2px}
+.hx .out{font-size:20px;line-height:1.5;background:#eef3fb;border-left:6px solid #1f5fbf;border-radius:4px;padding:14px 16px;margin-top:8px}
+.hx .big{font-size:30px;font-weight:700;display:block}
+.hx .flow button:not(.tile){display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:100%;margin:0}
+.hx .flow .amt{font-size:28px;font-weight:700}
+.hx .flow .arr{text-align:center;font-size:26px;line-height:1.1;color:#1f5fbf}
+.hx .hbar{margin:10px 0;font-family:Arial,Helvetica,sans-serif;font-size:19px}
+.hx .hbar i{display:block;height:28px;border-radius:4px;background:#1f5fbf;min-width:4px;margin-top:3px}
+.hx .qz{border-top:1px solid var(--line);padding:14px 0 6px}
+.hx .qz b{display:block;font-size:21px;margin-bottom:8px}
+.hx img{display:block;width:100%;max-width:640px;height:auto;margin:0 auto;border-radius:8px}
+.mind{display:grid;gap:14px}
+.mind .hub{background:#14213d;color:#fff;border-radius:10px;padding:16px;text-align:center;font-size:26px;font-weight:700}
+.mind .br{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mind .nd{border:2px solid #1f5fbf;border-top-width:8px;border-radius:10px;padding:14px;font-size:19px;line-height:1.45}
+.mind .nd b{font-size:22px;display:block}
+.mind .nd.q{border-style:dashed}
+#saysnot .tile .b{font-size:20px;line-height:1.4}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{border:2px solid var(--line);border-radius:10px;padding:14px;font-size:19px;line-height:1.45;margin:0 0 10px}
+.steps li b{font-size:21px;display:block}
+.steps li.on{border-color:#1f5fbf;background:#eef3fb}
+.steps .tagx{font-family:Arial,Helvetica,sans-serif;font-weight:700;color:#1f5fbf}
+</style>
+<style>.pgbar{background:#14213d;padding:10px;display:flex;flex-wrap:wrap;gap:8px;font-family:Arial,Helvetica,sans-serif}.pgbar a{font-size:18px;line-height:1.25;min-height:46px;box-sizing:border-box;display:flex;align-items:center;padding:8px 14px;border-radius:8px;border:2px solid #fff;color:#fff!important;text-decoration:none}.pgbar a[aria-current]{background:#ffcd50;color:#14213d!important;border-color:#ffcd50}.pgbar a:focus-visible{outline:4px solid #7fb0ff;outline-offset:2px}</style>
+<style id="hive-look-2026-12-21">
+/* Hive page look approved 12/21/26: cream top bar with bee mark, navy #14213D footer */
+.hb-bar{background:#FAF6EC;border-bottom:3px solid #A9822F}
+.hb-bar img{width:56px;height:56px;border-radius:50%}
+.hb-bar .hb-name{font-family:Arial,Helvetica,sans-serif;color:#14213D;font-size:20px;font-weight:700;letter-spacing:.02em;text-transform:none}
+.hb-bar .hb-sub{font-family:Arial,Helvetica,sans-serif;font-style:normal;color:#8A6A1F;font-size:16px;font-weight:700}
+.hbx-slim{background:#14213D}
+.hbx-slim a{color:#D9B45A}
+.hb-foot{background:#14213D;color:#ffffff}
+.hb-foot img{border-radius:50%}
+.hb-foot .hb-name{font-family:Arial,Helvetica,sans-serif;color:#ffffff;font-size:20px;font-weight:700}
+.hb-foot .hb-sub{font-family:Arial,Helvetica,sans-serif;font-style:normal;color:#D9B45A;font-size:16px;font-weight:700}
+.hb-foot .hb-tag{color:#D9B45A}
+.hb-line{color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.hb-btn{border-color:#D9B45A;background:#D9B45A;color:#14213D!important;font-family:Arial,Helvetica,sans-serif}
+.hb-btn2{background:transparent;color:#D9B45A!important}
+.hb-small,.hb-small a{color:#D9B45A}
+header.top{background:#14213D}
+.hbx-shelfwrap{background:#14213D}
+.hb-foot .hb-tag{font-size:14px;font-family:Arial,Helvetica,sans-serif}
+.hb-small{font-size:15px;font-family:Arial,Helvetica,sans-serif}
+</style>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Weber County Hive"><meta property="og:title" content="Powder Mountain&#x27;s New Deal, in Plain Words"><meta property="og:description" content="Plain-words version: what Powder Mountain's rewritten agreement changes, who pays, and when you can speak."><meta property="og:url" content="https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html"><meta property="og:image" content="https://weber-county-hive.github.io/graphics/2026-12-share-powder-mountain-plain-words.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html">
 </head>
 <body>
-<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee-mark.png" alt="The Hive bee seal"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
 <div class="hbx-slim"><span>Transparency · Case File · Weber County</span><span><a href="index.html">← Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
 
+<nav class="pgbar" aria-label="Powder Mountain pages"><a href="powder-mountain-rewritten-agreement.html">1. Full page</a><a href="powder-mountain-rewritten-agreement-plain.html" aria-current="page">2. Plain words</a><a href="powder-mountain-said-vs-done.html">3. Since 2013</a><a href="weber-hive-powder-mountain-water.html">4. Water</a><a href="records-we-asked-for.html">5. County records</a></nav>
 <header class="top">
   <div class="brand">Transparency · Case File · Weber County</div>
   <h1>Powder Mountain's New Deal, in Plain Words</h1>
   <div class="sub">What changes, who pays, and when you can speak.</div>
-  <div class="dates">CASE 2026-PMDA-01 · Call number TR 100.26 · Posted Dec. 6, 2026 · Updated Dec. 22, 2026</div>
+  <div class="dates">CASE 2026-PMDA-01 · Call number TR 100.26 · Posted Dec. 6, 2026 · Updated Dec. 25, 2026</div>
 </header>
 <main>
 <div class="callout" style="border-left:5px solid #1f5fbf;background:#eef4fc;padding:10px 14px;margin:12px 0"><b>Correction, Dec. 15, 2026:</b> this page said the county's ARPA money to the Powder Mountain district was $2,400,000. That was the 2022 agreement. The county's 2025 report to the U.S. Treasury lists the award as $4,200,000, and the county's warrant reports show $4,150,324.49 paid in 26 payments from Sept. 2023 to June 2026. The page now shows both.</div>
@@ -357,6 +412,26 @@ table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-la
 <li><b>Fire station:</b> in July 2026 the fire chief told his board a third new station was "in talks at Powder Mountain," with staff growing from about 110 to 160 or 170.</li>
 <li><b>Ask the County Commission:</b> who received those payments, and what has the Summit Eden money built so far?</li>
 </ul>
+<h2 id="countyfile">New: what's in the county's own file (added Dec. 24)</h2>
+<ul>
+<li><b>Where the 2024 money went:</b> the $1,108,563 in "incentive payments" matches the Summit amount in the county's workbook, to the dollar. The files don't name who was paid.</li>
+<li><b>School money has limits:</b> the school district's 2014 agreement lists roads and bridges, trails and the Ogden Valley Master Plan. It doesn't list water or sewer. The county's list marks about $3.78 million in water and sewer work as school-eligible.</li>
+<li><b>What we don't know:</b> whether any school money paid for water. The records we have don't show that.</li>
+<li><b>A private loan:</b> in 2020, a company tied to the developer borrowed $7,828,000. It is repaid from the tax rebates, by 2037 unless the bank extends it. The county didn't sign it.</li>
+<li><b>What was built:</b> the county lists $16.5 million in developer invoices, including $5.7 million for ski lifts.</li>
+<li><b>The Bloomington Well:</b> the list includes $1.93 million for it. That is the well in the September 2026 boil order. The public water district has since accepted it.</li>
+<li><b>Could help:</b> the developer paid first, and is repaid only from new tax value in the area.</li>
+<li><b>Could cost:</b> the bank loan runs to 2037 or later, which could matter if the county wants to change the deal.</li>
+<li><b>Not known yet:</b> which bills the tax money has repaid. The grade stays D+ until a record shows that.</li>
+<li><b>Coming up:</b> state law sets a Jan. 1, 2027 deadline to file the project area's agreements with the state program manager.</li>
+<li><b>Ask the Weber School District:</b> was the agreement ever changed in writing to allow water and sewer?</li>
+<li><b>Ask Weber County Economic Development:</b> which bills has the tax money repaid, and what has been billed since January 2020?</li>
+<li><b>Ask the water district:</b> did tax money repay any of the Bloomington Well's cost?</li>
+<li><b>Look up the names:</b> <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#smhg-tif-llc">SMHG TIF LLC</a>, <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#first-foundation-bank">First Foundation Bank</a>, <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#summit-mountain-holding-group">Summit Mountain Holding Group</a>.</li>
+<li><b>The full version:</b> <a href="https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html#countyfile">every record, with page numbers</a>.</li>
+<li><b>Read the files:</b> <a href="records-we-asked-for.html">Records We Asked For</a>.</li>
+</ul>
+<div class="hx" id="taxdollar"><h4>Follow one tax dollar (2024)</h4><p class="how">Tap a step to see the amount and the record.</p><div class="flow"><button type="button" aria-expanded="true" aria-controls="fx0"><span class="amt">$1.00</span><span>New county and school tax</span></button><div class="out" id="fx0">In 2024 the growth in the project area made <b>$2,007,686</b> in new property tax for the county and the school district. Owners pay their full tax bill either way.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/rda-incentive-payments.xlsx">County workbook</a>, Summit tab, 2024 column</span></div><div class="arr" aria-hidden="true">↓</div><button type="button" aria-expanded="false" aria-controls="fx1"><span class="amt">44¢</span><span>The county and schools keep</span></button><div class="out" id="fx1" hidden><b>$876,499</b> stayed with them. The county keeps 25% of its part. The school district keeps 50% of its part.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/wc-summit-interlocals-contract-and-resolution.pdf">2014 agreements</a>; workbook math</span></div><div class="arr" aria-hidden="true">↓</div><button type="button" aria-expanded="false" aria-controls="fx2"><span class="amt">56¢</span><span>Goes to the project area</span></button><div class="out" id="fx2" hidden><b>$1,131,186</b> went to the county agency for the Summit-Eden project area: $382,031 from the county and $749,156 from the school district.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/rda-incentive-payments.xlsx">County workbook</a>, Summit tab</span></div><div class="arr" aria-hidden="true">↓</div><button type="button" aria-expanded="false" aria-controls="fx3"><span class="amt">1¢</span><span>Comes out as a county fee</span></button><div class="out" id="fx3" hidden>The agency keeps a fee of 2% of the shared tax: <b>$22,624</b> in 2024. It comes from the county part only.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/rda-incentive-payments.xlsx">County workbook</a>; 2020 fee addendum</span></div><div class="arr" aria-hidden="true">↓</div><button type="button" aria-expanded="false" aria-controls="fx4"><span class="amt">55¢</span><span>For the developer's rebate</span></button><div class="out" id="fx4" hidden><b>$1,108,563</b> is the amount for 2024. The county budget lists it as "incentive payments" its agency paid. Under the 2015 agreement, the rebate pays the developer back for project costs. The files do not name who was paid or which bills it covered.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/rda-incentive-payments.xlsx">County workbook</a>; <a href="records/weber-county-26-3145-summit-eden/wc-summit-developer-agreement.pdf">2015 agreement</a></span></div><div class="arr" aria-hidden="true">↓</div><button type="button" aria-expanded="false" aria-controls="fx5"><span class="amt">Then</span><span>Repays a private bank loan</span></button><div class="out" id="fx5" hidden>In 2020 the rebate rights were assigned to SMHG TIF LLC. It borrowed <b>$7,828,000</b> from First Foundation Bank, to be repaid from the rebates. The county did not sign the loan.<br><span class="small">Record: <a href="records/weber-county-26-3145-summit-eden/credit-agreement-first-foundation-bank.pdf">Credit agreement</a>, PDF pp. 4-5 and 10</span></div></div><p class="small">Cents are rounded. This counts county and school district tax only, not every tax on the bill. Next: what the developer billed for.</p></div><div class="hx" id="schoolquiz"><h4>Is it on the school agreement's list?</h4><p class="how">The 2014 agreement says the school district's share pays for only the items on its list, "unless otherwise agreed to in writing by both Parties." What is on it? Tap your answer.</p><div class="qz" data-a="1"><b>1. Roads and bridges</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Listed in Exhibit B of the 2014 agreement.</div></div><div class="qz" data-a="1"><b>2. The trail network</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Listed in Exhibit B.</div></div><div class="qz" data-a="1"><b>3. The Ogden Valley Master Plan</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Listed in Exhibit B.</div></div><div class="qz" data-a="0"><b>4. Wells and water lines</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Not listed. The county workbook marks them school-eligible. Both sides could have agreed to it in writing; no such change is in the files we received.</div></div><div class="qz" data-a="0"><b>5. Sewer lines</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Not listed in the school agreement. Water and sewer are in the 2015 developer agreement, which the school district is not part of.</div></div><div class="qz" data-a="0"><b>6. Ski lifts</b><button type="button" data-v="1">Listed</button><button type="button" data-v="0">Not listed</button><div class="out" hidden><b></b>Not listed. The county workbook does not mark lifts as school-eligible either.</div></div><p class="how" id="qzs" aria-live="polite"></p><p class="small">Record: <a href="records/weber-county-26-3145-summit-eden/wc-summit-interlocals-contract-and-resolution.pdf">2014 agreements</a>, PDF pp. 22 and 28.</p></div><p><b>More to tap on the full page:</b> <a href="powder-mountain-rewritten-agreement.html#invoices">sort the 271 invoice lines</a> and <a href="powder-mountain-rewritten-agreement.html#yearbar">see it year by year</a>.</p>
 <h2>New districts keep getting approved</h2>
 <ul>
 <li><b>Weber County:</b> since 2022, nine new PIDs (Snowbasin's three, three in West Weber, Nordic Village's three), which together can borrow up to $690 million, plus tax increment areas for Chromalox, the West Weber inland port and Nordic Village.</li>
@@ -455,12 +530,31 @@ table.reach td{overflow-wrap:anywhere;word-break:break-word}table.reach{table-la
 </main>
 
 <div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
-<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<div class="hb-foot"><img src="hive-bee-mark.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots &middot; Statewide reporting &middot; Public records &middot; You decide</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow" style="margin:14px 0;font:20px/1.7 Arial,Helvetica,sans-serif"><b style="color:#D9B45A">Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe" style="color:#fff">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive" style="color:#fff">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/" style="color:#fff">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461" style="color:#fff">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics" style="color:#fff">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social" style="color:#fff">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Independent accountability journalism. Public records and attributed news reporting. We report; you decide.</p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Transparency home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
 <script src="tr-shelf.js?v=4"></script>
 <script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 mermaid.initialize({startOnLoad:true, theme:'base', themeVariables:{fontSize:'20px', primaryColor:'#eef3fb', primaryBorderColor:'#1b2a4a', primaryTextColor:'#1b2a4a', lineColor:'#1f5fbf'}, flowchart:{useMaxWidth:true, htmlLabels:true}});
 
+</script>
+<script>
+(function(){
+document.querySelectorAll('#taxdollar .flow button').forEach(function(b){b.addEventListener('click',function(){var o=document.getElementById(b.getAttribute('aria-controls'));var s=o.hidden;o.hidden=!s;b.setAttribute('aria-expanded',s?'true':'false');});});
+var Y=document.querySelector('#yearbar .out');document.querySelectorAll('#yearbar button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#yearbar button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');Y.querySelector('.big').textContent=b.dataset.d;Y.querySelector('.tx').textContent=b.dataset.x;});});
+var n=0,r=0,Q=document.querySelectorAll('#schoolquiz .qz');Q.forEach(function(q){q.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=q.querySelector('.out');if(!o.hidden)return;var ok=b.dataset.v===q.dataset.a;o.hidden=false;o.querySelector('b').textContent=ok?'Right.':'Not quite.';b.setAttribute('aria-pressed','true');n++;if(ok)r++;if(n===Q.length)document.getElementById('qzs').textContent='You got '+r+' of '+Q.length+'.';});});});
+var V={"p":[["Roads, site work and phases","Phases 1C & 1D",6,76096.69],["Roads, site work and phases","Phases 1A & 1B",36,2719547.25],["Roads, site work and phases","Phase C",24,1010483.76],["Wells, water and sewer","Hidden Lake Well",36,694819.3],["Wells, water and sewer","Bloomington Well",33,1934279.98],["Other basic work","Unallocated",6,200813.95],["Other basic work","Phase 1",3,9062.75],["Wells, water and sewer","Water",32,224009.35],["Wells, water and sewer","Sewer",1,2939.0],["Wells, water and sewer","Test Well",4,923897.72],["Other basic work","Utilities",1,52206.11],["Other basic work","Gravel Pit",6,536310.35],["Roads, site work and phases","Phase 1D",18,710172.32],["Ski lifts","Village Lifts",34,4335036.56],["Ski lifts","Sundown Lift",19,1368656.57],["Roads, site work and phases","Overlook",12,1686457.19]],"y":[["Roads, site work and phases",2013,130692.36],["Roads, site work and phases",2014,2184324.1],["Roads, site work and phases",2015,1527927.98],["Wells, water and sewer",2015,179632.71],["Wells, water and sewer",2017,1226280.34],["Other basic work",2012,32604.5],["Wells, water and sewer",2012,6220.25],["Wells, water and sewer",2013,1041889.66],["Wells, water and sewer",2014,352424.62],["Wells, water and sewer",2016,71663.74],["Other basic work",2016,7411.0],["Other basic work",2013,222067.31],["Other basic work",2015,536310.35],["Roads, site work and phases",2016,668457.85],["Roads, site work and phases",2017,4897.73],["Ski lifts",2016,4309322.41],["Ski lifts",2015,160353.57],["Ski lifts",2014,1233303.0],["Ski lifts",2017,714.15],["Wells, water and sewer",2018,317645.49],["Roads, site work and phases",2019,1686457.19],["Wells, water and sewer",2020,189048.04],["Wells, water and sewer",2019,395140.5]]},types=['All','Roads, site work and phases','Ski lifts','Wells, water and sewer','Other basic work'],t='All',m='p';
+if(!document.getElementById('invoices'))return;
+function f(x){return '$'+Math.round(x).toLocaleString('en-US');}
+function mk(p,l,fn,on){var b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-pressed',on?'true':'false');b.onclick=function(){fn();draw();};p.appendChild(b);}
+function draw(){var A=document.getElementById('ivt'),M=document.getElementById('ivm'),B=document.getElementById('ivb');A.innerHTML='';M.innerHTML='';B.innerHTML='';
+types.forEach(function(x){mk(A,x,function(){t=x;},t===x)});mk(M,'By project',function(){m='p';},m==='p');mk(M,'By year',function(){m='y';},m==='y');
+var P=V.p.filter(function(x){return t==='All'||x[0]===t}),c=0,s=0;P.forEach(function(x){c+=x[2];s+=x[3]});
+document.getElementById('ivs').innerHTML='<span class="big">'+f(s)+'</span>'+c+' invoices'+(t==='All'?'':', '+Math.round(s/16484788.85*100)+'% of the total');
+var o={};(m==='p'?P.map(function(x){return [x[1],x[3]]}):V.y.filter(function(x){return t==='All'||x[0]===t}).map(function(x){return [x[1],x[2]]})).forEach(function(x){o[x[0]]=(o[x[0]]||0)+x[1]});
+var L=Object.keys(o).map(function(k){return [k,o[k]]});L.sort(m==='p'?function(a,b){return b[1]-a[1]}:function(a,b){return a[0]-b[0]});var mx=Math.max.apply(null,L.map(function(x){return x[1]}));
+L.forEach(function(x){var d=document.createElement('div');d.className='hbar';d.innerHTML=x[0]+': <b>'+f(x[1])+'</b><i style="width:'+(x[1]/mx*100).toFixed(1)+'%"></i>';B.appendChild(d);});}
+draw();
+})();
 </script>
 </body>
 </html>
