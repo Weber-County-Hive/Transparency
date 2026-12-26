@@ -230,11 +230,11 @@ const CASES = [
     caseNumber: "CASE 2026-SB258-01",
     title: "One Vote, Four Checks",
     category: "Legislation & Campaign Finance",
-    summary: "A reform bill to give counties a say over the state's \"preliminary municipality\" law failed by one vote — four of the no votes went to senators who'd taken checks from a homebuilder using the law right now.",
+    summary: "A reform bill to give counties a say over the state's \"preliminary municipality\" law failed by one vote. Four of the 12 no votes came from senators who reported contributions from Ivory Homes, which sponsored one of the four 2026 applications.",
     officials: ["Tiara Auxier", "Kirk Cullimore", "Ann Millner", "Ivory Homes"],
     status: "documented",
     published: "Aug 22, 2026",
-    updated: "Oct 17, 2026",
+    updated: "Dec 25, 2026",
     plain: true,
     link: "sb258-preliminary-municipalities.html",
     pairWith: "CASE 2026-WAL-01"
