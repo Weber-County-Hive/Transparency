@@ -228,6 +228,44 @@ html{font-size:112.5%}
 .jump-sum{display:block;cursor:pointer;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px;list-style:none;margin:18px 0 6px}.jump-sum::-webkit-details-marker{display:none}details.jump[open] .hs-toc{margin-top:10px}</style>
 <link rel="icon" type="image/png" href="hive-bee.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
+<style id="hive-result">
+.hv-res{box-sizing:border-box;max-width:1000px;margin:18px auto;background:#fff;color:#14213D;border:2px solid #14213D;border-radius:10px;overflow:hidden;font:400 18px/1.5 Georgia,'Source Serif 4',serif;text-align:left;text-transform:none;letter-spacing:0}
+.hv-res *{color:#14213D!important;text-transform:none!important;letter-spacing:0!important}
+.hv-res .hv-t{background:#14213D;padding:12px 16px;font:700 20px/1.3 Arial,sans-serif;color:#fff!important}
+.hv-res .hv-b{padding:12px 16px 14px}
+.hv-res p{margin:0 0 10px!important;font-size:18px!important;line-height:1.5!important;max-width:none!important}
+.hv-res h4{font:700 18px/1.3 Arial,sans-serif;margin:8px 0 6px}
+.hv-row{margin:0 0 10px}.hv-row .hv-n{display:flex;justify-content:space-between;gap:12px;font:600 18px/1.35 Arial,sans-serif}
+.hv-v{text-align:right;white-space:nowrap;flex:none}.hv-v small{display:block;font:400 16px/1.3 Arial,sans-serif}
+.hv-bar{height:14px;background:#E6E9F0;border-radius:7px;overflow:hidden;margin-top:4px}.hv-bar i{display:block;height:100%;background:#8A95AD}.hv-row.w .hv-bar i{background:#14213D}
+.hv-res .hv-src{font:400 16px/1.45 Arial,sans-serif!important;margin:4px 0 0!important}.hv-res a{color:#14213D!important;text-decoration:underline!important;border:0!important}
+.hv-res details>summary{cursor:pointer;font:700 18px Arial,sans-serif;padding:6px 0}
+details.jumpfold{align-self:start}
+@media(max-width:480px){.hv-res{margin:14px 12px}}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
@@ -243,7 +281,7 @@ html{font-size:112.5%}
     <p class="hs-partline">Part 1 of 2: What it says, and the myths</p>
     <p class="dek">What the amendment on your Nov. 3 ballot actually says, what a YES or a NO vote does, and the claims people are making about it, checked against the public record.</p>
     <p class="meta">Built from the enrolled text of S.J.R. 2 (2025), the Utah Constitution, state election records and the questions readers raised. Commenters' names are not included.</p>
-    <p class="hs-date">CASE 2026-AMB-01 · Posted Oct. 6, 2026 · Updated Oct. 17, 2026</p>
+    <p class="hs-date">CASE 2026-AMB-01 · Posted Oct. 6, 2026 · Updated Oct. 17, 2026 &middot; Nov. 3 result added Dec. 27, 2026</p>
   </div>
 </header>
 
@@ -262,6 +300,14 @@ html{font-size:112.5%}
       <p><b>The very simple version:</b> Think of Utah as a classroom. The teachers (lawmakers) make rules if more than half of them agree. The students (voters) can also suggest a rule and pass it if more than half of them vote yes. Amendment B says that if the students' rule has anything to do with taxes, more than half isn't enough anymore: it takes 6 out of every 10 students. The teachers' rule stays the same.</p>
     </div>
   </div>
+<div class="hv-res" id="result"><div class="hv-t">How voters decided, Nov. 3, 2026</div><div class="hv-b">
+<h4>Amendment B: did not pass</h4>
+<div class="hv-row w"><div class="hv-n"><span>Against</span><span class="hv-v">61.45%<small>628,133 votes</small></span></div><div class="hv-bar"><i style="width:61.45%"></i></div></div>
+<div class="hv-row"><div class="hv-n"><span>For</span><span class="hv-v">38.55%<small>394,112 votes</small></span></div><div class="hv-bar"><i style="width:38.55%"></i></div></div>
+<p>The rule stays as it was: a citizen initiative, tax or no tax, passes with a simple majority.</p>
+<p class="hv-src">This page was written before the vote. The rest is unchanged, so you can see what it said then.</p>
+<p class="hv-src">Source: <a href="https://electionresults.utah.gov/results/public/utah/elections/general11032026" target="_blank" rel="noopener">State of Utah final results</a>, last updated Dec. 7, 2026, read Dec. 27, 2026.</p>
+</div></div>
 <div class="hs-short" id="short"><b style="display:block;font-size:1.1rem;margin-bottom:8px;">Short version</b><ul>
 <li>Today a statewide citizen initiative passes with a simple majority. Amendment B would require at least 60% if the initiative <b>includes</b> a new tax, an expanded tax, a higher tax rate, or a property-tax rate that falls less than current law would.</li>
 <li>It does not change the vote the Legislature needs to pass a tax (a majority of each house), and it does not change any other kind of initiative.</li>
@@ -269,23 +315,25 @@ html{font-size:112.5%}
 <li>"Includes" decides when the 60% applies, and "current law" is not defined in the text.</li>
 <li>This part checks 24 public claims, from both sides, against the record. This page does not tell readers how to vote.</li>
 </ul></div>
-  <nav class="jump" aria-label="Jump to section">
-    <a href="amendment-b-quiz.html">Take the quiz</a>
-    <a href="#text">The text</a>
-    <a href="#yesno">YES vs. NO</a>
-    <a href="#now-after">Now vs. after</a>
-    <a href="#charts">Charts</a>
-    <a href="#claims">Myth vs. fact</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#cut-and-raised">Cut here, raised there</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#process">How initiatives work</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#history">History</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#map-section">Map</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#scenarios">Scenarios</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#bills">Related bills</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#people">Who's connected</a>
-    <a href="amendment-b-myth-vs-fact-part-2.html#questions">Questions to ask</a>
-    <a href="#sources-section">Sources</a>
-  </nav>
+  <details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Shortcuts (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="amendment-b-quiz.html">Take the quiz</a>
+<a href="#text">The text</a>
+<a href="#yesno">YES vs. NO</a>
+<a href="#now-after">Now vs. after</a>
+<a href="#charts">Charts</a>
+<a href="#claims">Myth vs. fact</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#cut-and-raised">Cut here, raised there</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#process">How initiatives work</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#history">History</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#map-section">Map</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#scenarios">Scenarios</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#bills">Related bills</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#people">Who's connected</a>
+<a href="amendment-b-myth-vs-fact-part-2.html#questions">Questions to ask</a>
+<a href="#sources-section">Sources</a>
+</div></nav>
+</details>
 </section>
 
 <section id="text">
@@ -602,6 +650,7 @@ flowchart TD
   <h2>Words to know</h2>
   <p>Tap a card to see what it means.</p>
 <div class="hs-flips"><button class="hs-flip" aria-expanded="false"><div class="ft">Citizen initiative</div><div class="fh">Tap to see</div><div class="fd">A law proposed by citizens, put on the ballot by signature petition, and adopted by voters.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Simple majority</div><div class="fh">Tap to see</div><div class="fd">More than half of the votes cast on the question.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">"Includes"</div><div class="fh">Tap to see</div><div class="fd">The word in S.J.R. 2 that sets the trigger. The 60% rule applies if any of the four tax items appears in the initiative, not only when taxes go up overall.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">"Current law"</div><div class="fh">Tap to see</div><div class="fd">The comparison point for property-tax rates in item D. S.J.R. 2 does not define it or say when it is measured.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Two-thirds</div><div class="fh">Tap to see</div><div class="fd">The vote wildlife initiatives already need, and the vote each house of the Legislature needs to put an amendment on the ballot.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Constitutional amendment</div><div class="fh">Tap to see</div><div class="fd">A change to the Utah Constitution. In Utah, only the Legislature can propose one, with two-thirds of each house; voters then approve it by simple majority.</div></button></div>
+<p class="hx-words"><a href="https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html">See all words we explain &rarr;</a></p>
 </section>
 
 <section id="ask">

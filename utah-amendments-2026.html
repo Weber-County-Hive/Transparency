@@ -301,6 +301,44 @@ html{font-size:112.5%}
 .jump-sum{display:block;cursor:pointer;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px;list-style:none;margin:18px 0 6px}.jump-sum::-webkit-details-marker{display:none}details.jump[open] .hs-toc{margin-top:10px}</style>
 <link rel="icon" type="image/png" href="hive-bee.png">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold{clear:both}details.jumpfold .jump-sum{text-transform:none!important;letter-spacing:0!important}details.jumpfold .jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important;padding:0!important;max-width:none!important;background:transparent!important}
+details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+.wrap>details.jumpfold{margin:18px 0;border:1px solid #e3dccb;border-radius:8px}
+</style>
+<style id="hive-result">
+.hv-res{box-sizing:border-box;max-width:1000px;margin:18px auto;background:#fff;color:#14213D;border:2px solid #14213D;border-radius:10px;overflow:hidden;font:400 18px/1.5 Georgia,'Source Serif 4',serif;text-align:left;text-transform:none;letter-spacing:0}
+.hv-res *{color:#14213D!important;text-transform:none!important;letter-spacing:0!important}
+.hv-res .hv-t{background:#14213D;padding:12px 16px;font:700 20px/1.3 Arial,sans-serif;color:#fff!important}
+.hv-res .hv-b{padding:12px 16px 14px}
+.hv-res p{margin:0 0 10px!important;font-size:18px!important;line-height:1.5!important;max-width:none!important}
+.hv-res h4{font:700 18px/1.3 Arial,sans-serif;margin:8px 0 6px}
+.hv-row{margin:0 0 10px}.hv-row .hv-n{display:flex;justify-content:space-between;gap:12px;font:600 18px/1.35 Arial,sans-serif}
+.hv-v{text-align:right;white-space:nowrap;flex:none}.hv-v small{display:block;font:400 16px/1.3 Arial,sans-serif}
+.hv-bar{height:14px;background:#E6E9F0;border-radius:7px;overflow:hidden;margin-top:4px}.hv-bar i{display:block;height:100%;background:#8A95AD}.hv-row.w .hv-bar i{background:#14213D}
+.hv-res .hv-src{font:400 16px/1.45 Arial,sans-serif!important;margin:4px 0 0!important}.hv-res a{color:#14213D!important;text-decoration:underline!important;border:0!important}
+.hv-res details>summary{cursor:pointer;font:700 18px Arial,sans-serif;padding:6px 0}
+details.jumpfold{align-self:start}
+@media(max-width:480px){.hv-res{margin:14px 12px}}
+</style>
 </head>
 <body>
 <div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
@@ -314,7 +352,7 @@ html{font-size:112.5%}
     <div class="case-label">CASE 2026-AMD-01 · ELECTIONS &amp; BALLOT MEASURES · POSTED OCT. 7, 2026 · UPDATED OCT. 17, 2026</div>
     <h1>The Amendments on Your Ballot, and How We Got Here</h1>
     <p class="hs-partline">Part 1 of 4: Amendment A, and how you are told</p>
-    <p class="hs-date">CASE 2026-AMD-01 · Posted Oct. 7, 2026 · Updated Oct. 17, 2026</p>
+    <p class="hs-date">CASE 2026-AMD-01 · Posted Oct. 7, 2026 · Updated Oct. 17, 2026 &middot; Nov. 3 result added Dec. 27, 2026</p>
     <p class="dek">Two changes to the Utah Constitution are on the Nov. 3, 2026 ballot. Both affect how citizens and voters take part in lawmaking. Here is what each one says, what a YES or NO vote does, the history that led to them, and what people are saying, checked against the record.</p>
     <p class="meta">Built from the 2026 proposed constitutional amendments (le.utah.gov), the Davis County 2026 General Election Notice, court rulings and news records. Commenters are identified by initials only. Companion page: <a href="amendment-b-myth-vs-fact.html" style="color:#93C5FD;">Amendment B: Myth vs. Fact</a>.</p>
   </div>
@@ -325,6 +363,17 @@ html{font-size:112.5%}
 <div class="hs-plain">New to this? <a class="hs-btn" href="utah-amendments-2026-plain.html">Read it in plain words</a> One short page for all four parts, with simple charts.</div>
 <!-- WATCH AND SEE (added Dec. 21, 2026): videos and graphics for this story, from the Hive index. Closed until tapped. -->
 <div id="hive-media"></div><script src="https://weber-county-hive.github.io/-weber-county-hive-index/story-media-box.js?v=1"></script>
+<div class="hv-res" id="result"><div class="hv-t">How voters decided, Nov. 3, 2026</div><div class="hv-b">
+<h4>Amendment A: passed</h4>
+<div class="hv-row w"><div class="hv-n"><span>For</span><span class="hv-v">61.00%<small>617,899 votes</small></span></div><div class="hv-bar"><i style="width:61.00%"></i></div></div>
+<div class="hv-row"><div class="hv-n"><span>Against</span><span class="hv-v">39.00%<small>395,129 votes</small></span></div><div class="hv-bar"><i style="width:39.00%"></i></div></div>
+<h4>Amendment B: did not pass</h4>
+<div class="hv-row w"><div class="hv-n"><span>Against</span><span class="hv-v">61.45%<small>628,133 votes</small></span></div><div class="hv-bar"><i style="width:61.45%"></i></div></div>
+<div class="hv-row"><div class="hv-n"><span>For</span><span class="hv-v">38.55%<small>394,112 votes</small></span></div><div class="hv-bar"><i style="width:38.55%"></i></div></div>
+<p>The rule stays as it was: a citizen initiative, tax or no tax, passes with a simple majority.</p>
+<p class="hv-src">This page was written before the vote. The rest is unchanged, so you can see what it said then.</p>
+<p class="hv-src">Source: <a href="https://electionresults.utah.gov/results/public/utah/elections/general11032026" target="_blank" rel="noopener">State of Utah final results</a>, last updated Dec. 7, 2026, read Dec. 27, 2026.</p>
+</div></div>
 <section id="start">
   <div class="start-here">
     <h2>Start here</h2>
@@ -345,28 +394,30 @@ html{font-size:112.5%}
       </ul>
     </div>
   </div>
-  <nav class="jump" aria-label="Jump to section">
-    <a href="#amend-a">Amendment A</a>
-    <a href="utah-amendments-2026-part-2.html#amend-b">Amendment B</a>
-    <a href="utah-amendments-2026-part-2.html#words">In their words</a>
-    <a href="utah-amendments-2026-part-2.html#notice">How you're told</a>
-    <a href="utah-amendments-2026-part-4.html#terms">Initiative vs. referendum</a>
-    <a href="utah-amendments-2026-part-2.html#yesno">YES vs. NO</a>
-    <a href="utah-amendments-2026-part-2.html#charts">Charts &amp; tools</a>
-    <a href="utah-amendments-2026-part-2.html#timeline">How we got here</a>
-    <a href="utah-amendments-2026-part-2.html#voters-vs-changes">What voters passed vs. what changed</a>
-    <a href="utah-amendments-2026-part-3.html#fact-or-fiction">Fact or fiction?</a>
-    <a href="amendment-b-quiz.html">Take the quiz</a>
-    <a href="utah-amendments-2026-part-3.html#comments">Comments &amp; responses</a>
-    <a href="utah-amendments-2026-part-3.html#other-direction">A bill that went the other way</a>
-    <a href="utah-amendments-2026-part-4.html#no-vote">What voters don't decide</a>
-    <a href="utah-amendments-2026-part-4.html#tax-tools">Tax tools they created</a>
-    <a href="utah-amendments-2026-part-4.html#map-section">Map</a>
-    <a href="utah-amendments-2026-part-4.html#people">Who's connected</a>
-    <a href="utah-amendments-2026-part-4.html#questions">Questions to ask</a>
-    <a href="utah-amendments-2026-part-4.html#rubric">Collective questions</a>
-    <a href="#sources-section">Sources</a>
-  </nav>
+  <details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Shortcuts (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#amend-a">Amendment A</a>
+<a href="utah-amendments-2026-part-2.html#amend-b">Amendment B</a>
+<a href="utah-amendments-2026-part-2.html#words">In their words</a>
+<a href="utah-amendments-2026-part-2.html#notice">How you're told</a>
+<a href="utah-amendments-2026-part-4.html#terms">Initiative vs. referendum</a>
+<a href="utah-amendments-2026-part-2.html#yesno">YES vs. NO</a>
+<a href="utah-amendments-2026-part-2.html#charts">Charts &amp; tools</a>
+<a href="utah-amendments-2026-part-2.html#timeline">How we got here</a>
+<a href="utah-amendments-2026-part-2.html#voters-vs-changes">What voters passed vs. what changed</a>
+<a href="utah-amendments-2026-part-3.html#fact-or-fiction">Fact or fiction?</a>
+<a href="amendment-b-quiz.html">Take the quiz</a>
+<a href="utah-amendments-2026-part-3.html#comments">Comments &amp; responses</a>
+<a href="utah-amendments-2026-part-3.html#other-direction">A bill that went the other way</a>
+<a href="utah-amendments-2026-part-4.html#no-vote">What voters don't decide</a>
+<a href="utah-amendments-2026-part-4.html#tax-tools">Tax tools they created</a>
+<a href="utah-amendments-2026-part-4.html#map-section">Map</a>
+<a href="utah-amendments-2026-part-4.html#people">Who's connected</a>
+<a href="utah-amendments-2026-part-4.html#questions">Questions to ask</a>
+<a href="utah-amendments-2026-part-4.html#rubric">Collective questions</a>
+<a href="#sources-section">Sources</a>
+</div></nav>
+</details>
 </section>
 
 <details class="jump"><summary class="jump-sum">☰ Jump to a section (tap to open)</summary><nav class="hs-toc" aria-label="On this page"><b style="width:100%;font-family:Arial,sans-serif;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;">On this page</b><a href="#start">Start here</a><a href="#amend-a">Amendment A</a><a href="#updates">Updates since this was posted</a><a href="#hs-words">Words to know</a><a href="#ask">Questions to ask</a><a href="#connected">Connected Hive work</a><a href="#behind">Behind this piece</a><a href="#sources-section">Sources</a></nav></details>
@@ -430,6 +481,7 @@ flowchart TD
   <h2>Words to know</h2>
 <p>Tap a card to see what it means.</p>
 <div class="hs-flips"><button class="hs-flip" aria-expanded="false"><div class="ft">Publication Clause</div><div class="fh">Tap to see</div><div class="fd">The part of Article XXIII, Sec. 1 that says how proposed amendments must be published before the vote. Amendment A rewrites it.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Statute</div><div class="fh">Tap to see</div><div class="fd">An ordinary law passed by the Legislature and signed by the governor. Easier to change than the Constitution.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Class A notice</div><div class="fh">Tap to see</div><div class="fd">Utah's standard public notice: posted on the Utah Public Notice Website, on the agency's website, and in a public place. No newspaper required.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Voided</div><div class="fh">Tap to see</div><div class="fd">Ruled invalid by a court, so the votes do not take effect.</div></button><button class="hs-flip" aria-expanded="false"><div class="ft">Joint resolution (H.J.R., S.J.R.)</div><div class="fh">Tap to see</div><div class="fd">The kind of measure the Legislature uses to propose a constitutional amendment. It does not go to the governor; it goes to voters.</div></button></div>
+<p class="hx-words"><a href="https://weber-county-hive.github.io/politics-for-begginers/weber-hive-beginners-terms.html">See all words we explain &rarr;</a></p>
 </section>
 
 <section id="ask">
