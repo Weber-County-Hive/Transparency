@@ -17,6 +17,16 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "TR 200.21",
+    title: "Who Gets to Decide an Appeal in Pleasant View?",
+    category: "Land Use & Local Power",
+    summary: "A 2026 state law stopped many city councils from deciding land use appeals filed after June 30. Pleasant View's council decided one filed July 24. The city's signed decision, the dates, who the hearing officer works for, and a tool to check your own city.",
+    officials: ["Pleasant View City Council", "Christopher Crockett", "Brody Flint", "Matt Wilson"],
+    status: "documented",
+    published: "Dec 28, 2026",
+    link: "pleasant-view-who-decides-appeals.html"
+  },
+  {
     caseNumber: "CASE 2026-TN-01",
     title: "Two Nonprofits, the Same Two Leaders",
     category: "Charitable Solicitation & Nonprofit Compliance",
