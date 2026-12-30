@@ -17,6 +17,16 @@
 // old one.
 const CASES = [
   {
+    caseNumber: "TR 100.37",
+    title: "You Commented. We Checked.",
+    category: "Public Records",
+    summary: "Readers ask or tell us something in the comments, and we look up the record. Twelve answers so far on boards, pay, water, taxes and development, each with its records linked.",
+    officials: ["Weber County Commission", "Utah Inland Port Authority", "MIDA", "Weber Basin Water", "Hooper City"],
+    status: "documented",
+    published: "Dec 29, 2026",
+    link: "you-commented-we-checked.html"
+  },
+  {
     caseNumber: "TR 200.21",
     title: "Who Gets to Decide an Appeal in Pleasant View?",
     category: "Land Use & Local Power",
