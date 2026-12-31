@@ -27,6 +27,16 @@ const CASES = [
     link: "you-commented-we-checked.html"
   },
   {
+    caseNumber: "TR 200.22",
+    title: "Pleasant View's Railroad Crossing Land: $3.25 Million Before the Railroad Picks the Spot",
+    category: "Land Use & Local Power",
+    summary: "Pleasant View approved paying $3,250,000 for 6.42 acres for a road and railroad crossing. In 2024 it estimated $4 a square foot. The records, the price, the city's map, the timeline and the questions to ask.",
+    officials: ["Pleasant View City Council", "Weber Area Council of Governments", "Weber County Commission"],
+    status: "documented",
+    published: "Dec 31, 2026",
+    link: "pleasant-view-railroad-crossing-land.html"
+  },
+  {
     caseNumber: "TR 200.21",
     title: "Who Gets to Decide an Appeal in Pleasant View?",
     category: "Land Use & Local Power",
